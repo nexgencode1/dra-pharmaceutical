@@ -126,9 +126,9 @@ export default function ProductsFilter({ products, whatsappNumber }) {
                       </p>
                     </div>
 
-                    <div className="flex items-center justify-between text-xs py-1 border-b border-slate-100">
-                      <span className="text-slate-500">Packaging:</span>
-                      <strong className="text-slate-800">{product.packaging}</strong>
+                    <div className="flex items-start justify-between gap-2 text-xs py-1 border-b border-slate-100">
+                      <span className="text-slate-500 shrink-0">Packaging:</span>
+                      <strong className="text-slate-800 text-right">{product.packaging}</strong>
                     </div>
 
                     <p className="text-xs text-slate-600 line-clamp-3">
@@ -143,7 +143,7 @@ export default function ProductsFilter({ products, whatsappNumber }) {
                       className="w-full flex items-center justify-center gap-2 bg-blue-900 hover:bg-blue-800 text-white text-xs font-bold py-2.5 px-4 rounded-xl shadow-sm transition-colors"
                     >
                       <FileText className="w-3.5 h-3.5" />
-                      <span>Dedicated Medicine & SEO Page</span>
+                      <span>View Formulation Details</span>
                     </Link>
 
                     <a

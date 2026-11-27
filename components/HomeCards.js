@@ -89,7 +89,7 @@ export default function HomeCards({ products, whatsappNumber }) {
                       className="w-full flex items-center justify-center gap-2 bg-blue-900 hover:bg-blue-800 text-white text-xs font-bold py-2.5 px-4 rounded-xl shadow-sm transition-colors"
                     >
                       <FileText className="w-3.5 h-3.5" />
-                      <span>View Medicine Details & SEO Page</span>
+                      <span>View Formulation Details</span>
                     </Link>
 
                     <a
