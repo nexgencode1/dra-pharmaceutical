@@ -5,6 +5,16 @@ import { getDatabase } from '../lib/db';
 export const dynamic = 'force-dynamic';
 export const revalidate = 0; // Dynamic server rendering to reflect admin updates immediately
 
+export async function generateViewport() {
+  const db = getDatabase();
+  const seo = db?.seoSettings || {};
+  return {
+    themeColor: seo.themeColor || '#091e3a',
+    width: 'device-width',
+    initialScale: 1,
+  };
+}
+
 export async function generateMetadata() {
   const db = getDatabase();
   const seo = db?.seoSettings || {};
@@ -49,7 +59,6 @@ export async function generateMetadata() {
     ],
     creator: 'DRA PHARMACEUTICAL',
     publisher: 'DRA PHARMACEUTICAL (A Division Starzac Formulation)',
-    themeColor: seo.themeColor || '#091e3a',
     other: otherMeta,
     openGraph: {
       title: seo.siteTitle || 'DRA PHARMACEUTICAL | A Division Starzac Formulation',

@@ -51,9 +51,36 @@ export default function AboutPage() {
   const headOffice = db?.headOffice || {};
   const manufacturing = db?.manufacturingUnit || {};
   const superStockist = db?.superStockist || {};
+  const baseUrl = db?.seoSettings?.canonicalUrl || 'https://drapharmaceutical.com';
+
+  const aboutSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'AboutPage',
+    name: 'About DRA PHARMACEUTICAL',
+    url: `${baseUrl}/about`,
+    mainEntity: {
+      '@type': 'Corporation',
+      name: 'DRA PHARMACEUTICAL',
+      alternateName: 'A Division Starzac Formulation',
+      founder: {
+        '@type': 'Person',
+        name: director.name,
+        jobTitle: 'Director',
+      },
+      employee: {
+        '@type': 'Person',
+        name: manager.name,
+        jobTitle: 'General Manager',
+      },
+    },
+  };
 
   return (
     <div className="w-full bg-slate-50 py-12 sm:py-16">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(aboutSchema) }}
+      />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
         {/* Page Header */}
         <div className="text-center max-w-3xl mx-auto space-y-4">

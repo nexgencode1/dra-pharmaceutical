@@ -64,9 +64,41 @@ export default function ContactPage() {
   const superStockist = db?.superStockist || {
     name: 'Sandra Pharma',
   };
+  const baseUrl = db?.seoSettings?.canonicalUrl || 'https://drapharmaceutical.com';
+
+  const contactSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'ContactPage',
+    name: 'Contact DRA PHARMACEUTICAL',
+    url: `${baseUrl}/contact`,
+    mainEntity: {
+      '@type': 'Organization',
+      name: 'DRA PHARMACEUTICAL',
+      telephone: `+91-${headOffice.phone}`,
+      contactPoint: [
+        {
+          '@type': 'ContactPoint',
+          telephone: `+91-${headOffice.phone}`,
+          contactType: 'customer support / head office inquiry',
+          areaServed: 'IN',
+          availableLanguage: ['English', 'Hindi'],
+        },
+        {
+          '@type': 'ContactPoint',
+          telephone: `+91-${manufacturing.phone}`,
+          contactType: 'manufacturing & supply dispatch',
+          areaServed: 'IN',
+        },
+      ],
+    },
+  };
 
   return (
     <div className="w-full bg-slate-50 py-12 sm:py-16">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(contactSchema) }}
+      />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
         {/* Page Title */}
         <div className="text-center max-w-3xl mx-auto space-y-3">

@@ -28,9 +28,27 @@ export default function ProductsPage() {
   const products = db?.products || [];
   const headOffice = db?.headOffice || {};
   const superStockist = db?.superStockist || {};
+  const baseUrl = db?.seoSettings?.canonicalUrl || 'https://drapharmaceutical.com';
+
+  const itemListSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name: 'DRA Pharmaceutical Products & Formulations',
+    url: `${baseUrl}/products`,
+    itemListElement: (products || []).map((prod, index) => ({
+      '@type': 'ListItem',
+      position: index + 1,
+      name: prod.name,
+      url: `${baseUrl}/product/${prod.slug}`,
+    })),
+  };
 
   return (
     <div className="w-full bg-slate-50 py-12 sm:py-16">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListSchema) }}
+      />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
         {/* Header Banner */}
         <div className="text-center max-w-3xl mx-auto space-y-4">
