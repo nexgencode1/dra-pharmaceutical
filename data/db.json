@@ -59,36 +59,39 @@
   "heroSlides": [
     {
       "id": "slide-1",
-      "badge": "Pioneering Formulation Excellence",
+      "badge": "WHO-GMP Certified Facility",
       "title": "Precision Pharmaceuticals for Better Clinical Outcomes",
-      "subtitle": "WHO-GMP compliant manufacturing delivering certified therapeutic solutions trusted by healthcare professionals nationwide.",
-      "primaryBtnText": "Explore Formulations",
+      "subtitle": "State-of-the-art Zirakpur manufacturing facility delivering certified therapeutic solutions trusted by healthcare professionals nationwide.",
+      "primaryBtnText": "Explore Products",
       "primaryBtnLink": "/products",
       "secondaryBtnText": "Contact Head Office",
       "secondaryBtnLink": "/contact",
-      "bgGradient": "from-slate-900 via-blue-950 to-slate-900"
+      "image": "/images/manufacturing/cleanroom-facility.svg",
+      "bgGradient": "from-slate-950 via-slate-900 to-blue-950"
     },
     {
       "id": "slide-2",
-      "badge": "Doctor Trusted Quality",
+      "badge": "Rigorous Analytical QC Lab",
       "title": "Advanced Pain Relief & Gastrointestinal Care",
-      "subtitle": "From Dranac-Forte TC to Lactaloss-DSF, formulated with strict analytical testing and verified therapeutic efficacy.",
-      "primaryBtnText": "View Product Catalogue",
+      "subtitle": "From Dranac-Forte TC to Lactaloss-DSF, formulated with strict HPLC assay testing and verified therapeutic efficacy.",
+      "primaryBtnText": "View Products Catalog",
       "primaryBtnLink": "/products",
-      "secondaryBtnText": "Distributor Inquiries",
-      "secondaryBtnLink": "/contact",
-      "bgGradient": "from-blue-950 via-slate-900 to-indigo-950"
+      "secondaryBtnText": "Super Stockist Sandra Pharma",
+      "secondaryBtnLink": "/about",
+      "image": "/images/manufacturing/quality-lab.svg",
+      "bgGradient": "from-slate-950 via-emerald-950 to-slate-900"
     },
     {
       "id": "slide-3",
-      "badge": "Manufacturing & Distribution",
+      "badge": "Climate-Controlled Supply Chain",
       "title": "Robust Supply Network Powered by Super Stockist Sandra Pharma",
-      "subtitle": "Connecting our state-of-the-art Zirakpur manufacturing hub with Kaushambi head office and healthcare networks seamlessly.",
+      "subtitle": "Connecting our state-of-the-art Zirakpur manufacturing hub with Kaushambi head office and healthcare corridors seamlessly.",
       "primaryBtnText": "Partner With Us",
       "primaryBtnLink": "/contact",
-      "secondaryBtnText": "Learn About Us",
+      "secondaryBtnText": "About Leadership",
       "secondaryBtnLink": "/about",
-      "bgGradient": "from-slate-900 via-cyan-950 to-slate-900"
+      "image": "/images/manufacturing/warehouse-logistics.svg",
+      "bgGradient": "from-slate-950 via-blue-950 to-slate-900"
     }
   ],
   "homeFeatures": [

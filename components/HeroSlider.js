@@ -11,38 +11,38 @@ export default function HeroSlider({ slides }) {
   const defaultSlides = [
     {
       id: 'slide-1',
-      badge: 'Certified WHO-GMP Formulation',
-      title: 'Precision Formulations for Superior Clinical Care',
-      subtitle: 'Committed to advancing patient recovery through scientifically formulated pharmaceutical products.',
-      primaryBtnText: 'View 3 Core Formulations',
+      badge: 'Certified WHO-GMP Formulation Facility',
+      title: 'Precision Pharmaceuticals for Superior Clinical Care',
+      subtitle: 'Committed to advancing patient recovery through scientifically formulated pharmaceutical products at our Zirakpur facility.',
+      primaryBtnText: 'Explore Products',
       primaryBtnLink: '#featured-formulations',
       secondaryBtnText: 'Contact Head Office',
       secondaryBtnLink: '/contact',
-      image: '/images/rx-pad.jpg',
+      image: '/images/manufacturing/cleanroom-facility.svg',
       overlay: 'from-slate-950/90 via-slate-900/80 to-blue-950/70',
     },
     {
       id: 'slide-2',
-      badge: 'Trusted by Doctors & Specialists',
+      badge: 'Analytical QC Chemistry Laboratory',
       title: 'Targeted Therapies for Pain & Gastrointestinal Care',
-      subtitle: 'Proven therapeutic efficacy across orthopedics, general surgery, dental care, and chronic hepatic management.',
+      subtitle: 'Proven therapeutic efficacy across orthopedics, general surgery, dental care, and chronic hepatic management with 100% HPLC batch assay testing.',
       primaryBtnText: 'Explore Medicines',
       primaryBtnLink: '/products',
       secondaryBtnText: 'Super Stockist Sandra Pharma',
       secondaryBtnLink: '/about',
-      image: '/images/dp-logo.jpg',
+      image: '/images/manufacturing/quality-lab.svg',
       overlay: 'from-blue-950/95 via-slate-950/85 to-slate-900/80',
     },
     {
       id: 'slide-3',
-      badge: 'Dedicated Distribution Network',
+      badge: 'Climate-Controlled Supply Network',
       title: 'Seamless Supply from Zirakpur to Kaushambi & Beyond',
-      subtitle: 'Reliable stock availability backed by our strategic supply network and dedicated customer support.',
+      subtitle: 'Reliable stock availability backed by our strategic supply network, cold-chain integrity, and dedicated customer support.',
       primaryBtnText: 'Franchise Inquiries',
       primaryBtnLink: '/contact',
       secondaryBtnText: 'About Leadership',
       secondaryBtnLink: '/about',
-      image: '/images/rx-pad.jpg',
+      image: '/images/manufacturing/warehouse-logistics.svg',
       overlay: 'from-slate-950/90 via-indigo-950/80 to-slate-900/80',
     },
   ];
@@ -74,20 +74,18 @@ export default function HeroSlider({ slides }) {
             index === current ? 'opacity-100 z-10' : 'opacity-0 z-0 pointer-events-none'
           }`}
         >
-          {/* Subtle Background Pattern & Image */}
-          <div className="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-900 to-blue-950">
-            <div className="absolute inset-0 opacity-15 mix-blend-overlay">
-              <Image
-                src={slide.image || '/images/rx-pad.jpg'}
-                alt="Pharmaceutical Excellence"
-                fill
-                className="object-cover object-center filter blur-sm scale-105"
-                priority={index === 0}
-              />
-            </div>
-            {/* Geometric Pharma Accent Rings */}
-            <div className="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-blue-600/10 blur-3xl"></div>
-            <div className="absolute -bottom-24 -left-24 w-96 h-96 rounded-full bg-rose-600/10 blur-3xl"></div>
+          {/* Real Manufacturing Background Image with High Visual Clarity */}
+          <div className="absolute inset-0">
+            <Image
+              src={slide.image || '/images/manufacturing/cleanroom-facility.svg'}
+              alt={slide.title || 'Pharmaceutical Manufacturing Unit'}
+              fill
+              className="object-cover object-center scale-100"
+              priority={index === 0}
+            />
+            {/* Elegant Gradient Mask: Left side solid dark for high contrast text readability, right side transparent so real manufacturing machines and cleanroom are clearly visible! */}
+            <div className="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-950/85 to-transparent md:to-slate-950/20" />
+            <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-slate-950/40" />
           </div>
 
           {/* Slide Content (Clean and focused, not overcrowded with text) */}

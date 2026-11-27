@@ -7,7 +7,7 @@ export const dynamic = 'force-dynamic';
 export const revalidate = 0;
 
 export const metadata = {
-  title: 'Pharmaceutical Formulations & Product Catalog | DRA PHARMACEUTICAL',
+  title: 'Pharmaceutical Products & Medicine Catalog | DRA PHARMACEUTICAL',
   description:
     'Explore WHO-GMP certified medicine catalog by DRA PHARMACEUTICAL including Dranac-Forte TC, Lactaloss-DSF, and D-P. High quality tablets, syrups, and formulations.',
   keywords:
@@ -16,9 +16,9 @@ export const metadata = {
     canonical: '/products',
   },
   openGraph: {
-    title: 'Pharmaceutical Formulations & Medicines | DRA PHARMACEUTICAL',
+    title: 'Pharmaceutical Products & Medicines | DRA PHARMACEUTICAL',
     description:
-      'Certified pharmaceutical formulation catalog including Dranac-Forte TC, Lactaloss-DSF, and D-P.',
+      'Certified pharmaceutical product catalog including Dranac-Forte TC, Lactaloss-DSF, and D-P.',
     images: [{ url: '/images/dra-logo.svg', alt: 'DRA Pharmaceutical Products' }],
   },
 };
@@ -54,10 +54,10 @@ export default function ProductsPage() {
         <div className="text-center max-w-3xl mx-auto space-y-4">
           <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-100 text-blue-900 text-xs font-bold uppercase tracking-wider">
             <Pill className="w-3.5 h-3.5 text-blue-700" />
-            <span>Formulation Catalogue</span>
+            <span>Product Catalog</span>
           </div>
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-900 tracking-tight">
-            Our Pharmaceutical Formulations
+            Our Pharmaceutical Products
           </h1>
           <p className="text-base text-slate-600 font-light">
             Every product is manufactured with high-grade active pharmaceutical ingredients (APIs),

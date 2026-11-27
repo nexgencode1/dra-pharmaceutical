@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="100%" height="100%">
+  <defs>
+    <linearGradient id="facilityBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#091e3a"/>
+      <stop offset="40%" stop-color="#0f2b48"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <linearGradient id="steelGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#cbd5e1"/>
+      <stop offset="30%" stop-color="#f8fafc"/>
+      <stop offset="70%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+    <linearGradient id="glassGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="floorGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <!-- Cleanroom Wall Background -->
+  <rect width="1200" height="800" fill="url(#facilityBg)"/>
+
+  <!-- Cleanroom Panel Grid -->
+  <g stroke="#38bdf8" stroke-width="1" stroke-opacity="0.15">
+    <line x1="0" y1="150" x2="1200" y2="150"/>
+    <line x1="0" y1="300" x2="1200" y2="300"/>
+    <line x1="0" y1="450" x2="1200" y2="450"/>
+    <line x1="200" y1="0" x2="200" y2="550"/>
+    <line x1="400" y1="0" x2="400" y2="550"/>
+    <line x1="600" y1="0" x2="600" y2="550"/>
+    <line x1="800" y1="0" x2="800" y2="550"/>
+    <line x1="1000" y1="0" x2="1000" y2="550"/>
+  </g>
+
+  <!-- Epoxy Seamless Cleanroom Floor -->
+  <polygon points="0,520 1200,520 1200,800 0,800" fill="url(#floorGrad)"/>
+  <line x1="0" y1="520" x2="1200" y2="520" stroke="#0ea5e9" stroke-width="3" stroke-opacity="0.6"/>
+
+  <!-- Overhead Laminar Air Flow / HEPA Filter Units -->
+  <g fill="#0f172a" stroke="#0284c7" stroke-width="2">
+    <rect x="150" y="20" width="220" height="40" rx="4"/>
+    <rect x="490" y="20" width="220" height="40" rx="4"/>
+    <rect x="830" y="20" width="220" height="40" rx="4"/>
+  </g>
+  <g fill="#38bdf8" opacity="0.6">
+    <rect x="170" y="55" width="180" height="4" rx="2" filter="url(#glow)"/>
+    <rect x="510" y="55" width="180" height="4" rx="2" filter="url(#glow)"/>
+    <rect x="850" y="55" width="180" height="4" rx="2" filter="url(#glow)"/>
+  </g>
+
+  <!-- Large Stainless Steel Formulation Bioreactor / Tablet Processing Vessels -->
+  <!-- Vessel 1 (Left) -->
+  <g transform="translate(100, 180)">
+    <rect x="40" y="40" width="160" height="280" rx="20" fill="url(#steelGrad)" stroke="#475569" stroke-width="3"/>
+    <ellipse cx="120" cy="40" rx="80" ry="24" fill="#e2e8f0" stroke="#475569" stroke-width="3"/>
+    <rect x="90" y="10" width="60" height="30" fill="url(#steelGrad)"/>
+    <rect x="100" y="0" width="40" height="15" rx="4" fill="#38bdf8" opacity="0.8"/>
+    <!-- Sight Glass Viewport -->
+    <circle cx="120" cy="140" r="28" fill="#0284c7" stroke="#ffffff" stroke-width="4"/>
+    <circle cx="120" cy="140" r="22" fill="#38bdf8" opacity="0.7"/>
+    <!-- Support Legs -->
+    <rect x="50" y="320" width="20" height="80" fill="#64748b"/>
+    <rect x="170" y="320" width="20" height="80" fill="#64748b"/>
+    <rect x="40" y="390" width="40" height="12" rx="4" fill="#475569"/>
+    <rect x="160" y="390" width="40" height="12" rx="4" fill="#475569"/>
+    <!-- Pressure Gauge -->
+    <circle cx="180" cy="80" r="14" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+    <line x1="180" y1="80" x2="188" y2="74" stroke="#dc2626" stroke-width="2"/>
+  </g>
+
+  <!-- Automated Rotary Tablet Compression & Blister Packaging Line (Center) -->
+  <g transform="translate(420, 260)">
+    <!-- Stainless Steel Machine Base -->
+    <rect x="0" y="120" width="360" height="180" rx="12" fill="url(#steelGrad)" stroke="#334155" stroke-width="3"/>
+    
+    <!-- Transparent Isolator Enclosure Shield -->
+    <rect x="20" y="0" width="320" height="120" rx="8" fill="url(#glassGrad)" stroke="#38bdf8" stroke-width="2"/>
+    
+    <!-- Conveyor Track -->
+    <rect x="-60" y="190" width="480" height="24" rx="4" fill="#1e293b" stroke="#0ea5e9" stroke-width="1.5"/>
+    
+    <!-- Blister Foil Strips moving on track -->
+    <g fill="#e2e8f0" stroke="#94a3b8" stroke-width="1">
+      <rect x="-40" y="194" width="40" height="16" rx="2"/>
+      <rect x="20" y="194" width="40" height="16" rx="2"/>
+      <rect x="80" y="194" width="40" height="16" rx="2"/>
+      <rect x="140" y="194" width="40" height="16" rx="2"/>
+      <rect x="200" y="194" width="40" height="16" rx="2"/>
+      <rect x="260" y="194" width="40" height="16" rx="2"/>
+      <rect x="320" y="194" width="40" height="16" rx="2"/>
+      <rect x="380" y="194" width="40" height="16" rx="2"/>
+    </g>
+
+    <!-- Rotary Press Turret -->
+    <circle cx="180" cy="60" r="45" fill="url(#steelGrad)" stroke="#0284c7" stroke-width="3"/>
+    <circle cx="180" cy="60" r="28" fill="#0f172a"/>
+    <circle cx="180" cy="60" r="12" fill="#38bdf8" filter="url(#glow)"/>
+
+    <!-- Digital Touch Control HMI Screen -->
+    <rect x="290" y="30" width="60" height="70" rx="6" fill="#0f172a" stroke="#38bdf8" stroke-width="2"/>
+    <rect x="295" y="35" width="50" height="40" fill="#0369a1"/>
+    <path d="M298 55 L310 45 L320 58 L332 40 L342 50" fill="none" stroke="#38bdf8" stroke-width="2"/>
+    <circle cx="310" cy="85" r="3" fill="#22c55e"/>
+    <circle cx="330" cy="85" r="3" fill="#ef4444"/>
+  </g>
+
+  <!-- Cleanroom Operator / Pharmacist in Sterile PPE (Right) -->
+  <g transform="translate(900, 280)">
+    <!-- Cleanroom Jumpsuit Head Hood -->
+    <ellipse cx="60" cy="50" rx="26" ry="30" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+    <!-- Face Mask & Goggles -->
+    <rect x="45" y="40" width="30" height="14" rx="4" fill="#0284c7" opacity="0.8"/>
+    <rect x="42" y="58" width="36" height="16" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+    <!-- Body in Sterile Cleanroom Suit -->
+    <path d="M25,85 Q60,75 95,85 L110,260 L10,260 Z" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+    <!-- Sterile Blue Gloves -->
+    <circle cx="15" cy="180" r="12" fill="#0284c7"/>
+    <circle cx="105" cy="170" r="12" fill="#0284c7"/>
+    <!-- Inspection Clipboard -->
+    <rect x="75" y="140" width="35" height="50" rx="3" fill="#334155" transform="rotate(-15, 75, 140)"/>
+    <rect x="80" y="145" width="25" height="38" rx="2" fill="#ffffff" transform="rotate(-15, 75, 140)"/>
+  </g>
+
+  <!-- Overlay Badge -->
+  <g transform="translate(60, 680)">
+    <rect x="0" y="0" width="580" height="70" rx="16" fill="#091e3a" fill-opacity="0.9" stroke="#0284c7" stroke-width="2"/>
+    <circle cx="45" cy="35" r="20" fill="#0284c7"/>
+    <text x="45" y="42" font-family="system-ui, sans-serif" font-size="20" font-weight="900" fill="#ffffff" text-anchor="middle">✓</text>
+    <text x="80" y="30" font-family="system-ui, sans-serif" font-size="16" font-weight="900" fill="#ffffff">DRA PHARMACEUTICAL • MANUFACTURING PLANT</text>
+    <text x="80" y="52" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#38bdf8">Zirakpur Unit (Punjab) • Certified WHO-GMP &amp; ISO 9001:2015 Compliant</text>
+  </g>
+</svg>

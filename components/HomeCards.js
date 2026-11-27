@@ -15,10 +15,10 @@ export default function HomeCards({ products, whatsappNumber }) {
         <div className="text-center max-w-2xl mx-auto mb-12 sm:mb-16">
           <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-100 text-blue-800 text-xs font-bold uppercase tracking-wider mb-3">
             <Sparkles className="w-3.5 h-3.5 text-blue-600" />
-            <span>Featured Formulations</span>
+            <span>Featured Products</span>
           </div>
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900 tracking-tight">
-            Our Core Flagship Formulations
+            Our Core Flagship Products
           </h2>
           <p className="mt-3 text-slate-600 text-sm sm:text-base">
             Manufactured to stringent pharmacopeial standards, formulated for verified bio-availability and trusted clinical efficacy.
@@ -89,7 +89,7 @@ export default function HomeCards({ products, whatsappNumber }) {
                       className="w-full flex items-center justify-center gap-2 bg-blue-900 hover:bg-blue-800 text-white text-xs font-bold py-2.5 px-4 rounded-xl shadow-sm transition-colors"
                     >
                       <FileText className="w-3.5 h-3.5" />
-                      <span>View Formulation Details</span>
+                      <span>View Product Details</span>
                     </Link>
 
                     <a
@@ -114,7 +114,7 @@ export default function HomeCards({ products, whatsappNumber }) {
             href="/products"
             className="inline-flex items-center gap-3 bg-gradient-to-r from-blue-700 via-blue-800 to-indigo-900 hover:from-blue-800 hover:to-indigo-950 text-white font-bold text-sm sm:text-base px-8 py-4 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-0.5"
           >
-            <span>Explore All Formulations & Dosage Forms</span>
+            <span>Explore All Products</span>
             <ArrowRight className="w-5 h-5 text-blue-200" />
           </Link>
           <p className="mt-3 text-xs text-slate-500">

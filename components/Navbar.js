@@ -27,8 +27,8 @@ export default function Navbar({ initialData }) {
   const navLinks = [
     { name: 'Home', href: '/' },
     { name: 'About Us', href: '/about' },
-    { name: 'Formulations', href: '/products' },
-    { name: 'Contact & Locations', href: '/contact' },
+    { name: 'Products', href: '/products' },
+    { name: 'Contact', href: '/contact' },
   ];
 
   return (
@@ -160,22 +160,12 @@ export default function Navbar({ initialData }) {
 
             {/* Right Action Buttons */}
             <div className="hidden lg:flex items-center gap-3">
-              <a
-                href={`https://wa.me/91${whatsapp}?text=Hello%20DRA%20Pharmaceutical,%20I%20would%20like%20to%20inquire%20about%20your%20products%20and%20distribution.`}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold px-4 py-2 rounded-lg shadow-sm transition-all hover:shadow"
-              >
-                <MessageCircle className="w-4 h-4" />
-                <span>WhatsApp Inquiry</span>
-              </a>
-
               <Link
                 href="/contact"
-                className="inline-flex items-center gap-1.5 bg-gradient-to-r from-blue-900 to-slate-900 hover:from-blue-800 hover:to-slate-800 text-white text-xs font-bold px-4 py-2 rounded-lg shadow-sm transition-all hover:shadow"
+                className="inline-flex items-center gap-1.5 bg-gradient-to-r from-blue-700 to-indigo-800 hover:from-blue-800 hover:to-indigo-900 text-white text-xs font-bold px-4 py-2.5 rounded-xl shadow-md transition-all hover:shadow-lg"
               >
                 <span>Franchise & Stockist</span>
-                <ChevronRight className="w-3.5 h-3.5 text-blue-300" />
+                <ChevronRight className="w-3.5 h-3.5 text-blue-200" />
               </Link>
             </div>
 
@@ -221,21 +211,11 @@ export default function Navbar({ initialData }) {
               );
             })}
 
-            <div className="pt-4 border-t border-slate-100 space-y-2">
-              <a
-                href={`https://wa.me/91${whatsapp}?text=Hello%20DRA%20Pharmaceutical,%20I%20would%20like%20to%20inquire%20about%20your%20products.`}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-full flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold py-2.5 px-4 rounded-lg shadow-sm"
-              >
-                <MessageCircle className="w-4 h-4" />
-                <span>WhatsApp Inquiry</span>
-              </a>
-
+            <div className="pt-3 border-t border-slate-100">
               <Link
                 href="/contact"
                 onClick={() => setMobileMenuOpen(false)}
-                className="w-full flex items-center justify-center gap-2 bg-slate-900 hover:bg-slate-800 text-white text-sm font-bold py-2.5 px-4 rounded-lg shadow-sm"
+                className="w-full flex items-center justify-center gap-2 bg-blue-700 hover:bg-blue-800 text-white text-sm font-bold py-2.5 px-4 rounded-xl shadow-sm"
               >
                 <span>Contact Head Office & Units</span>
               </Link>

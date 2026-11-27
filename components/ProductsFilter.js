@@ -67,7 +67,7 @@ export default function ProductsFilter({ products, whatsappNumber }) {
       {filtered.length === 0 ? (
         <div className="bg-white rounded-2xl p-12 text-center border border-slate-200">
           <Pill className="w-12 h-12 text-slate-300 mx-auto mb-3" />
-          <h3 className="text-base font-bold text-slate-800">No matching formulations found</h3>
+          <h3 className="text-base font-bold text-slate-800">No matching products found</h3>
           <p className="text-xs text-slate-500 mt-1">
             Try adjusting your search query or select "All" categories.
           </p>
@@ -143,7 +143,7 @@ export default function ProductsFilter({ products, whatsappNumber }) {
                       className="w-full flex items-center justify-center gap-2 bg-blue-900 hover:bg-blue-800 text-white text-xs font-bold py-2.5 px-4 rounded-xl shadow-sm transition-colors"
                     >
                       <FileText className="w-3.5 h-3.5" />
-                      <span>View Formulation Details</span>
+                      <span>View Product Details</span>
                     </Link>
 
                     <a

@@ -122,7 +122,7 @@ export default function Footer({ initialData }) {
                 <Link href="/about" className="hover:text-blue-400 transition-colors">About Company & Executive Leadership</Link>
               </li>
               <li>
-                <Link href="/products" className="hover:text-blue-400 transition-colors">All Pharmaceutical Formulations</Link>
+                <Link href="/products" className="hover:text-blue-400 transition-colors">All Pharmaceutical Products</Link>
               </li>
               <li>
                 <Link href="/contact" className="hover:text-blue-400 transition-colors">Contact Head Office & Manufacturing</Link>

@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="100%" height="100%">
+  <defs>
+    <linearGradient id="labBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#064e3b"/>
+      <stop offset="50%" stop-color="#065f46"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="benchTop" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+    <linearGradient id="liquidBlue" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <linearGradient id="liquidAmber" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+    <filter id="labGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <!-- Lab Background -->
+  <rect width="1200" height="800" fill="url(#labBg)"/>
+
+  <!-- Clean Laboratory Wall Panels -->
+  <g stroke="#34d399" stroke-width="1" stroke-opacity="0.15">
+    <line x1="0" y1="200" x2="1200" y2="200"/>
+    <line x1="0" y1="400" x2="1200" y2="400"/>
+    <line x1="300" y1="0" x2="300" y2="520"/>
+    <line x1="600" y1="0" x2="600" y2="520"/>
+    <line x1="900" y1="0" x2="900" y2="520"/>
+  </g>
+
+  <!-- Lab Workstation Countertop -->
+  <rect x="0" y="480" width="1200" height="60" fill="url(#benchTop)" stroke="#94a3b8" stroke-width="2"/>
+  <rect x="0" y="540" width="1200" height="260" fill="#0f172a" stroke="#1e293b" stroke-width="2"/>
+
+  <!-- HPLC Analytical Chromatography Tower (Left Center) -->
+  <g transform="translate(180, 160)">
+    <rect x="0" y="0" width="180" height="320" rx="10" fill="#f8fafc" stroke="#64748b" stroke-width="3"/>
+    <!-- Modules of HPLC -->
+    <rect x="10" y="15" width="160" height="60" rx="6" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="1.5"/>
+    <text x="25" y="45" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#0f172a">HPLC QUATERNARY PUMP</text>
+    <rect x="10" y="85" width="160" height="65" rx="6" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="1.5"/>
+    <text x="25" y="115" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#0f172a">AUTOSAMPLER UNIT</text>
+    <rect x="10" y="160" width="160" height="65" rx="6" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="1.5"/>
+    <text x="25" y="190" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#0f172a">COLUMN COMPARTMENT</text>
+    <rect x="10" y="235" width="160" height="70" rx="6" fill="#0f172a"/>
+    <text x="25" y="265" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#34d399">UV-VIS DETECTOR: ACTIVE</text>
+    <circle cx="150" cy="260" r="5" fill="#10b981" filter="url(#labGlow)"/>
+
+    <!-- Solvent Reservoir Bottles on top -->
+    <rect x="25" y="-50" width="35" height="50" rx="6" fill="#38bdf8" opacity="0.6" stroke="#ffffff" stroke-width="1"/>
+    <rect x="75" y="-50" width="35" height="50" rx="6" fill="#fbbf24" opacity="0.6" stroke="#ffffff" stroke-width="1"/>
+    <rect x="125" y="-50" width="35" height="50" rx="6" fill="#a7f3d0" opacity="0.6" stroke="#ffffff" stroke-width="1"/>
+  </g>
+
+  <!-- Spectrophotometer & Analytical Balance (Center) -->
+  <g transform="translate(420, 320)">
+    <!-- Spectrophotometer Body -->
+    <rect x="0" y="60" width="220" height="100" rx="10" fill="#f1f5f9" stroke="#475569" stroke-width="2"/>
+    <rect x="20" y="80" width="80" height="60" rx="6" fill="#047857"/>
+    <text x="30" y="115" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#ffffff">99.8% ASSAY</text>
+    <circle cx="150" cy="110" r="16" fill="#e2e8f0" stroke="#94a3b8" stroke-width="2"/>
+
+    <!-- Volumetric Flasks with Therapeutic Formulations -->
+    <g transform="translate(260, 40)">
+      <path d="M30,0 L40,0 L40,40 L65,85 L5,85 L30,40 Z" fill="none" stroke="#ffffff" stroke-width="2"/>
+      <path d="M10,83 L60,83 L48,50 L22,50 Z" fill="url(#liquidBlue)" opacity="0.85"/>
+      <!-- Graduations -->
+      <line x1="25" y1="65" x2="45" y2="65" stroke="#ffffff" stroke-width="1" opacity="0.7"/>
+    </g>
+
+    <g transform="translate(340, 40)">
+      <path d="M30,0 L40,0 L40,40 L65,85 L5,85 L30,40 Z" fill="none" stroke="#ffffff" stroke-width="2"/>
+      <path d="M10,83 L60,83 L48,50 L22,50 Z" fill="url(#liquidAmber)" opacity="0.85"/>
+    </g>
+  </g>
+
+  <!-- High-Precision Digital Microscope (Right) -->
+  <g transform="translate(860, 240)">
+    <rect x="40" y="200" width="120" height="40" rx="6" fill="#334155"/>
+    <rect x="85" y="60" width="30" height="140" fill="#64748b"/>
+    <rect x="50" y="20" width="100" height="50" rx="8" fill="#1e293b"/>
+    <!-- Dual Eyepieces -->
+    <rect x="60" y="-20" width="16" height="40" rx="4" fill="#0f172a" transform="rotate(-15, 60, 0)"/>
+    <rect x="100" y="-20" width="16" height="40" rx="4" fill="#0f172a" transform="rotate(15, 100, 0)"/>
+    <!-- Specimen Stage -->
+    <rect x="50" y="140" width="100" height="12" rx="3" fill="#0284c7"/>
+    <circle cx="100" cy="146" r="4" fill="#ffffff" filter="url(#labGlow)"/>
+  </g>
+
+  <!-- Overlay Quality Badge -->
+  <g transform="translate(60, 680)">
+    <rect x="0" y="0" width="580" height="70" rx="16" fill="#064e3b" fill-opacity="0.9" stroke="#10b981" stroke-width="2"/>
+    <circle cx="45" cy="35" r="20" fill="#10b981"/>
+    <text x="45" y="42" font-family="system-ui, sans-serif" font-size="20" font-weight="900" fill="#ffffff" text-anchor="middle">★</text>
+    <text x="80" y="30" font-family="system-ui, sans-serif" font-size="16" font-weight="900" fill="#ffffff">DRA ANALYTICAL QUALITY CONTROL LABORATORY</text>
+    <text x="80" y="52" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#a7f3d0">100% Raw Material &amp; Finished Product Assay Verification</text>
+  </g>
+</svg>
