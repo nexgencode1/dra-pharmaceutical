@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#064e3b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="bottleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#78350f"/>
+      <stop offset="50%" stop-color="#b45309"/>
+      <stop offset="100%" stop-color="#451a03"/>
+    </linearGradient>
+    <linearGradient id="labelGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f0fdf4"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="16" stdDeviation="20" flood-color="#000000" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="600" height="450" fill="url(#bgGrad)"/>
+  <circle cx="480" cy="120" r="160" fill="#10b981" opacity="0.08"/>
+
+  <!-- Bottle & Packaging Composition -->
+  <g transform="translate(180, 40)" filter="url(#shadow)">
+    <!-- Bottle Cap -->
+    <rect x="80" y="10" width="80" height="30" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="80" y="24" width="80" height="4" fill="#e2e8f0"/>
+    <rect x="80" y="32" width="80" height="4" fill="#e2e8f0"/>
+    <!-- Measuring Cup on top -->
+    <path d="M70 5 L170 5 L160 38 L80 38 Z" fill="none" stroke="#38bdf8" stroke-width="2" opacity="0.6"/>
+
+    <!-- Bottle Neck -->
+    <rect x="95" y="40" width="50" height="25" fill="url(#bottleGrad)"/>
+
+    <!-- Bottle Main Body -->
+    <rect x="40" y="65" width="160" height="250" rx="20" fill="url(#bottleGrad)"/>
+
+    <!-- Bottle Label -->
+    <rect x="45" y="100" width="150" height="185" rx="8" fill="url(#labelGrad)"/>
+
+    <!-- DP Logo on Label -->
+    <g transform="translate(55, 110)">
+      <rect x="0" y="0" width="26" height="26" rx="6" fill="#1e3a8a"/>
+      <text x="13" y="18" font-family="system-ui, sans-serif" font-size="12" font-weight="900" fill="#ffffff" text-anchor="middle">DP</text>
+      <text x="32" y="12" font-family="system-ui, sans-serif" font-size="8" font-weight="900" fill="#0f172a">DRA PHARMA</text>
+      <text x="32" y="22" font-family="system-ui, sans-serif" font-size="6" font-weight="700" fill="#dc2626">STARZAC FORMULATION</text>
+    </g>
+
+    <!-- Product Label Content -->
+    <text x="120" y="160" font-family="system-ui, sans-serif" font-size="16" font-weight="900" fill="#065f46" text-anchor="middle">LACTALOSS-DSF</text>
+    <rect x="65" y="168" width="110" height="16" rx="8" fill="#10b981"/>
+    <text x="120" y="180" font-family="system-ui, sans-serif" font-size="8" font-weight="800" fill="#ffffff" text-anchor="middle">SUGAR-FREE SYRUP</text>
+
+    <text x="120" y="202" font-family="system-ui, sans-serif" font-size="8" font-weight="700" fill="#334155" text-anchor="middle">Lactulose Oral Solution USP</text>
+    <text x="120" y="216" font-family="system-ui, sans-serif" font-size="9" font-weight="800" fill="#0f172a" text-anchor="middle">10 gm / 15 ml</text>
+
+    <!-- Features on label -->
+    <rect x="55" y="230" width="130" height="40" rx="6" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1"/>
+    <text x="120" y="244" font-family="system-ui, sans-serif" font-size="7.5" font-weight="700" fill="#047857" text-anchor="middle">✓ Diabetic &amp; Cardiac Friendly</text>
+    <text x="120" y="258" font-family="system-ui, sans-serif" font-size="7.5" font-weight="700" fill="#047857" text-anchor="middle">✓ Gentle Osmotic Laxative</text>
+
+    <!-- Net Content -->
+    <text x="120" y="295" font-family="system-ui, sans-serif" font-size="9" font-weight="800" fill="#ffffff" text-anchor="middle">200 ml PET BOTTLE</text>
+  </g>
+
+  <!-- Super Stockist Badge -->
+  <g transform="translate(180, 385)">
+    <rect x="0" y="0" width="240" height="34" rx="17" fill="#064e3b" stroke="#059669" stroke-width="1"/>
+    <circle cx="18" cy="17" r="8" fill="#eab308"/>
+    <text x="18" y="21" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="900" fill="#000000" text-anchor="middle">★</text>
+    <text x="36" y="21" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#e2e8f0">Super Stockist: <tspan fill="#facc15" font-weight="800">Sandra Pharma</tspan></text>
+  </g>
+</svg>

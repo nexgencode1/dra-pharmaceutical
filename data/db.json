@@ -1,0 +1,256 @@
+{
+  "company": {
+    "name": "DRA PHARMACEUTICAL",
+    "division": "A Division Starzac Formulation",
+    "tagline": "Pioneering Quality Formulations & Patient Well-being",
+    "subTagline": "WHO-GMP Compliant Manufacturing & Trusted Healthcare Products",
+    "slogan": "Thank You DOCTOR",
+    "logo": "/images/dra-logo.svg"
+  },
+  "headOffice": {
+    "title": "Head Office & Corporate Inquiries",
+    "address": "Ashok Nagar, Manjhanpur, Kaushambi, Uttar Pradesh - 212207",
+    "landmark": "In front of Naveen Mandi, Ashok Nagar",
+    "phone": "8858576367",
+    "phoneDisplay": "+91 88585 76367",
+    "whatsapp": "8858576367",
+    "email": "contact@drapharmaceutical.com",
+    "workingHours": "Monday - Saturday: 9:00 AM - 7:00 PM"
+  },
+  "manufacturingUnit": {
+    "title": "Manufacturing & Registered Facility",
+    "address": "Wadhawa Nagar, SCF-2 First Floor, Near Hotel Sangam, Dhakoli, Zirakpur, SAS Nagar, Punjab - 140603",
+    "phone": "9452576367",
+    "phoneDisplay": "+91 94525 76367",
+    "accreditation": "ISO 9001:2015 & WHO-GMP Certified Unit"
+  },
+  "superStockist": {
+    "name": "Sandra Pharma",
+    "title": "Our Super Stockist",
+    "tagline": "Authorised Prime Supply Chain & Regional Distribution Partner",
+    "phone": "8858576367"
+  },
+  "executives": {
+    "director": {
+      "name": "Sharvan Singh",
+      "role": "Director",
+      "phone": "9452576367",
+      "phoneDisplay": "+91 94525 76367",
+      "email": "director@drapharmaceutical.com",
+      "image": "",
+      "qualification": "Pharma Industry Visionary & Managing Director",
+      "experience": "15+ Years in Pharmaceutical Formulations & Distribution",
+      "quote": "Our mission is to empower healthcare professionals with superior, precision-manufactured pharmaceuticals that enhance clinical outcomes and elevate patient health across every corner of India.",
+      "message": "At DRA Pharmaceutical, excellence is not an option; it is our foundational baseline. Every tablet and suspension bearing the DP hallmark passes through rigorous quality checks conforming to national pharmacopeia standards. We are honored to work in collaboration with doctors, healthcare institutions, and our super stockists to create a healthier future."
+    },
+    "manager": {
+      "name": "Kuvar Singh",
+      "role": "General Manager (Operations & Logistics)",
+      "phone": "8400204550",
+      "phoneDisplay": "+91 84002 04550",
+      "email": "manager@drapharmaceutical.com",
+      "image": "",
+      "qualification": "Pharma Operations & Supply Chain Strategist",
+      "experience": "12+ Years in Batch Production, Dispatch & Distributor Relations",
+      "quote": "Uncompromising supply chain discipline, rapid order dispatch, and prompt doctor-distributor assistance form the backbone of our operations at DRA Pharmaceutical.",
+      "message": "We guarantee end-to-end transparency from our Zirakpur manufacturing hub down to pharmacy shelves. Our regional stockist ecosystem guarantees that critical treatments like Dranac-Forte TC, Lactaloss-DSF, and D-P are consistently available whenever healthcare professionals prescribe them."
+    }
+  },
+  "heroSlides": [
+    {
+      "id": "slide-1",
+      "badge": "Pioneering Formulation Excellence",
+      "title": "Precision Pharmaceuticals for Better Clinical Outcomes",
+      "subtitle": "WHO-GMP compliant manufacturing delivering certified therapeutic solutions trusted by healthcare professionals nationwide.",
+      "primaryBtnText": "Explore Formulations",
+      "primaryBtnLink": "/products",
+      "secondaryBtnText": "Contact Head Office",
+      "secondaryBtnLink": "/contact",
+      "bgGradient": "from-slate-900 via-blue-950 to-slate-900"
+    },
+    {
+      "id": "slide-2",
+      "badge": "Doctor Trusted Quality",
+      "title": "Advanced Pain Relief & Gastrointestinal Care",
+      "subtitle": "From Dranac-Forte TC to Lactaloss-DSF, formulated with strict analytical testing and verified therapeutic efficacy.",
+      "primaryBtnText": "View Product Catalogue",
+      "primaryBtnLink": "/products",
+      "secondaryBtnText": "Distributor Inquiries",
+      "secondaryBtnLink": "/contact",
+      "bgGradient": "from-blue-950 via-slate-900 to-indigo-950"
+    },
+    {
+      "id": "slide-3",
+      "badge": "Manufacturing & Distribution",
+      "title": "Robust Supply Network Powered by Super Stockist Sandra Pharma",
+      "subtitle": "Connecting our state-of-the-art Zirakpur manufacturing hub with Kaushambi head office and healthcare networks seamlessly.",
+      "primaryBtnText": "Partner With Us",
+      "primaryBtnLink": "/contact",
+      "secondaryBtnText": "Learn About Us",
+      "secondaryBtnLink": "/about",
+      "bgGradient": "from-slate-900 via-cyan-950 to-slate-900"
+    }
+  ],
+  "homeFeatures": [
+    {
+      "id": "feature-1",
+      "icon": "ShieldCheck",
+      "title": "WHO-GMP Standards",
+      "desc": "Produced under stringent sterile standards and modern pharmacopeial controls."
+    },
+    {
+      "id": "feature-2",
+      "icon": "Award",
+      "title": "Doctor Recommended",
+      "desc": "Trusted by prescribing doctors across northern and central regional medical corridors."
+    },
+    {
+      "id": "feature-3",
+      "icon": "Truck",
+      "title": "Super Stockist Network",
+      "desc": "Rapid dispatch and consistent supply guaranteed by Sandra Pharma."
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-1",
+      "slug": "dranac-forte-tc-tablets",
+      "name": "Dranac-Forte TC Tablets",
+      "genericName": "Trypsin Chymotrypsin, Paracetamol & Aceclofenac Tablets",
+      "composition": "Trypsin Chymotrypsin 50,000 Armour Units (AU) + Paracetamol 325 mg + Aceclofenac 100 mg",
+      "category": "Pain Management & Anti-Inflammatory",
+      "dosageForm": "Film Coated Tablet",
+      "packaging": "10 x 10 Alu-Alu Blister Strip",
+      "prescriptionRequired": true,
+      "featured": true,
+      "image": "/images/products/dranac-forte-tc.svg",
+      "shortDesc": "Triple-action therapeutic formulation combining proteolytic enzymes with selective COX-2 inhibitor and analgesic for rapid resolution of severe pain and edema.",
+      "indications": [
+        "Post-operative surgical pain and wound edema",
+        "Dental surgery and severe odontogenic inflammation",
+        "Orthopedic trauma, bone fractures & soft tissue sports injuries",
+        "Rheumatoid arthritis, osteoarthritis & acute lumbago",
+        "Deep muscular spasm and inflammatory swelling"
+      ],
+      "mechanism": "Trypsin-Chymotrypsin breaks down fibrin barriers around inflamed tissues, facilitating micro-capillary circulation and faster antibiotic/analgesic penetration. Aceclofenac selectively inhibits COX-2 enzymes to arrest inflammatory prostaglandins, while Paracetamol rapidly elevates pain thresholds centrally.",
+      "dosageGuidance": "As directed by the registered medical practitioner. Usually 1 tablet twice daily after meals. Swallow whole with water.",
+      "storageInstructions": "Store in a cool, dry place protected from light and moisture. Temperature not exceeding 25°C.",
+      "seoTitle": "Dranac-Forte TC Tablets - Trypsin Chymotrypsin, Aceclofenac & Paracetamol | DRA Pharmaceutical",
+      "seoDescription": "Buy Dranac-Forte TC Tablets by DRA Pharmaceutical. Potent triple-action pain relief combining Trypsin Chymotrypsin 50000 AU, Aceclofenac 100mg & Paracetamol 325mg.",
+      "seoKeywords": "Dranac Forte TC, Trypsin Chymotrypsin Paracetamol Aceclofenac, pain relief tablets, anti-inflammatory enzyme, DRA Pharmaceutical, Kaushambi pharma"
+    },
+    {
+      "id": "prod-2",
+      "slug": "lactaloss-dsf-syrup",
+      "name": "Lactaloss-DSF Syrup",
+      "genericName": "Lactulose 10gm / 15ml Syrup (Sugar-Free Oral Solution)",
+      "composition": "Each 15 ml contains: Lactulose USP 10 gm in a flavoured sugar-free syrup base",
+      "category": "Gastroenterology & Hepatic Care",
+      "dosageForm": "Sugar-Free Oral Solution / Syrup",
+      "packaging": "100 ml / 200 ml PET Bottle with Calibrated Measuring Cup",
+      "prescriptionRequired": true,
+      "featured": true,
+      "image": "/images/products/lactaloss-dsf.svg",
+      "shortDesc": "High-purity sugar-free osmotic laxative and prebiotic oral solution safe for diabetic patients, elderly care, and hepatic health.",
+      "indications": [
+        "Chronic, obstinate and habitual constipation",
+        "Prevention and treatment of Portal Systemic Encephalopathy (PSE)",
+        "Gentle bowel regulation in diabetic and cardiac patients",
+        "Post-operative bowel restoration and hemorrhoidal care",
+        "Pediatric and geriatric stool softening"
+      ],
+      "mechanism": "Lactulose passes unabsorbed into the colon where colonic bacteria hydrolyze it into low-molecular-weight organic acids (lactic, formic, acetic). This increases osmotic pressure, draws water into the colon lumen to soften stools naturally, and traps toxic ammonia as ammonium ions (NH4+) to prevent systemic absorption.",
+      "dosageGuidance": "Constipation: Adults 15ml to 30ml daily; Hepatic Encephalopathy: 30ml to 45ml 3-4 times daily or as prescribed by the physician.",
+      "storageInstructions": "Store below 25°C. Do not freeze. Keep container tightly closed after use.",
+      "seoTitle": "Lactaloss-DSF Syrup - Sugar-Free Lactulose 10gm Oral Solution | DRA Pharmaceutical",
+      "seoDescription": "Lactaloss-DSF Syrup by DRA Pharmaceutical. Gentle, diabetic-safe, non-habit-forming sugar-free Lactulose 10gm solution for chronic constipation & hepatic care.",
+      "seoKeywords": "Lactaloss DSF syrup, Lactulose 10g syrup, sugar free laxative, constipation medicine, DRA Pharmaceutical, hepatic encephalopathy syrup"
+    },
+    {
+      "id": "prod-3",
+      "slug": "d-p-tablets",
+      "name": "D-P Tablets",
+      "genericName": "Diclofenac Sodium 50mg & Paracetamol 325mg Tablets",
+      "composition": "Each film-coated tablet contains: Diclofenac Sodium IP 50 mg + Paracetamol IP 325 mg",
+      "category": "Analgesics & Antipyretics",
+      "dosageForm": "Film Coated Tablet",
+      "packaging": "10 x 10 Blister Pack",
+      "prescriptionRequired": true,
+      "featured": true,
+      "image": "/images/products/d-p-tablets.svg",
+      "shortDesc": "Gold-standard anti-inflammatory, analgesic, and antipyretic dual formulation for rapid relief from acute fever and painful musculoskeletal conditions.",
+      "indications": [
+        "Acute musculoskeletal pain, sprains and muscle strain",
+        "Arthritis, ankylosing spondylitis & cervical spondylosis",
+        "High-grade fever accompanied by bodily pain",
+        "Post-trauma pain and inflammatory dental conditions",
+        "ENT painful inflammations and migraine episodes"
+      ],
+      "mechanism": "Dual-action synergism: Diclofenac acts peripherally by inhibiting cyclooxygenase (COX-1 and COX-2) to suppress inflammatory prostaglandins, while Paracetamol works within the central nervous system to elevate pain threshold and cool the hypothalamus thermoregulatory centre.",
+      "dosageGuidance": "1 tablet twice or thrice daily with or immediately after food, or as directed by the registered physician.",
+      "storageInstructions": "Store protected from moisture and direct sunlight at a temperature not exceeding 30°C.",
+      "seoTitle": "D-P Tablets - Diclofenac Sodium 50mg & Paracetamol 325mg | DRA Pharmaceutical",
+      "seoDescription": "D-P Tablets manufactured by DRA Pharmaceutical. Fast-acting dual analgesic formula for arthritis, headache, fever, toothache and muscular aches.",
+      "seoKeywords": "D-P tablets, Diclofenac Paracetamol tablets, painkiller tablets, fever and body ache, DRA Pharmaceutical, Starzac formulation"
+    }
+  ],
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "What is DRA PHARMACEUTICAL and what is its parent formulation?",
+      "answer": "DRA PHARMACEUTICAL is a premier healthcare formulation company operating under the division of Starzac Formulation. We specialize in WHO-GMP compliant, high-efficacy pharmaceutical tablets, syrups, and specialized therapeutic formulations distributed across healthcare hubs in India."
+    },
+    {
+      "id": "faq-2",
+      "question": "Where are the Head Office and Manufacturing Facilities located?",
+      "answer": "Our Head Office is located at Ashok Nagar, Manjhanpur, Kaushambi (U.P.) - 212207 (Landmark: In front of Naveen Mandi, Ashok Nagar; Phone: +91-8858576367). Our Manufacturing & Registered Unit is stationed at Wadhawa Nagar, SCF-2 First Floor, Near Hotel Sangam, Dhakoli, Zirakpur, SAS Nagar, Punjab - 140603 (Phone: +91-9452576367)."
+    },
+    {
+      "id": "faq-3",
+      "question": "Who is the Super Stockist for DRA Pharmaceutical products?",
+      "answer": "Sandra Pharma is our authorized Super Stockist, managing primary warehousing, inventory allocation, and rapid regional supply logistics for doctors, hospitals, and pharmacies."
+    },
+    {
+      "id": "faq-4",
+      "question": "What key medicines are manufactured by DRA Pharmaceutical?",
+      "answer": "Our leading flagship products include Dranac-Forte TC (Trypsin Chymotrypsin 50000 AU + Paracetamol 325mg + Aceclofenac 100mg Tablets for severe pain and edema), Lactaloss-DSF (Sugar-free Lactulose 10gm Syrup for constipation and hepatic wellness), and D-P (Diclofenac 50mg + Paracetamol 325mg Tablets for acute fever and joint pain)."
+    },
+    {
+      "id": "faq-5",
+      "question": "How can doctors or distributors place inquiries or franchise orders?",
+      "answer": "Healthcare professionals, medical representatives, and stockists can reach out directly via our Head Office inquiry helpline at +91-8858576367 (Call & WhatsApp) or contact our Director Sharvan Singh (+91-9452576367) and General Manager Kuvar Singh (+91-8400204550)."
+    }
+  ],
+  "inquiries": [
+    {
+      "id": "inq-1",
+      "name": "Dr. R. K. Sharma",
+      "phone": "9876543210",
+      "email": "dr.rksharma@clinic.org",
+      "subject": "Dranac-Forte TC Clinical Samples & Stockist Inquiry",
+      "message": "Interested in Dranac-Forte TC tablets for orthopedic post-surgical patients. Please share local Kaushambi / Prayagraj distributor contact.",
+      "productSlug": "dranac-forte-tc-tablets",
+      "status": "New",
+      "createdAt": "2026-11-25T18:30:00.000Z"
+    }
+  ],
+  "seoSettings": {
+    "siteTitle": "DRA PHARMACEUTICAL | A Division Starzac Formulation",
+    "metaDescription": "DRA PHARMACEUTICAL - Certified pharmaceutical formulation company manufacturing Dranac-Forte TC, Lactaloss-DSF, and D-P. Head Office in Kaushambi & Manufacturing in Zirakpur.",
+    "metaKeywords": "DRA Pharmaceutical, Starzac Formulation, Dranac-Forte TC, Lactaloss-DSF, D-P tablets, Sandra Pharma stockist, Kaushambi pharma, Zirakpur pharma, WHO GMP pharmaceutical manufacturer",
+    "canonicalUrl": "https://drapharmaceutical.com",
+    "ogImage": "/images/dra-logo.svg",
+    "themeColor": "#091e3a",
+    "googleVerification": "",
+    "bingVerification": "",
+    "googleAnalyticsId": "",
+    "geoRegion": "IN-UP",
+    "geoPlacename": "Kaushambi, Uttar Pradesh, India",
+    "geoPosition": "25.5312;81.3789",
+    "icbm": "25.5312, 81.3789",
+    "manufacturingGeoRegion": "IN-PB",
+    "manufacturingGeoPlacename": "Zirakpur, SAS Nagar, Punjab, India",
+    "manufacturingGeoPosition": "30.6425;76.8173",
+    "manufacturingIcbm": "30.6425, 76.8173"
+  }
+}

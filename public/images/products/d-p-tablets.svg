@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#450a0a"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="packGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f8fafc"/>
+    </linearGradient>
+    <linearGradient id="redHeader" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#b91c1c"/>
+      <stop offset="100%" stop-color="#e11d48"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="16" stdDeviation="20" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="600" height="450" fill="url(#bgGrad)"/>
+  <circle cx="120" cy="300" r="150" fill="#e11d48" opacity="0.08"/>
+
+  <!-- Tablet Blister Box Composition -->
+  <g transform="translate(100, 55)" filter="url(#shadow)">
+    <rect x="0" y="0" width="400" height="270" rx="16" fill="url(#packGrad)" stroke="#cbd5e1" stroke-width="2"/>
+    
+    <!-- Top Red Banner -->
+    <rect x="0" y="0" width="400" height="56" rx="16" fill="url(#redHeader)"/>
+    <rect x="0" y="40" width="400" height="16" fill="url(#redHeader)"/>
+
+    <!-- DP Logo Icon -->
+    <g transform="translate(24, 10)">
+      <rect x="0" y="0" width="36" height="36" rx="8" fill="#ffffff"/>
+      <text x="18" y="24" font-family="system-ui, sans-serif" font-size="16" font-weight="900" fill="#b91c1c" text-anchor="middle">DP</text>
+    </g>
+
+    <text x="70" y="25" font-family="system-ui, sans-serif" font-size="14" font-weight="900" fill="#ffffff">DRA PHARMACEUTICAL</text>
+    <text x="70" y="41" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#fecdd3">A DIVISION STARZAC FORMULATION</text>
+    
+    <rect x="310" y="16" width="66" height="22" rx="11" fill="#ffffff"/>
+    <text x="343" y="31" font-family="system-ui, sans-serif" font-size="9" font-weight="800" fill="#b91c1c" text-anchor="middle">SCHEDULE H</text>
+
+    <!-- Product Branding -->
+    <g transform="translate(24, 85)">
+      <text x="0" y="30" font-family="system-ui, sans-serif" font-size="34" font-weight="900" fill="#0f172a" letter-spacing="-1">D - P</text>
+      <text x="90" y="30" font-family="system-ui, sans-serif" font-size="16" font-weight="800" fill="#b91c1c">TABLETS</text>
+
+      <rect x="0" y="42" width="352" height="3" fill="#b91c1c" rx="1.5"/>
+
+      <text x="0" y="65" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#1e293b">Diclofenac Sodium 50mg &amp; Paracetamol 325mg Tablets</text>
+      <text x="0" y="85" font-family="system-ui, sans-serif" font-size="10.5" font-weight="500" fill="#64748b">Potent Dual Analgesic &amp; Antipyretic Film Coated Tablets</text>
+    </g>
+
+    <!-- Blister Strip Pattern -->
+    <g transform="translate(24, 195)">
+      <rect x="0" y="0" width="352" height="55" rx="10" fill="#fff1f2" stroke="#fecdd3" stroke-width="1.5"/>
+      <circle cx="35" cy="27" r="15" fill="#ffffff" stroke="#e11d48" stroke-width="1.5"/>
+      <circle cx="75" cy="27" r="15" fill="#ffffff" stroke="#e11d48" stroke-width="1.5"/>
+      <circle cx="115" cy="27" r="15" fill="#ffffff" stroke="#e11d48" stroke-width="1.5"/>
+      <circle cx="155" cy="27" r="15" fill="#ffffff" stroke="#e11d48" stroke-width="1.5"/>
+
+      <text x="195" y="25" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#881337">10 x 10 Blister Strip</text>
+      <text x="195" y="42" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#16a34a">✓ WHO-GMP Tested Quality</text>
+    </g>
+  </g>
+
+  <!-- Super Stockist Badge -->
+  <g transform="translate(180, 380)">
+    <rect x="0" y="0" width="240" height="34" rx="17" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+    <circle cx="18" cy="17" r="8" fill="#eab308"/>
+    <text x="18" y="21" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="900" fill="#000000" text-anchor="middle">★</text>
+    <text x="36" y="21" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#e2e8f0">Super Stockist: <tspan fill="#facc15" font-weight="800">Sandra Pharma</tspan></text>
+  </g>
+</svg>
