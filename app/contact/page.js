@@ -358,11 +358,11 @@ export default function ContactPage() {
                 href={`tel:${director.phone}`}
                 className="p-4 rounded-2xl bg-white/10 hover:bg-white/20 transition-all border border-white/10 flex items-center gap-3 text-left group"
               >
-                <div className="w-10 h-10 rounded-full bg-rose-600 flex items-center justify-center shrink-0">
-                  <User className="w-5 h-5 text-white" />
+                <div className="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center shrink-0 border border-white/10">
+                  <User className="w-5 h-5 text-emerald-400" />
                 </div>
                 <div>
-                  <span className="text-[10px] text-rose-300 uppercase font-bold block">Director</span>
+                  <span className="text-[10px] text-emerald-300 uppercase font-bold block">Director</span>
                   <p className="text-sm font-bold text-white">{director.name}</p>
                   <p className="text-xs text-emerald-400 font-bold">{director.phoneDisplay}</p>
                 </div>
