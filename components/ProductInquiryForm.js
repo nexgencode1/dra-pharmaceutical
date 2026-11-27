@@ -94,7 +94,7 @@ export default function ProductInquiryForm({ product, headOfficePhone, whatsappN
               value={formData.name}
               onChange={(e) => setFormData({ ...formData, name: e.target.value })}
               placeholder="e.g. Dr. Sharvan Singh / Sandra Pharma"
-              className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs focus:ring-2 focus:ring-blue-600 focus:outline-none"
+              className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs focus:ring-2 focus:ring-emerald-600 focus:outline-none"
             />
           </div>
 
@@ -109,7 +109,7 @@ export default function ProductInquiryForm({ product, headOfficePhone, whatsappN
                 value={formData.phone}
                 onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
                 placeholder="e.g. 9452576367"
-                className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs focus:ring-2 focus:ring-blue-600 focus:outline-none"
+                className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs focus:ring-2 focus:ring-emerald-600 focus:outline-none"
               />
             </div>
             <div>
@@ -121,7 +121,7 @@ export default function ProductInquiryForm({ product, headOfficePhone, whatsappN
                 value={formData.city}
                 onChange={(e) => setFormData({ ...formData, city: e.target.value })}
                 placeholder="e.g. Kaushambi / Zirakpur"
-                className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs focus:ring-2 focus:ring-blue-600 focus:outline-none"
+                className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs focus:ring-2 focus:ring-emerald-600 focus:outline-none"
               />
             </div>
           </div>
@@ -135,14 +135,14 @@ export default function ProductInquiryForm({ product, headOfficePhone, whatsappN
               value={formData.message}
               onChange={(e) => setFormData({ ...formData, message: e.target.value })}
               placeholder="Specify requirements: samples, pricing, minimum order quantity, or dealership..."
-              className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs focus:ring-2 focus:ring-blue-600 focus:outline-none"
+              className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs focus:ring-2 focus:ring-emerald-600 focus:outline-none"
             ></textarea>
           </div>
 
           <button
             type="submit"
             disabled={loading}
-            className="w-full flex items-center justify-center gap-2 bg-blue-900 hover:bg-blue-800 text-white font-bold text-xs py-3 rounded-xl shadow-md transition-colors disabled:opacity-50"
+            className="w-full flex items-center justify-center gap-2 bg-gradient-to-r from-emerald-600 to-teal-700 hover:from-emerald-700 hover:to-teal-800 text-white font-bold text-xs py-3 rounded-xl shadow-md shadow-emerald-700/20 transition-all hover:shadow-lg disabled:opacity-50"
           >
             <Send className="w-3.5 h-3.5" />
             <span>{loading ? 'Submitting Inquiry...' : 'Submit Official Inquiry'}</span>

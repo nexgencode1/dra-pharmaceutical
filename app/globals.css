@@ -2,8 +2,9 @@
 
 :root {
   --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  --brand-navy: #091e3a;
-  --brand-blue: #0284c7;
+  --brand-navy: #064e3b;
+  --brand-blue: #059669;
+  --brand-green: #10b981;
   --brand-red: #e11d48;
 }
 

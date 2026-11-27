@@ -140,9 +140,9 @@ export default function ProductDetailPage({ params }) {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
         {/* Breadcrumb Navigation */}
         <nav className="flex items-center gap-2 text-xs text-slate-500">
-          <Link href="/" className="hover:text-blue-700">Home</Link>
+          <Link href="/" className="hover:text-emerald-700">Home</Link>
           <ChevronRight className="w-3.5 h-3.5" />
-          <Link href="/products" className="hover:text-blue-700">Products</Link>
+          <Link href="/products" className="hover:text-emerald-700">Products</Link>
           <ChevronRight className="w-3.5 h-3.5" />
           <span className="text-slate-900 font-bold truncate">{product.name}</span>
         </nav>
@@ -152,7 +152,7 @@ export default function ProductDetailPage({ params }) {
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-6 pb-6 border-b border-slate-100">
             <div className="space-y-2">
               <div className="flex flex-wrap items-center gap-2">
-                <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wide bg-blue-50 text-blue-800 border border-blue-200">
+                <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wide bg-emerald-50 text-emerald-800 border border-emerald-200">
                   <Pill className="w-3.5 h-3.5" />
                   {product.dosageForm || 'Tablets'}
                 </span>
@@ -186,7 +186,7 @@ export default function ProductDetailPage({ params }) {
           {/* Active Composition Box (Prominent) */}
           <div className="mt-6 p-5 rounded-2xl bg-slate-900 text-white flex flex-col sm:flex-row sm:items-center justify-between gap-4">
             <div>
-              <span className="text-[10px] font-bold text-blue-300 uppercase tracking-widest block mb-1">
+              <span className="text-[10px] font-bold text-emerald-300 uppercase tracking-widest block mb-1">
                 Standardized Active Salt Composition
               </span>
               <p className="text-sm sm:text-base font-bold text-white tracking-wide">
@@ -207,15 +207,15 @@ export default function ProductDetailPage({ params }) {
             {/* Overview & Therapeutic Description */}
             <div className="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/90 shadow-sm space-y-4">
               <h3 className="text-lg font-bold text-slate-900 flex items-center gap-2">
-                <FileText className="w-5 h-5 text-blue-600" />
+                <FileText className="w-5 h-5 text-emerald-600" />
                 <span>Therapeutic Description</span>
               </h3>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                 {product.shortDesc}
               </p>
               {product.mechanism && (
-                <div className="p-4 rounded-xl bg-blue-50/50 border border-blue-100 text-xs sm:text-sm text-slate-700 leading-relaxed">
-                  <strong className="text-blue-900 block mb-1 font-bold">Mechanism of Action:</strong>
+                <div className="p-4 rounded-xl bg-emerald-50/50 border border-emerald-100 text-xs sm:text-sm text-slate-700 leading-relaxed">
+                  <strong className="text-emerald-950 block mb-1 font-bold">Mechanism of Action:</strong>
                   {product.mechanism}
                 </div>
               )}
@@ -231,7 +231,7 @@ export default function ProductDetailPage({ params }) {
                 <ul className="space-y-2.5 text-xs sm:text-sm text-slate-700">
                   {product.indications.map((ind, i) => (
                     <li key={i} className="flex items-start gap-2.5">
-                      <span className="w-2 h-2 rounded-full bg-blue-600 mt-1.5 shrink-0"></span>
+                      <span className="w-2 h-2 rounded-full bg-emerald-600 mt-1.5 shrink-0"></span>
                       <span>{ind}</span>
                     </li>
                   ))}
@@ -319,7 +319,7 @@ export default function ProductDetailPage({ params }) {
                   className="flex items-center justify-between p-3 rounded-xl bg-slate-50 hover:bg-slate-100 transition-colors"
                 >
                   <span className="text-slate-600">Head Office Helpline</span>
-                  <strong className="text-blue-900">{headOffice.phoneDisplay}</strong>
+                  <strong className="text-emerald-800">{headOffice.phoneDisplay}</strong>
                 </a>
 
                 <a
@@ -352,7 +352,7 @@ export default function ProductDetailPage({ params }) {
               </div>
               <Link
                 href="/products"
-                className="text-xs font-bold text-blue-700 hover:text-blue-900 inline-flex items-center gap-1"
+                className="text-xs font-bold text-emerald-700 hover:text-emerald-900 inline-flex items-center gap-1"
               >
                 <span>All Products</span>
                 <ArrowRight className="w-4 h-4" />
@@ -366,7 +366,7 @@ export default function ProductDetailPage({ params }) {
                   className="bg-white p-5 rounded-2xl border border-slate-200/90 shadow-sm hover:shadow-md transition-all flex flex-col justify-between"
                 >
                   <div>
-                    <span className="text-[10px] font-bold text-blue-700 bg-blue-50 px-2.5 py-0.5 rounded-full inline-block mb-2">
+                    <span className="text-[10px] font-bold text-emerald-700 bg-emerald-50 px-2.5 py-0.5 rounded-full inline-block mb-2">
                       {p.category}
                     </span>
                     <h4 className="text-base font-bold text-slate-900">{p.name}</h4>
@@ -376,7 +376,7 @@ export default function ProductDetailPage({ params }) {
                     <span className="text-xs text-slate-400 font-medium">{p.packaging}</span>
                     <Link
                       href={`/product/${p.slug}`}
-                      className="text-xs font-bold text-blue-900 hover:underline inline-flex items-center gap-1"
+                      className="text-xs font-bold text-emerald-900 hover:underline inline-flex items-center gap-1"
                     >
                       <span>Details</span>
                       <ArrowRight className="w-3.5 h-3.5" />

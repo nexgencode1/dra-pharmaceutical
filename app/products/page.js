@@ -52,8 +52,8 @@ export default function ProductsPage() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
         {/* Header Banner */}
         <div className="text-center max-w-3xl mx-auto space-y-4">
-          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-100 text-blue-900 text-xs font-bold uppercase tracking-wider">
-            <Pill className="w-3.5 h-3.5 text-blue-700" />
+          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-100 text-emerald-950 text-xs font-bold uppercase tracking-wider">
+            <Pill className="w-3.5 h-3.5 text-emerald-700" />
             <span>Product Catalog</span>
           </div>
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-900 tracking-tight">
@@ -75,7 +75,7 @@ export default function ProductsPage() {
               Thank You DOCTOR
             </span>
             <span>•</span>
-            <span className="text-blue-900 font-bold">
+            <span className="text-emerald-900 font-bold">
               Stockist: {superStockist.name || 'Sandra Pharma'}
             </span>
           </div>

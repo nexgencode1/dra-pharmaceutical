@@ -84,8 +84,8 @@ export default function AboutPage() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
         {/* Page Header */}
         <div className="text-center max-w-3xl mx-auto space-y-4">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-100 text-blue-900 text-xs font-bold uppercase tracking-wider">
-            <Sparkles className="w-3.5 h-3.5 text-blue-700" />
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-100 text-emerald-950 text-xs font-bold uppercase tracking-wider">
+            <Sparkles className="w-3.5 h-3.5 text-emerald-700" />
             <span>Corporate Profile & Governance</span>
           </div>
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-900 tracking-tight">
@@ -102,7 +102,7 @@ export default function AboutPage() {
         <div className="bg-white rounded-3xl p-8 sm:p-12 border border-slate-200/90 shadow-sm relative overflow-hidden">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             <div className="lg:col-span-8 space-y-4">
-              <span className="text-xs font-extrabold text-blue-700 uppercase tracking-widest block">
+              <span className="text-xs font-extrabold text-emerald-700 uppercase tracking-widest block">
                 Quality & Pharmacopeial Benchmarks
               </span>
               <h2 className="text-2xl sm:text-3xl font-bold text-slate-900">
@@ -111,9 +111,9 @@ export default function AboutPage() {
               <p className="text-sm text-slate-600 leading-relaxed">
                 Founded on principles of scientific precision and patient safety, DRA PHARMACEUTICAL manufactures
                 formulations designed for maximum bioavailability and therapeutic relief. Our product portfolio—including
-                the widely prescribed <strong className="text-blue-900">Dranac-Forte TC</strong>,{' '}
-                <strong className="text-blue-900">Lactaloss-DSF</strong>, and{' '}
-                <strong className="text-blue-900">D-P</strong>—adheres strictly to WHO-GMP standards and schedule M
+                the widely prescribed <strong className="text-emerald-900">Dranac-Forte TC</strong>,{' '}
+                <strong className="text-emerald-900">Lactaloss-DSF</strong>, and{' '}
+                <strong className="text-emerald-900">D-P</strong>—adheres strictly to WHO-GMP standards and schedule M
                 guidelines.
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 text-xs">
@@ -137,7 +137,7 @@ export default function AboutPage() {
             </div>
 
             <div className="lg:col-span-4 bg-slate-50 p-6 rounded-2xl border border-slate-200 space-y-4 text-center">
-              <div className="w-16 h-16 mx-auto rounded-full bg-blue-900 text-white flex items-center justify-center shadow-md">
+              <div className="w-16 h-16 mx-auto rounded-full bg-emerald-900 text-white flex items-center justify-center shadow-md">
                 <Award className="w-8 h-8 text-amber-400" />
               </div>
               <div>
@@ -158,7 +158,7 @@ export default function AboutPage() {
             ========================================================================= */}
         <div className="space-y-8">
           <div className="text-center max-w-2xl mx-auto">
-            <span className="text-xs font-bold text-blue-700 uppercase tracking-widest block mb-1">
+            <span className="text-xs font-bold text-emerald-700 uppercase tracking-widest block mb-1">
               Executive Board
             </span>
             <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900">
@@ -174,9 +174,9 @@ export default function AboutPage() {
           <div className="w-full bg-white rounded-3xl border border-slate-200/90 shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden">
             <div className="grid grid-cols-1 lg:grid-cols-12 items-stretch">
               {/* Left Column: Photo OR Sophisticated Monogram Badge Fallback */}
-              <div className="lg:col-span-4 bg-gradient-to-br from-slate-950 via-blue-950 to-slate-900 p-8 sm:p-10 flex flex-col items-center justify-center text-center text-white relative min-h-[300px]">
+              <div className="lg:col-span-4 bg-gradient-to-br from-slate-950 via-emerald-950 to-slate-900 p-8 sm:p-10 flex flex-col items-center justify-center text-center text-white relative min-h-[300px]">
                 {/* Decorative background glow */}
-                <div className="absolute inset-0 bg-blue-600/10 blur-2xl pointer-events-none"></div>
+                <div className="absolute inset-0 bg-emerald-600/10 blur-2xl pointer-events-none"></div>
 
                 {director.image ? (
                   /* If image is uploaded: Display crisp image with elegant frame */
@@ -191,12 +191,12 @@ export default function AboutPage() {
                 ) : (
                   /* If NO image uploaded: Gorgeous executive monogram avatar that looks intentional & prestigious */
                   <div className="relative mb-5">
-                    <div className="w-36 h-36 sm:w-40 sm:h-40 rounded-full bg-gradient-to-tr from-blue-700 via-indigo-600 to-rose-600 p-1 shadow-2xl flex items-center justify-center">
+                    <div className="w-36 h-36 sm:w-40 sm:h-40 rounded-full bg-gradient-to-tr from-emerald-700 via-teal-600 to-rose-600 p-1 shadow-2xl flex items-center justify-center">
                       <div className="w-full h-full rounded-full bg-slate-900 flex flex-col items-center justify-center border-2 border-white/30">
                         <span className="text-4xl sm:text-5xl font-black text-white tracking-widest font-serif">
                           SS
                         </span>
-                        <span className="text-[10px] uppercase font-bold text-blue-300 tracking-wider mt-1">
+                        <span className="text-[10px] uppercase font-bold text-emerald-300 tracking-wider mt-1">
                           Director
                         </span>
                       </div>
@@ -224,7 +224,7 @@ export default function AboutPage() {
                 <div className="space-y-4">
                   <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-3">
                     <div>
-                      <span className="text-xs font-extrabold text-blue-700 uppercase tracking-widest block">
+                      <span className="text-xs font-extrabold text-emerald-700 uppercase tracking-widest block">
                         Executive Profile
                       </span>
                       <h4 className="text-xl sm:text-2xl font-black text-slate-900">
@@ -238,7 +238,7 @@ export default function AboutPage() {
                   </div>
 
                   {/* Director Quote */}
-                  <blockquote className="p-4 rounded-2xl bg-blue-50/60 border-l-4 border-blue-600 text-xs sm:text-sm text-slate-700 italic leading-relaxed">
+                  <blockquote className="p-4 rounded-2xl bg-emerald-50/60 border-l-4 border-emerald-600 text-xs sm:text-sm text-slate-700 italic leading-relaxed">
                     "{director.quote}"
                   </blockquote>
 
@@ -258,9 +258,9 @@ export default function AboutPage() {
                 <div className="pt-4 border-t border-slate-100 flex flex-wrap items-center gap-3">
                   <a
                     href={`tel:${director.phone}`}
-                    className="inline-flex items-center gap-2 bg-blue-900 hover:bg-blue-800 text-white text-xs sm:text-sm font-bold px-5 py-2.5 rounded-xl shadow-sm transition-all"
+                    className="inline-flex items-center gap-2 bg-emerald-800 hover:bg-emerald-700 text-white text-xs sm:text-sm font-bold px-5 py-2.5 rounded-xl shadow-sm transition-all"
                   >
-                    <Phone className="w-4 h-4 text-blue-300" />
+                    <Phone className="w-4 h-4 text-emerald-300" />
                     <span>Call Director: {director.phoneDisplay}</span>
                   </a>
 
@@ -287,14 +287,14 @@ export default function AboutPage() {
                 <div className="space-y-4">
                   <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-3">
                     <div>
-                      <span className="text-xs font-extrabold text-blue-700 uppercase tracking-widest block">
+                      <span className="text-xs font-extrabold text-emerald-700 uppercase tracking-widest block">
                         Operations & Supply Leadership
                       </span>
                       <h4 className="text-xl sm:text-2xl font-black text-slate-900">
                         {manager.name}
                       </h4>
                     </div>
-                    <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-50 text-blue-700 text-xs font-bold border border-blue-200">
+                    <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 text-xs font-bold border border-emerald-200">
                       <Factory className="w-3.5 h-3.5" />
                       <span>Plant & Logistics Head</span>
                     </span>
@@ -340,9 +340,9 @@ export default function AboutPage() {
               </div>
 
               {/* Right Column on Desktop: Photo OR Sophisticated Monogram Badge Fallback */}
-              <div className="lg:col-span-4 order-1 lg:order-2 bg-gradient-to-bl from-slate-900 via-slate-950 to-blue-950 p-8 sm:p-10 flex flex-col items-center justify-center text-center text-white relative min-h-[300px]">
+              <div className="lg:col-span-4 order-1 lg:order-2 bg-gradient-to-bl from-slate-900 via-slate-950 to-emerald-950 p-8 sm:p-10 flex flex-col items-center justify-center text-center text-white relative min-h-[300px]">
                 {/* Decorative background glow */}
-                <div className="absolute inset-0 bg-blue-500/10 blur-2xl pointer-events-none"></div>
+                <div className="absolute inset-0 bg-emerald-500/10 blur-2xl pointer-events-none"></div>
 
                 {manager.image ? (
                   /* If image is uploaded: Display crisp image with elegant frame */
@@ -357,7 +357,7 @@ export default function AboutPage() {
                 ) : (
                   /* If NO image uploaded: Gorgeous executive monogram avatar that looks intentional & prestigious */
                   <div className="relative mb-5">
-                    <div className="w-36 h-36 sm:w-40 sm:h-40 rounded-full bg-gradient-to-tr from-slate-700 via-blue-600 to-indigo-500 p-1 shadow-2xl flex items-center justify-center">
+                    <div className="w-36 h-36 sm:w-40 sm:h-40 rounded-full bg-gradient-to-tr from-slate-700 via-emerald-600 to-teal-500 p-1 shadow-2xl flex items-center justify-center">
                       <div className="w-full h-full rounded-full bg-slate-900 flex flex-col items-center justify-center border-2 border-white/30">
                         <span className="text-4xl sm:text-5xl font-black text-white tracking-widest font-serif">
                           KS
@@ -368,14 +368,14 @@ export default function AboutPage() {
                       </div>
                     </div>
                     {/* Operations badge */}
-                    <div className="absolute bottom-1 right-2 bg-blue-600 text-white p-2 rounded-full shadow-lg border-2 border-slate-900">
+                    <div className="absolute bottom-1 right-2 bg-emerald-600 text-white p-2 rounded-full shadow-lg border-2 border-slate-900">
                       <Factory className="w-4 h-4" />
                     </div>
                   </div>
                 )}
 
                 <div className="relative z-10">
-                  <span className="inline-block px-3 py-1 rounded-full bg-blue-600/30 border border-blue-500/40 text-blue-300 text-[11px] font-bold uppercase tracking-wider mb-2">
+                  <span className="inline-block px-3 py-1 rounded-full bg-emerald-600/30 border border-emerald-500/40 text-emerald-300 text-[11px] font-bold uppercase tracking-wider mb-2">
                     Supply Chain & Operations
                   </span>
                   <h3 className="text-xl sm:text-2xl font-black tracking-tight text-white">
@@ -406,7 +406,7 @@ export default function AboutPage() {
               <div className="pt-2 flex items-center gap-3">
                 <Link
                   href="/contact"
-                  className="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-500 text-white text-xs sm:text-sm font-bold px-5 py-2.5 rounded-xl transition-colors"
+                  className="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white text-xs sm:text-sm font-bold px-5 py-2.5 rounded-xl transition-colors"
                 >
                   <span>Inquire Facility & Products</span>
                   <ArrowRight className="w-4 h-4" />

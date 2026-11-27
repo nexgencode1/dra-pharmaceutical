@@ -13,8 +13,8 @@ export default function HomeCards({ products, whatsappNumber }) {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="text-center max-w-2xl mx-auto mb-12 sm:mb-16">
-          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-100 text-blue-800 text-xs font-bold uppercase tracking-wider mb-3">
-            <Sparkles className="w-3.5 h-3.5 text-blue-600" />
+          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold uppercase tracking-wider mb-3">
+            <Sparkles className="w-3.5 h-3.5 text-emerald-600" />
             <span>Featured Products</span>
           </div>
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900 tracking-tight">
@@ -40,7 +40,7 @@ export default function HomeCards({ products, whatsappNumber }) {
                 {/* Card Top Banner with Category & Dosage Form */}
                 <div className="p-6 border-b border-slate-100 bg-gradient-to-br from-slate-50 to-white">
                   <div className="flex items-center justify-between gap-2 mb-3">
-                    <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-md text-[11px] font-bold uppercase tracking-wide bg-blue-50 text-blue-700 border border-blue-200/60">
+                    <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-md text-[11px] font-bold uppercase tracking-wide bg-emerald-50 text-emerald-700 border border-emerald-200/60">
                       <Pill className="w-3 h-3" />
                       {product.dosageForm || 'Tablets'}
                     </span>
@@ -49,7 +49,7 @@ export default function HomeCards({ products, whatsappNumber }) {
                     </span>
                   </div>
 
-                  <h3 className="text-xl font-black text-slate-900 group-hover:text-blue-700 transition-colors tracking-tight">
+                  <h3 className="text-xl font-black text-slate-900 group-hover:text-emerald-700 transition-colors tracking-tight">
                     {product.name}
                   </h3>
 
@@ -86,7 +86,7 @@ export default function HomeCards({ products, whatsappNumber }) {
                   <div className="pt-4 border-t border-slate-100 flex flex-col gap-2">
                     <Link
                       href={`/product/${product.slug}`}
-                      className="w-full flex items-center justify-center gap-2 bg-blue-900 hover:bg-blue-800 text-white text-xs font-bold py-2.5 px-4 rounded-xl shadow-sm transition-colors"
+                      className="w-full flex items-center justify-center gap-2 bg-emerald-800 hover:bg-emerald-700 text-white text-xs font-bold py-2.5 px-4 rounded-xl shadow-sm transition-colors"
                     >
                       <FileText className="w-3.5 h-3.5" />
                       <span>View Product Details</span>
@@ -112,10 +112,10 @@ export default function HomeCards({ products, whatsappNumber }) {
         <div className="mt-12 sm:mt-16 text-center">
           <Link
             href="/products"
-            className="inline-flex items-center gap-3 bg-gradient-to-r from-blue-700 via-blue-800 to-indigo-900 hover:from-blue-800 hover:to-indigo-950 text-white font-bold text-sm sm:text-base px-8 py-4 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-0.5"
+            className="inline-flex items-center gap-3 bg-gradient-to-r from-emerald-600 via-teal-700 to-emerald-800 hover:from-emerald-700 hover:to-teal-900 text-white font-bold text-sm sm:text-base px-8 py-4 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-0.5"
           >
             <span>Explore All Products</span>
-            <ArrowRight className="w-5 h-5 text-blue-200" />
+            <ArrowRight className="w-5 h-5 text-emerald-200" />
           </Link>
           <p className="mt-3 text-xs text-slate-500">
             Discover our comprehensive range of tablets, syrups, and therapeutic solutions.

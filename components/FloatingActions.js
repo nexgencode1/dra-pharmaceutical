@@ -34,10 +34,10 @@ export default function FloatingActions({ initialData }) {
     <div className="fixed bottom-6 right-6 z-50 flex flex-col items-end gap-3 pointer-events-auto">
       {/* Quick Call Modal/Menu Popup */}
       {showCallMenu && (
-        <div className="bg-white rounded-2xl shadow-2xl border border-slate-200 p-4 mb-2 w-72 sm:w-80 animate-in fade-in slide-in-from-bottom-4 duration-200 text-slate-800">
+        <div className="bg-white rounded-2xl shadow-2xl border border-emerald-100 p-4 mb-2 w-72 sm:w-80 animate-in fade-in slide-in-from-bottom-4 duration-200 text-slate-800">
           <div className="flex items-center justify-between border-b border-slate-100 pb-2 mb-3">
-            <span className="text-xs font-bold uppercase tracking-wider text-blue-900 flex items-center gap-1.5">
-              <Phone className="w-3.5 h-3.5 text-blue-600" />
+            <span className="text-xs font-bold uppercase tracking-wider text-emerald-900 flex items-center gap-1.5">
+              <Phone className="w-3.5 h-3.5 text-rose-600" />
               Direct Contacts
             </span>
             <button
@@ -53,10 +53,10 @@ export default function FloatingActions({ initialData }) {
             {/* Head Office Call */}
             <a
               href={`tel:${headPhone}`}
-              className="flex items-center justify-between p-2.5 rounded-xl bg-blue-50/70 hover:bg-blue-100 transition-colors group"
+              className="flex items-center justify-between p-2.5 rounded-xl bg-emerald-50/70 hover:bg-emerald-100 transition-colors group"
             >
               <div className="flex items-center gap-2.5">
-                <div className="w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center">
+                <div className="w-8 h-8 rounded-full bg-emerald-700 text-white flex items-center justify-center">
                   <Building className="w-4 h-4" />
                 </div>
                 <div className="text-left">
@@ -64,16 +64,16 @@ export default function FloatingActions({ initialData }) {
                   <p className="text-[11px] text-slate-500">Kaushambi (Inquiry)</p>
                 </div>
               </div>
-              <span className="text-xs font-bold text-blue-700">{headDisplay}</span>
+              <span className="text-xs font-bold text-emerald-800">{headDisplay}</span>
             </a>
 
             {/* Director Call */}
             <a
               href={`tel:${directorPhone}`}
-              className="flex items-center justify-between p-2.5 rounded-xl bg-slate-50 hover:bg-slate-100 transition-colors group"
+              className="flex items-center justify-between p-2.5 rounded-xl bg-rose-50/60 hover:bg-rose-100/80 transition-colors group"
             >
               <div className="flex items-center gap-2.5">
-                <div className="w-8 h-8 rounded-full bg-slate-800 text-white flex items-center justify-center">
+                <div className="w-8 h-8 rounded-full bg-rose-600 text-white flex items-center justify-center">
                   <User className="w-4 h-4" />
                 </div>
                 <div className="text-left">
@@ -81,7 +81,7 @@ export default function FloatingActions({ initialData }) {
                   <p className="text-[11px] text-slate-500">Director</p>
                 </div>
               </div>
-              <span className="text-xs font-bold text-slate-700">{directorDisplay}</span>
+              <span className="text-xs font-bold text-rose-700">{directorDisplay}</span>
             </a>
 
             {/* Manager Call */}
@@ -90,7 +90,7 @@ export default function FloatingActions({ initialData }) {
               className="flex items-center justify-between p-2.5 rounded-xl bg-slate-50 hover:bg-slate-100 transition-colors group"
             >
               <div className="flex items-center gap-2.5">
-                <div className="w-8 h-8 rounded-full bg-slate-700 text-white flex items-center justify-center">
+                <div className="w-8 h-8 rounded-full bg-slate-800 text-white flex items-center justify-center">
                   <User className="w-4 h-4" />
                 </div>
                 <div className="text-left">
@@ -109,7 +109,7 @@ export default function FloatingActions({ initialData }) {
         {/* Floating Call Button */}
         <button
           onClick={() => setShowCallMenu(!showCallMenu)}
-          className="group relative flex items-center justify-center w-14 h-14 rounded-full bg-blue-600 hover:bg-blue-700 text-white shadow-2xl transition-all transform hover:scale-110 active:scale-95 focus:outline-none border-2 border-white/90"
+          className="group relative flex items-center justify-center w-14 h-14 rounded-full bg-rose-600 hover:bg-rose-700 text-white shadow-2xl transition-all transform hover:scale-110 active:scale-95 focus:outline-none border-2 border-white/90"
           aria-label="Direct Call Helpline"
           title="Direct Call Helpline"
         >

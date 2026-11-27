@@ -4,11 +4,13 @@ import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { usePathname } from 'next/navigation';
-import { Phone, MessageCircle, Menu, X, ChevronRight } from 'lucide-react';
+import { Phone, MessageCircle, Menu, X, ChevronRight, Sparkles, Send } from 'lucide-react';
+import InquiryModal from './InquiryModal';
 
 export default function Navbar({ initialData }) {
   const [scrolled, setScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [inquiryModalOpen, setInquiryModalOpen] = useState(false);
   const pathname = usePathname();
 
   const phone = initialData?.headOffice?.phone || '8858576367';
@@ -28,7 +30,7 @@ export default function Navbar({ initialData }) {
     { name: 'Home', href: '/' },
     { name: 'About Us', href: '/about' },
     { name: 'Products', href: '/products' },
-    { name: 'Contact', href: '/contact' },
+    { name: 'Contact Us', href: '/contact' },
   ];
 
   return (
@@ -60,7 +62,7 @@ export default function Navbar({ initialData }) {
                 Manufacturing Unit: Dhakoli, Zirakpur, Punjab (ISO 9001:2015 Certified)
               </span>
               <span className="text-slate-600">•</span>
-              <span className="inline-flex items-center gap-1 text-blue-300 font-bold">
+              <span className="inline-flex items-center gap-1 text-emerald-300 font-bold">
                 Helpline: {phoneDisplay}
               </span>
               <span className="text-slate-600">•</span>
@@ -87,19 +89,19 @@ export default function Navbar({ initialData }) {
                 Manufacturing Unit: Dhakoli, Zirakpur, Punjab (ISO 9001:2015 Certified)
               </span>
               <span className="text-slate-600">•</span>
-              <span className="inline-flex items-center gap-1 text-blue-300 font-bold">
+              <span className="inline-flex items-center gap-1 text-emerald-300 font-bold">
                 Helpline: {phoneDisplay}
               </span>
             </div>
           </div>
 
-          {/* Quick Direct Helpline on right side (Fixed, no admin button here) */}
+          {/* Quick Direct Helpline on right side */}
           <div className="hidden md:flex items-center gap-2 shrink-0 border-l border-slate-800 pl-3">
             <a
               href={`tel:${phone}`}
-              className="inline-flex items-center gap-1.5 text-slate-300 hover:text-white transition-colors"
+              className="inline-flex items-center gap-1.5 text-slate-300 hover:text-emerald-300 transition-colors"
             >
-              <Phone className="w-3.5 h-3.5 text-blue-400" />
+              <Phone className="w-3.5 h-3.5 text-emerald-400" />
               <span className="font-semibold text-[11px] whitespace-nowrap">{phoneDisplay}</span>
             </a>
           </div>
@@ -110,7 +112,7 @@ export default function Navbar({ initialData }) {
       <nav
         className={`w-full transition-all duration-300 ${
           scrolled
-            ? 'bg-white/95 backdrop-blur-md shadow-md py-2.5 border-b border-slate-200'
+            ? 'bg-white/95 backdrop-blur-md shadow-md py-2.5 border-b border-emerald-100'
             : 'bg-white shadow-xs py-3 border-b border-slate-100'
         }`}
       >
@@ -118,7 +120,7 @@ export default function Navbar({ initialData }) {
           <div className="flex items-center justify-between">
             {/* Highly Visible Logo & Brand Identity */}
             <Link href="/" className="flex items-center gap-3 sm:gap-3.5 group py-0.5">
-              <div className="relative h-12 w-12 sm:h-14 sm:w-14 rounded-2xl bg-white flex items-center justify-center shrink-0 shadow-xs border border-slate-200 group-hover:shadow-md transition-all p-1">
+              <div className="relative h-12 w-12 sm:h-14 sm:w-14 rounded-2xl bg-white flex items-center justify-center shrink-0 shadow-xs border border-emerald-100 group-hover:shadow-md transition-all p-1">
                 <Image
                   src="/icon.svg"
                   alt="DRA Pharmaceutical DP Logo"
@@ -129,10 +131,10 @@ export default function Navbar({ initialData }) {
                 />
               </div>
               <div className="text-left flex flex-col justify-center">
-                <span className="text-lg sm:text-2xl font-black tracking-tight text-slate-900 block leading-tight group-hover:text-blue-700 transition-colors">
-                  DRA <span className="text-blue-700">PHARMACEUTICAL</span>
+                <span className="text-lg sm:text-2xl font-black tracking-tight text-slate-900 block leading-tight group-hover:text-emerald-700 transition-colors">
+                  DRA <span className="text-emerald-700">PHARMACEUTICAL</span>
                 </span>
-                <span className="text-[11px] sm:text-xs font-extrabold text-red-600 tracking-wider block uppercase leading-none mt-1">
+                <span className="text-[11px] sm:text-xs font-extrabold text-rose-600 tracking-wider block uppercase leading-none mt-1">
                   (A Division Starzac Formulation)
                 </span>
               </div>
@@ -148,8 +150,8 @@ export default function Navbar({ initialData }) {
                     href={link.href}
                     className={`px-3.5 py-2 rounded-lg text-sm font-semibold transition-all duration-200 ${
                       isActive
-                        ? 'text-blue-700 bg-blue-50/90 font-bold shadow-xs'
-                        : 'text-slate-700 hover:text-blue-700 hover:bg-slate-50'
+                        ? 'text-emerald-900 bg-emerald-50/90 font-bold border border-emerald-200/60 shadow-2xs'
+                        : 'text-slate-700 hover:text-emerald-700 hover:bg-emerald-50/50'
                     }`}
                   >
                     {link.name}
@@ -158,30 +160,31 @@ export default function Navbar({ initialData }) {
               })}
             </div>
 
-            {/* Right Action Buttons */}
+            {/* Right Action: Inquiry Button with Popup Form Modal */}
             <div className="hidden lg:flex items-center gap-3">
-              <Link
-                href="/contact"
-                className="inline-flex items-center gap-1.5 bg-gradient-to-r from-blue-700 to-indigo-800 hover:from-blue-800 hover:to-indigo-900 text-white text-xs font-bold px-4 py-2.5 rounded-xl shadow-md transition-all hover:shadow-lg"
+              <button
+                type="button"
+                onClick={() => setInquiryModalOpen(true)}
+                className="inline-flex items-center gap-2 bg-gradient-to-r from-emerald-600 via-teal-600 to-emerald-700 hover:from-emerald-700 hover:to-teal-700 text-white text-xs font-bold px-4 py-2.5 rounded-xl shadow-md shadow-emerald-700/20 transition-all hover:shadow-lg hover:-translate-y-0.5 active:translate-y-0 cursor-pointer"
               >
-                <span>Franchise & Stockist</span>
-                <ChevronRight className="w-3.5 h-3.5 text-blue-200" />
-              </Link>
+                <Sparkles className="w-3.5 h-3.5 text-amber-300 animate-pulse" />
+                <span>Inquiry</span>
+              </button>
             </div>
 
             {/* Mobile Menu Button */}
             <div className="flex md:hidden items-center gap-2">
-              <a
-                href={`tel:${phone}`}
-                className="p-2 rounded-lg bg-blue-50 text-blue-700 hover:bg-blue-100"
-                aria-label="Call Head Office"
+              <button
+                type="button"
+                onClick={() => setInquiryModalOpen(true)}
+                className="px-3 py-1.5 rounded-lg bg-emerald-600 text-white font-bold text-xs shadow-xs"
               >
-                <Phone className="w-5 h-5" />
-              </a>
+                Inquiry
+              </button>
               <button
                 type="button"
                 onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-                className="p-2 rounded-lg text-slate-700 hover:text-blue-700 hover:bg-slate-100 focus:outline-none"
+                className="p-2 rounded-lg text-slate-700 hover:text-emerald-700 hover:bg-slate-100 focus:outline-none"
                 aria-label="Toggle menu"
               >
                 {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
@@ -202,8 +205,8 @@ export default function Navbar({ initialData }) {
                   onClick={() => setMobileMenuOpen(false)}
                   className={`block px-4 py-2.5 rounded-lg text-base font-semibold transition-colors ${
                     isActive
-                      ? 'text-blue-700 bg-blue-50 font-bold'
-                      : 'text-slate-700 hover:text-blue-700 hover:bg-slate-50'
+                      ? 'text-emerald-800 bg-emerald-50 font-bold border-l-4 border-emerald-600'
+                      : 'text-slate-700 hover:text-emerald-700 hover:bg-slate-50'
                   }`}
                 >
                   {link.name}
@@ -211,18 +214,37 @@ export default function Navbar({ initialData }) {
               );
             })}
 
-            <div className="pt-3 border-t border-slate-100">
-              <Link
-                href="/contact"
-                onClick={() => setMobileMenuOpen(false)}
-                className="w-full flex items-center justify-center gap-2 bg-blue-700 hover:bg-blue-800 text-white text-sm font-bold py-2.5 px-4 rounded-xl shadow-sm"
+            <div className="pt-3 border-t border-slate-100 space-y-2">
+              <button
+                type="button"
+                onClick={() => {
+                  setMobileMenuOpen(false);
+                  setInquiryModalOpen(true);
+                }}
+                className="w-full flex items-center justify-center gap-2 bg-gradient-to-r from-emerald-600 to-teal-700 hover:from-emerald-700 hover:to-teal-800 text-white text-sm font-bold py-2.5 px-4 rounded-xl shadow-sm"
               >
-                <span>Contact Head Office & Units</span>
-              </Link>
+                <Sparkles className="w-4 h-4 text-amber-300" />
+                <span>Submit Quick Inquiry</span>
+              </button>
+
+              <a
+                href={`tel:${phone}`}
+                className="w-full flex items-center justify-center gap-2 bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-bold py-2 px-4 rounded-xl transition-colors"
+              >
+                <Phone className="w-3.5 h-3.5 text-emerald-600" />
+                <span>Call Helpline: {phoneDisplay}</span>
+              </a>
             </div>
           </div>
         )}
       </nav>
+
+      {/* Inquiry Form Modal with Backdrop Blur */}
+      <InquiryModal
+        isOpen={inquiryModalOpen}
+        onClose={() => setInquiryModalOpen(false)}
+        whatsappNumber={whatsapp}
+      />
     </header>
   );
 }

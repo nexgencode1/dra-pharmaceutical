@@ -92,7 +92,7 @@ export default function HeroSlider({ slides }) {
           <div className="relative max-w-7xl mx-auto h-full px-4 sm:px-6 lg:px-8 flex flex-col justify-center">
             <div className="max-w-3xl space-y-5">
               {/* Pill Badge */}
-              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-xs font-semibold text-blue-300">
+              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-xs font-semibold text-emerald-300">
                 <Sparkles className="w-3.5 h-3.5 text-amber-400" />
                 <span>{slide.badge || 'DRA PHARMACEUTICAL'}</span>
               </div>
@@ -111,7 +111,7 @@ export default function HeroSlider({ slides }) {
               <div className="pt-2 flex flex-wrap items-center gap-4">
                 <Link
                   href={slide.primaryBtnLink || '/products'}
-                  className="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-500 text-white font-semibold text-sm sm:text-base px-6 py-3 rounded-xl shadow-lg shadow-blue-600/30 transition-all hover:-translate-y-0.5"
+                  className="inline-flex items-center gap-2 bg-gradient-to-r from-emerald-600 to-teal-700 hover:from-emerald-700 hover:to-teal-800 text-white font-semibold text-sm sm:text-base px-6 py-3 rounded-xl shadow-lg shadow-emerald-700/30 transition-all hover:-translate-y-0.5"
                 >
                   <span>{slide.primaryBtnText || 'Explore Products'}</span>
                   <ArrowRight className="w-4 h-4" />
@@ -153,7 +153,7 @@ export default function HeroSlider({ slides }) {
             key={idx}
             onClick={() => setCurrent(idx)}
             className={`transition-all duration-300 rounded-full ${
-              idx === current ? 'w-8 h-2.5 bg-blue-400' : 'w-2.5 h-2.5 bg-white/40 hover:bg-white/70'
+              idx === current ? 'w-8 h-2.5 bg-emerald-400' : 'w-2.5 h-2.5 bg-white/40 hover:bg-white/70'
             }`}
             aria-label={`Go to slide ${idx + 1}`}
           />
