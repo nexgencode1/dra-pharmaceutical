@@ -363,24 +363,36 @@ export default function ProductDetailPage({ params }) {
               {otherProducts.map((p) => (
                 <div
                   key={p.slug}
-                  className="bg-white p-5 rounded-2xl border border-slate-200/90 shadow-sm hover:shadow-md transition-all flex flex-col justify-between"
+                  className="bg-white rounded-3xl border border-emerald-100 shadow-sm hover:shadow-xl transition-all flex flex-col justify-between overflow-hidden group hover:-translate-y-1"
                 >
-                  <div>
-                    <span className="text-[10px] font-bold text-emerald-700 bg-emerald-50 px-2.5 py-0.5 rounded-full inline-block mb-2">
-                      {p.category}
-                    </span>
-                    <h4 className="text-base font-bold text-slate-900">{p.name}</h4>
-                    <p className="text-xs text-slate-500 mt-1 line-clamp-2">{p.composition}</p>
+                  <div className="relative w-full h-44 bg-gradient-to-b from-slate-900 to-slate-950 flex items-center justify-center p-3 border-b border-emerald-100/60 overflow-hidden">
+                    <Image
+                      src={p.image || '/images/dra-logo.svg'}
+                      alt={p.name}
+                      fill
+                      className="object-contain p-2 group-hover:scale-105 transition-transform duration-300"
+                    />
+                    <div className="absolute top-2.5 left-2.5">
+                      <span className="text-[10px] font-bold text-white bg-emerald-600/90 px-2.5 py-0.5 rounded-full">
+                        {p.category}
+                      </span>
+                    </div>
                   </div>
-                  <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs text-slate-400 font-medium">{p.packaging}</span>
-                    <Link
-                      href={`/product/${p.slug}`}
-                      className="text-xs font-bold text-emerald-900 hover:underline inline-flex items-center gap-1"
-                    >
-                      <span>Details</span>
-                      <ArrowRight className="w-3.5 h-3.5" />
-                    </Link>
+                  <div className="p-5 flex-1 flex flex-col justify-between space-y-3">
+                    <div>
+                      <h4 className="text-base font-bold text-slate-900 group-hover:text-emerald-700 transition-colors">{p.name}</h4>
+                      <p className="text-xs text-slate-500 mt-1 line-clamp-2">{p.composition}</p>
+                    </div>
+                    <div className="pt-3 border-t border-slate-100 flex items-center justify-between">
+                      <span className="text-xs text-slate-400 font-medium">{p.packaging}</span>
+                      <Link
+                        href={`/product/${p.slug}`}
+                        className="text-xs font-bold text-emerald-800 hover:text-emerald-950 inline-flex items-center gap-1"
+                      >
+                        <span>Details</span>
+                        <ArrowRight className="w-3.5 h-3.5" />
+                      </Link>
+                    </div>
                   </div>
                 </div>
               ))}
