@@ -228,9 +228,10 @@ export default function InquiryModal({ isOpen, onClose, whatsappNumber = '885857
                 >
                   <option value="PCD Pharma Franchise Opportunity">PCD Pharma Franchise Opportunity</option>
                   <option value="Super Stockist & Regional Distribution">Super Stockist & Regional Distribution</option>
-                  <option value="Dranac-Forte TC Tablets Supply">Dranac-Forte TC Tablets Supply</option>
-                  <option value="Lactaloss-DSF Syrup Supply">Lactaloss-DSF Syrup Supply</option>
-                  <option value="D-P Tablets Supply">D-P Tablets Supply</option>
+                  <option value="DP PRO DHA Nutrition Powder Supply">DP PRO DHA Nutrition Powder Supply</option>
+                  <option value="DRAVIT Multivitamin Syrup Supply">DRAVIT Multivitamin Syrup Supply</option>
+                  <option value="Shan OK Energy Sachet Supply">Shan OK Energy Sachet Supply</option>
+                  <option value="ADDIRED XT Iron Tonic Supply">ADDIRED XT Iron Tonic Supply</option>
                   <option value="Doctor Clinical Sample Request">Doctor Clinical Sample Request</option>
                   <option value="Hospital & Institutional Bulk Supply">Hospital & Institutional Bulk Supply</option>
                 </select>

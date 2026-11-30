@@ -92,23 +92,23 @@ export default function Navbar({ initialData }) {
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between">
-            {/* Highly Visible Clean Logo & Brand Identity */}
-            <Link href="/" className="flex items-center gap-3 group py-0.5">
-              <div className="relative h-11 w-11 sm:h-12 sm:w-12 rounded-xl bg-white flex items-center justify-center shrink-0 border border-slate-200 p-1 group-hover:border-slate-300 transition-colors">
+            {/* Highly Visible Clean Logo & Brand Identity (Zoomed and Prominent) */}
+            <Link href="/" className="flex items-center gap-3 sm:gap-4 group py-1">
+              <div className="relative h-14 w-14 sm:h-16 sm:w-16 rounded-2xl bg-white flex items-center justify-center shrink-0 border border-slate-200/90 overflow-hidden shadow-xs group-hover:border-slate-400 transition-colors">
                 <Image
                   src="https://res.cloudinary.com/jgefnsxm/image/upload/v1796051237/dra-pharma/brand/dp-logo.jpg"
                   alt="DRA Pharmaceutical DP Logo"
-                  width={48}
-                  height={48}
-                  className="object-contain"
+                  width={160}
+                  height={160}
+                  className="w-full h-full object-cover scale-125 transform group-hover:scale-130 transition-transform duration-300"
                   priority
                 />
               </div>
               <div className="text-left flex flex-col justify-center">
-                <span className="text-base sm:text-xl font-bold tracking-tight text-slate-900 block leading-tight">
+                <span className="text-lg sm:text-2xl font-bold tracking-tight text-slate-900 block leading-tight">
                   DRA <span className="text-slate-800 font-extrabold">PHARMACEUTICAL</span>
                 </span>
-                <span className="text-[10px] sm:text-[11px] font-semibold text-slate-500 tracking-wider block uppercase leading-none mt-0.5">
+                <span className="text-[11px] sm:text-xs font-semibold text-slate-500 tracking-wider block uppercase leading-none mt-1">
                   (A Division Starzac Formulation)
                 </span>
               </div>

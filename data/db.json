@@ -116,120 +116,6 @@
   ],
   "products": [
     {
-      "id": "prod-1",
-      "slug": "dranac-forte-tc-tablets",
-      "name": "Dranac-Forte TC Tablets",
-      "genericName": "Trypsin Chymotrypsin 50,000 AU, Paracetamol 325 mg & Aceclofenac 100 mg Tablets",
-      "composition": "Trypsin Chymotrypsin 50,000 Armour Units (AU) + Paracetamol 325 mg + Aceclofenac 100 mg",
-      "category": "Pain Management & Anti-Inflammatory",
-      "dosageForm": "Film Coated Tablet",
-      "packaging": "10 x 10 Alu-Alu Blister Strip",
-      "prescriptionRequired": true,
-      "featured": true,
-      "image": "https://res.cloudinary.com/jgefnsxm/image/upload/v1796051241/dra-pharma/brochure/dra-rx-pad.jpg",
-      "shortDesc": "Triple-action therapeutic formulation combining proteolytic enzymes with selective COX-2 inhibitor and analgesic for rapid resolution of severe pain and edema.",
-      "indications": [
-        "Post-operative surgical pain and wound edema",
-        "Dental surgery and severe odontogenic inflammation",
-        "Orthopedic trauma, bone fractures & soft tissue sports injuries",
-        "Rheumatoid arthritis, osteoarthritis & acute lumbago"
-      ],
-      "mechanism": "Trypsin-Chymotrypsin breaks down fibrin barriers around inflamed tissues, facilitating micro-capillary circulation and faster antibiotic/analgesic penetration.",
-      "dosageGuidance": "1 tablet twice daily after meals, or as prescribed by medical practitioner.",
-      "storageInstructions": "Store below 25°C protected from light and moisture.",
-      "seoTitle": "Dranac-Forte TC Tablets - Trypsin Chymotrypsin, Paracetamol & Aceclofenac | DRA Pharmaceutical",
-      "seoDescription": "Dranac-Forte TC Tablets by DRA Pharmaceutical. Triple-action enzyme analgesic formula for post-operative and trauma pain.",
-      "seoKeywords": "Dranac Forte TC, Trypsin Chymotrypsin Paracetamol, Aceclofenac, DRA Pharmaceutical"
-    },
-    {
-      "id": "prod-2",
-      "slug": "lactaloss-dsf-syrup",
-      "name": "Lactaloss-DSF Syrup",
-      "genericName": "Lactulose 10gm / 15ml Sugar-Free Oral Solution",
-      "composition": "Each 15 ml contains: Lactulose USP 10 gm in a flavoured sugar-free syrup base",
-      "category": "Gastroenterology & Hepatic Care",
-      "dosageForm": "Sugar-Free Oral Solution",
-      "packaging": "100 ml / 200 ml PET Bottle with Measuring Cup",
-      "prescriptionRequired": true,
-      "featured": true,
-      "image": "https://res.cloudinary.com/jgefnsxm/image/upload/v1796051240/dra-pharma/brochure/dra-brochure.jpg",
-      "shortDesc": "High-purity sugar-free osmotic laxative and prebiotic oral solution safe for diabetic patients, elderly care, and hepatic health.",
-      "indications": [
-        "Chronic, obstinate and habitual constipation",
-        "Prevention and treatment of Portal Systemic Encephalopathy (PSE)",
-        "Gentle bowel regulation in diabetic and cardiac patients"
-      ],
-      "mechanism": "Lactulose passes unabsorbed into the colon where colonic bacteria convert it to organic acids, lowering pH and drawing water to soften stools safely.",
-      "dosageGuidance": "Adults: 15ml to 30ml daily; Hepatic care: 30ml to 45ml 3 times daily as prescribed.",
-      "storageInstructions": "Store below 25°C. Do not freeze.",
-      "seoTitle": "Lactaloss-DSF Syrup - Sugar-Free Lactulose 10gm Solution | DRA Pharmaceutical",
-      "seoDescription": "Lactaloss-DSF Syrup by DRA Pharmaceutical. Gentle osmotic laxative safe for diabetics and liver care.",
-      "seoKeywords": "Lactaloss DSF, Lactulose syrup, sugar free laxative, DRA Pharmaceutical"
-    },
-    {
-      "id": "prod-3",
-      "slug": "d-p-tablets",
-      "name": "D-P Tablets",
-      "genericName": "Diclofenac Sodium 50mg & Paracetamol 325mg Tablets",
-      "composition": "Each film-coated tablet contains: Diclofenac Sodium IP 50 mg + Paracetamol IP 325 mg",
-      "category": "Analgesics & Antipyretics",
-      "dosageForm": "Film Coated Tablet",
-      "packaging": "10 x 10 Blister Pack",
-      "prescriptionRequired": true,
-      "featured": true,
-      "image": "https://res.cloudinary.com/jgefnsxm/image/upload/v1796051241/dra-pharma/brochure/dra-rx-pad.jpg",
-      "shortDesc": "Gold-standard anti-inflammatory, analgesic, and antipyretic dual formulation for rapid relief from acute fever and painful musculoskeletal conditions.",
-      "indications": [
-        "Acute musculoskeletal pain, sprains and muscle strain",
-        "High-grade fever accompanied by body pain",
-        "Arthritis, joint stiffness, and dental pain"
-      ],
-      "mechanism": "Diclofenac inhibits COX-1 & COX-2 peripherally, while Paracetamol cools the hypothalamus and raises central pain thresholds.",
-      "dosageGuidance": "1 tablet two to three times daily with meals, or as prescribed.",
-      "storageInstructions": "Store protected from moisture at temperature not exceeding 30°C.",
-      "seoTitle": "D-P Tablets - Diclofenac Sodium 50mg & Paracetamol 325mg | DRA Pharmaceutical",
-      "seoDescription": "D-P Tablets by DRA Pharmaceutical. Trusted dual analgesic formula for fever and acute musculoskeletal pain.",
-      "seoKeywords": "D-P tablets, Diclofenac Paracetamol, fever painkiller, DRA Pharmaceutical"
-    },
-    {
-      "id": "prod-4",
-      "slug": "dp-mox-cv-625-lb-tablets",
-      "name": "DP Mox CV 625 LB Tablets",
-      "genericName": "Advanced Protein & DHA Nutrition Powder",
-      "composition": "Amoxycillin Trihydrate IP 500 mg + Potassium Clavulanate Diluted IP 125 mg + Lactic Acid Bacillus 60 Million Spores",
-      "category": "Tablets",
-      "dosageForm": "Nutrition Powder",
-      "packaging": "10 x 1 x 10 Alu-Alu Strip",
-      "prescriptionRequired": false,
-      "featured": true,
-      "image": "https://res.cloudinary.com/jgefnsxm/image/upload/v1796051251/dra-pharma/products/dp-pro-dha.jpg",
-      "shortDesc": "Premium quality advanced protein powder enriched with DHA, essential vitamins, and minerals to support strong muscles, immune defense, and cognitive energy.",
-      "indications": [
-        "Upper & lower respiratory tract infections",
-        "Otitis media",
-        "Skin and soft tissue infections",
-        "Urinary tract infections"
-      ],
-      "mechanism": "Delivers essential branched-chain amino acids and microfiltered whey proteins for lean mass development, coupled with DHA for neuronal membrane fluidity.",
-      "dosageGuidance": "Add 2 heaped spoons (approx 25g) to 200ml lukewarm milk or water twice daily.",
-      "storageInstructions": "Store in a cool, dry place. Keep container tightly closed.",
-      "seoTitle": "DP PRO DHA Protein Powder - Kesar Badam Flavour | DRA Pharmaceutical",
-      "seoDescription": "DP PRO DHA Protein Powder by DRA Pharmaceutical. Complete nutritional supplement with DHA, vitamins, and minerals.",
-      "seoKeywords": [
-        "Amoxycillin Clavulanate 625 with Lactobacillus",
-        "DP Mox CV 625 LB",
-        "Antibiotic tablets"
-      ],
-      "description": "Broad-spectrum beta-lactamase resistant antibiotic combination fortified with probiotic Lactic Acid Bacillus to prevent antibiotic-associated diarrhea.",
-      "dosage": "1 tablet twice daily after meals for 5 to 7 days or as prescribed by the doctor.",
-      "contraindications": "History of penicillin or clavulanate-associated jaundice/hepatic dysfunction.",
-      "sideEffects": [
-        "Mild loose motions",
-        "Nausea",
-        "Vaginal candidiasis"
-      ]
-    },
-    {
       "id": "prod-5",
       "slug": "dravit-syrup",
       "name": "DRAVIT Syrup",
@@ -581,6 +467,72 @@
       "seoTitle": "DRALYCO-FORTE Syrup - Ginseng, Ginkgo Biloba & Lycopene | DRA Pharmaceutical",
       "seoDescription": "DRALYCO-FORTE Syrup by DRA Pharmaceutical. Sugar-free antioxidant tonic with Ginseng, Ginkgo Biloba, Grape Seed and Lycopene.",
       "seoKeywords": "DRALYCO FORTE, Ginkgo Biloba syrup, Ginseng tonic, Lycopene antioxidant, DRA Pharmaceutical"
+    },
+    {
+      "id": "prod-dp-pro-dha",
+      "name": "DP PRO DHA Nutrition Powder",
+      "slug": "dp-pro-dha-nutrition-powder",
+      "category": "Powders / Nutrition",
+      "composition": "Advanced Protein Powder Fortified with DHA, Bovine Colostrum, Essential Vitamins & Minerals (Kesar Badam Flavour)",
+      "packaging": "200 gm / 400 gm Sealed Pet Jar with Scoop",
+      "description": "High-grade dietary supplement engineered to fulfill increased protein demand, support cognitive acuity with active DHA, and enhance systemic immunity.",
+      "dosage": "Two levelled scoops (approx. 30g) mixed with warm milk or water twice daily, or as advised by physician/dietician.",
+      "indications": [
+        "Convalescence & general debility",
+        "Nutritional deficiency",
+        "Post-operative recovery",
+        "Cognitive vitality"
+      ],
+      "contraindications": "Severe lactose intolerance or galactosemia.",
+      "sideEffects": [
+        "None noted when taken as directed."
+      ],
+      "seoKeywords": [
+        "Protein powder with DHA",
+        "DP PRO DHA",
+        "Kesar badam protein supplement",
+        "DRA Pharmaceutical nutrition"
+      ],
+      "image": "https://res.cloudinary.com/jgefnsxm/image/upload/v1796051251/dra-pharma/products/dp-pro-dha.jpg",
+      "featured": true
+    },
+    {
+      "id": "prod-4",
+      "slug": "dp-mox-cv-625-lb-tablets",
+      "name": "DP Mox CV 625 LB Tablets",
+      "genericName": "Advanced Protein & DHA Nutrition Powder",
+      "composition": "Amoxycillin Trihydrate IP 500 mg + Potassium Clavulanate Diluted IP 125 mg + Lactic Acid Bacillus 60 Million Spores",
+      "category": "Tablets",
+      "dosageForm": "Nutrition Powder",
+      "packaging": "10 x 1 x 10 Alu-Alu Strip",
+      "prescriptionRequired": false,
+      "featured": true,
+      "image": "https://res.cloudinary.com/jgefnsxm/image/upload/v1796051237/dra-pharma/brand/dp-logo.jpg",
+      "shortDesc": "Premium quality advanced protein powder enriched with DHA, essential vitamins, and minerals to support strong muscles, immune defense, and cognitive energy.",
+      "indications": [
+        "Upper & lower respiratory tract infections",
+        "Otitis media",
+        "Skin and soft tissue infections",
+        "Urinary tract infections"
+      ],
+      "mechanism": "Delivers essential branched-chain amino acids and microfiltered whey proteins for lean mass development, coupled with DHA for neuronal membrane fluidity.",
+      "dosageGuidance": "Add 2 heaped spoons (approx 25g) to 200ml lukewarm milk or water twice daily.",
+      "storageInstructions": "Store in a cool, dry place. Keep container tightly closed.",
+      "seoTitle": "DP PRO DHA Protein Powder - Kesar Badam Flavour | DRA Pharmaceutical",
+      "seoDescription": "DP PRO DHA Protein Powder by DRA Pharmaceutical. Complete nutritional supplement with DHA, vitamins, and minerals.",
+      "seoKeywords": [
+        "Amoxycillin Clavulanate 625 with Lactobacillus",
+        "DP Mox CV 625 LB",
+        "Antibiotic tablets"
+      ],
+      "description": "Broad-spectrum beta-lactamase resistant antibiotic combination fortified with probiotic Lactic Acid Bacillus to prevent antibiotic-associated diarrhea.",
+      "dosage": "1 tablet twice daily after meals for 5 to 7 days or as prescribed by the doctor.",
+      "contraindications": "History of penicillin or clavulanate-associated jaundice/hepatic dysfunction.",
+      "sideEffects": [
+        "Mild loose motions",
+        "Nausea",
+        "Vaginal candidiasis"
+      ]
     },
     {
       "name": "Dranac-P Tablets",

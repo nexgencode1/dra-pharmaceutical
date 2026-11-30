@@ -21,7 +21,7 @@ export const revalidate = 0;
 export const metadata = {
   title: 'Contact Us & Head Office Addresses | DRA PHARMACEUTICAL',
   description:
-    'Contact DRA PHARMACEUTICAL. Submit inquiries for PCD franchise, distribution, Dranac-Forte TC, Lactaloss-DSF, D-P. Head Office Kaushambi, Manufacturing unit Zirakpur.',
+    'Contact DRA PHARMACEUTICAL. Submit inquiries for PCD franchise, distribution, DP PRO DHA, DRAVIT, Shan OK. Head Office Kaushambi, Manufacturing unit Zirakpur.',
   alternates: {
     canonical: '/contact',
   },
@@ -181,9 +181,9 @@ export default function ContactPage() {
               <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-100 text-xs text-slate-700">
                 <span className="font-bold text-slate-900 block mb-1">Key Stockist Products:</span>
                 <ul className="list-disc list-inside space-y-1 text-slate-600">
-                  <li>Dranac-Forte TC Tablets</li>
-                  <li>Lactaloss-DSF 10gm Syrup</li>
-                  <li>D-P Tablets</li>
+                  <li>DP PRO DHA Nutrition Powder</li>
+                  <li>DRAVIT Multivitamin Syrup</li>
+                  <li>Shan OK Energy Sachet</li>
                 </ul>
               </div>
             </div>

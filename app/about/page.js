@@ -110,9 +110,9 @@ export default function AboutPage() {
               <p className="text-sm text-slate-600 leading-relaxed">
                 Founded on principles of scientific precision and patient safety, DRA PHARMACEUTICAL manufactures
                 formulations designed for maximum bioavailability and therapeutic relief. Our product portfolio—including
-                the widely prescribed <strong className="text-emerald-900">Dranac-Forte TC</strong>,{' '}
-                <strong className="text-emerald-900">Lactaloss-DSF</strong>, and{' '}
-                <strong className="text-emerald-900">D-P</strong>—adheres strictly to WHO-GMP standards and schedule M
+                the widely prescribed <strong className="text-slate-900">DP PRO DHA</strong>,{' '}
+                <strong className="text-slate-900">DRAVIT Syrup</strong>, and{' '}
+                <strong className="text-slate-900">Shan OK</strong>—adheres strictly to WHO-GMP standards and schedule M
                 guidelines.
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 text-xs">

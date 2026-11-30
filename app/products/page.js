@@ -11,7 +11,7 @@ export const metadata = {
   description:
     'Explore WHO-GMP certified medicine catalog by DRA PHARMACEUTICAL. High quality tablets, syrups, protein supplements, and formulations.',
   keywords:
-    'DRA Pharmaceutical products, DP PRO DHA, Dranac-Forte TC, Lactaloss-DSF, D-P tablets, WHO GMP medicines',
+    'DRA Pharmaceutical products, DP PRO DHA, Dravit Syrup, Addired XT, Shan OK, WHO GMP medicines',
   alternates: {
     canonical: '/products',
   },

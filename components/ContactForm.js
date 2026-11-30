@@ -157,8 +157,9 @@ export default function ContactForm({ whatsappNumber, headOfficePhone }) {
               className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs focus:ring-2 focus:ring-emerald-600 focus:outline-none bg-white text-slate-800"
             >
               <option value="General Doctor / Distributor Inquiry">General Doctor / Distributor Inquiry</option>
-              <option value="Dranac-Forte TC Tablets Supply">Dranac-Forte TC Tablets Supply</option>
-              <option value="Lactaloss-DSF Syrup Supply">Lactaloss-DSF Syrup Supply</option>
+              <option value="DP PRO DHA Nutrition Powder Supply">DP PRO DHA Nutrition Powder Supply</option>
+              <option value="DRAVIT Multivitamin Syrup Supply">DRAVIT Multivitamin Syrup Supply</option>
+              <option value="Shan OK Energy Sachet Supply">Shan OK Energy Sachet Supply</option>
               <option value="D-P Tablets Supply">D-P Tablets Supply</option>
               <option value="PCD Pharma Franchise Opportunity">PCD Pharma Franchise Opportunity</option>
               <option value="Super Stockist Sandra Pharma Coordination">Super Stockist Sandra Pharma Coordination</option>

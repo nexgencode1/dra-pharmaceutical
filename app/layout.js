@@ -46,10 +46,10 @@ export async function generateMetadata() {
     },
     description:
       seo.metaDescription ||
-      'DRA PHARMACEUTICAL (A Division Starzac Formulation) - Manufacturer of certified pharmaceutical formulations including Dranac-Forte TC, Lactaloss-DSF, and D-P. Head Office in Kaushambi & Manufacturing in Zirakpur.',
+      'DRA PHARMACEUTICAL (A Division Starzac Formulation) - Manufacturer of certified pharmaceutical formulations including DP PRO DHA, DRAVIT Syrup, and Shan OK. Head Office in Kaushambi & Manufacturing in Zirakpur.',
     keywords:
       seo.metaKeywords ||
-      'DRA Pharmaceutical, Starzac Formulation, Dranac-Forte TC, Lactaloss-DSF, D-P tablets, Sandra Pharma, Kaushambi pharma, Zirakpur pharma, WHO GMP certified',
+      'DRA Pharmaceutical, Starzac Formulation, DP PRO DHA, DRAVIT Syrup, Shan OK, Sandra Pharma, Kaushambi pharma, Zirakpur pharma, WHO GMP certified',
     alternates: {
       canonical: '/',
     },
@@ -83,7 +83,7 @@ export async function generateMetadata() {
       title: seo.siteTitle || 'DRA PHARMACEUTICAL',
       description:
         seo.metaDescription ||
-        'WHO-GMP Compliant Pharmaceutical Formulations: Dranac-Forte TC, Lactaloss-DSF, D-P.',
+        'WHO-GMP Compliant Pharmaceutical Formulations: DP PRO DHA, DRAVIT Syrup, Shan OK.',
       images: [seo.ogImage || '/images/dp-logo.jpg'],
     },
     icons: {

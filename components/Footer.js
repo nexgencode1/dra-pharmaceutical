@@ -72,27 +72,28 @@ export default function Footer({ initialData }) {
 
       {/* Main Footer Links & Information Grid */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
-          {/* Brand Info */}
-          <div className="space-y-4">
-            <Link href="/" className="flex items-center gap-3 group">
-              <div className="w-12 h-12 rounded-xl overflow-hidden border border-slate-700 bg-white flex items-center justify-center shrink-0 p-1">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10">
+          {/* Brand Info with Large 500x500 Logo Showcase */}
+          <div className="lg:col-span-4 space-y-4">
+            <Link href="/" className="block group">
+              <div className="w-48 h-48 sm:w-60 sm:h-60 rounded-3xl overflow-hidden border border-slate-700 bg-white flex items-center justify-center p-3 shadow-2xl group-hover:border-slate-500 transition-all mb-4">
                 <Image
                   src={logoSrc}
-                  alt="DP Monogram Logo"
-                  width={44}
-                  height={44}
-                  className="object-contain"
+                  alt="DRA Pharmaceutical DP Logo"
+                  width={500}
+                  height={500}
+                  className="w-full h-full object-contain scale-115"
+                  priority
                 />
               </div>
               <div>
-                <h3 className="text-base font-bold text-white tracking-tight">DRA PHARMACEUTICAL</h3>
-                <span className="text-[11px] font-medium text-slate-400 block uppercase tracking-wider">
+                <h3 className="text-lg sm:text-xl font-bold text-white tracking-tight">DRA PHARMACEUTICAL</h3>
+                <span className="text-xs font-semibold text-slate-400 block uppercase tracking-wider mt-1">
                   (A Division Starzac Formulation)
                 </span>
               </div>
             </Link>
-            <p className="text-xs text-slate-400 leading-relaxed font-normal">
+            <p className="text-xs text-slate-400 leading-relaxed font-normal max-w-sm">
               Committed to manufacturing superior pharmaceutical formulations adhering to strict WHO-GMP
               and international quality benchmarks.
             </p>
@@ -102,7 +103,7 @@ export default function Footer({ initialData }) {
           </div>
 
           {/* Quick Links */}
-          <div className="space-y-3">
+          <div className="lg:col-span-2 space-y-3">
             <h4 className="text-xs font-semibold uppercase tracking-wider text-slate-200 border-b border-slate-800 pb-2">
               Navigation
             </h4>
@@ -132,7 +133,7 @@ export default function Footer({ initialData }) {
           </div>
 
           {/* Head Office Address */}
-          <div className="space-y-3">
+          <div className="lg:col-span-3 space-y-3">
             <h4 className="text-xs font-semibold uppercase tracking-wider text-slate-200 border-b border-slate-800 pb-2">
               Head Office (Kaushambi)
             </h4>
@@ -155,7 +156,7 @@ export default function Footer({ initialData }) {
           </div>
 
           {/* Manufacturing & Leadership */}
-          <div className="space-y-3">
+          <div className="lg:col-span-3 space-y-3">
             <h4 className="text-xs font-semibold uppercase tracking-wider text-slate-200 border-b border-slate-800 pb-2">
               Manufacturing & Contacts
             </h4>
