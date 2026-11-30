@@ -1,10 +1,10 @@
 import Link from 'next/link';
 import Image from 'next/image';
-import { MapPin, Phone, Mail, Award, CheckCircle2, Shield, HeartHandshake, ExternalLink, Lock } from 'lucide-react';
+import { MapPin, Phone, Award, HeartHandshake, ExternalLink, Lock } from 'lucide-react';
 
 export default function Footer({ initialData }) {
   const company = initialData?.company || {};
-  const logoSrc = company.logo || '/images/dra-logo-white.svg';
+  const logoSrc = company.logo || 'https://res.cloudinary.com/jgefnsxm/image/upload/v1796051237/dra-pharma/brand/dp-logo.jpg';
 
   const headOffice = initialData?.headOffice || {
     address: 'Ashok Nagar, Manjhanpur, Kaushambi, Uttar Pradesh - 212207',
@@ -38,34 +38,32 @@ export default function Footer({ initialData }) {
     role: 'Our Super Stockist',
   };
 
-  const products = initialData?.products || [];
-
   return (
     <footer className="bg-slate-950 text-slate-300 border-t border-slate-800 mt-auto">
-      {/* Super Stockist & Doctor Dedication Banner */}
-      <div className="bg-gradient-to-r from-emerald-950 via-slate-900 to-rose-950 border-b border-slate-800 py-6 px-4">
+      {/* Super Stockist & Doctor Dedication Banner (Clean Monochromatic Corporate Slate) */}
+      <div className="bg-slate-900 border-b border-slate-800 py-6 px-4">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
           <div className="flex items-center gap-3">
-            <div className="w-12 h-12 rounded-full bg-rose-600/20 border border-rose-500/40 flex items-center justify-center text-rose-400 shrink-0">
-              <HeartHandshake className="w-6 h-6" />
+            <div className="w-10 h-10 rounded-lg bg-slate-800 border border-slate-700 flex items-center justify-center text-slate-300 shrink-0">
+              <HeartHandshake className="w-5 h-5 text-slate-300" />
             </div>
             <div>
-              <p className="text-xl sm:text-2xl font-black tracking-wide text-white font-serif">
-                Thank You <span className="text-rose-400 font-sans tracking-normal">DOCTOR 🩺</span>
+              <p className="text-base sm:text-lg font-bold tracking-tight text-white font-serif">
+                Thank You <span className="text-slate-200 font-sans tracking-normal">DOCTOR</span>
               </p>
-              <p className="text-xs text-slate-300">
+              <p className="text-xs text-slate-400">
                 Dedicated to prescribing physicians bringing authentic, high-potency clinical therapeutics to patients.
               </p>
             </div>
           </div>
-          <div className="bg-white/10 backdrop-blur-md rounded-2xl p-3.5 sm:px-6 border border-white/15 flex items-center gap-3">
-            <Award className="w-6 h-6 text-amber-400 shrink-0" />
+          <div className="bg-slate-800/80 rounded-xl p-3 sm:px-5 border border-slate-700/80 flex items-center gap-3">
+            <Award className="w-5 h-5 text-slate-300 shrink-0" />
             <div className="text-left">
-              <span className="text-[10px] uppercase tracking-wider text-slate-300 font-bold block">
-                Authorized Prime Partner
+              <span className="text-[10px] uppercase tracking-wider text-slate-400 font-semibold block">
+                Authorized Super Stockist
               </span>
-              <p className="text-sm sm:text-base font-bold text-white">
-                Our Super Stockist: <span className="text-amber-300">{superStockist.name}</span>
+              <p className="text-sm font-semibold text-white">
+                {superStockist.name}
               </p>
             </div>
           </div>
@@ -78,63 +76,56 @@ export default function Footer({ initialData }) {
           {/* Brand Info */}
           <div className="space-y-4">
             <Link href="/" className="flex items-center gap-3 group">
-              <div className="w-14 h-14 rounded-2xl overflow-hidden border border-slate-700 bg-white flex items-center justify-center shrink-0 p-1.5 shadow-md">
+              <div className="w-12 h-12 rounded-xl overflow-hidden border border-slate-700 bg-white flex items-center justify-center shrink-0 p-1">
                 <Image
-                  src="/icon.svg"
+                  src={logoSrc}
                   alt="DP Monogram Logo"
-                  width={52}
-                  height={52}
-                  className="object-contain group-hover:scale-105 transition-transform"
+                  width={44}
+                  height={44}
+                  className="object-contain"
                 />
               </div>
               <div>
-                <h3 className="text-base sm:text-lg font-black text-white tracking-tight">DRA PHARMACEUTICAL</h3>
-                <span className="text-[11px] font-bold text-rose-400 block uppercase tracking-wider">
+                <h3 className="text-base font-bold text-white tracking-tight">DRA PHARMACEUTICAL</h3>
+                <span className="text-[11px] font-medium text-slate-400 block uppercase tracking-wider">
                   (A Division Starzac Formulation)
                 </span>
               </div>
             </Link>
-            <p className="text-xs text-slate-400 leading-relaxed">
+            <p className="text-xs text-slate-400 leading-relaxed font-normal">
               Committed to manufacturing superior pharmaceutical formulations adhering to strict WHO-GMP
               and international quality benchmarks.
             </p>
-            <div className="pt-1 space-y-1.5">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-900 border border-slate-800 text-[11px] text-emerald-400 font-medium">
-                <CheckCircle2 className="w-3.5 h-3.5" />
-                <span>WHO-GMP Compliant & Quality Verified</span>
-              </div>
-              <div className="text-[11px] text-slate-500 block">
-                Geo-Presence: Kaushambi (U.P.) & Zirakpur (Punjab)
-              </div>
+            <div className="pt-1 text-[11px] text-slate-400">
+              WHO-GMP Compliant • Kaushambi (U.P.) & Zirakpur (Punjab)
             </div>
           </div>
 
           {/* Quick Links */}
           <div className="space-y-3">
-            <h4 className="text-sm font-bold uppercase tracking-wider text-white border-b border-slate-800 pb-2">
+            <h4 className="text-xs font-semibold uppercase tracking-wider text-slate-200 border-b border-slate-800 pb-2">
               Navigation
             </h4>
             <ul className="space-y-2 text-xs">
               <li>
-                <Link href="/" className="hover:text-emerald-400 transition-colors">Home Page</Link>
+                <Link href="/" className="hover:text-white transition-colors">Home Page</Link>
               </li>
               <li>
-                <Link href="/about" className="hover:text-emerald-400 transition-colors">About Company & Executive Leadership</Link>
+                <Link href="/about" className="hover:text-white transition-colors">About Us & Governance</Link>
               </li>
               <li>
-                <Link href="/products" className="hover:text-emerald-400 transition-colors">All Pharmaceutical Products</Link>
+                <Link href="/products" className="hover:text-white transition-colors">Pharmaceutical Products</Link>
               </li>
               <li>
-                <Link href="/contact" className="hover:text-emerald-400 transition-colors">Contact Us & Head Office</Link>
+                <Link href="/contact" className="hover:text-white transition-colors">Contact & Facilities</Link>
               </li>
               <li className="pt-2">
                 <Link
                   href="/admin"
-                  className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 hover:border-emerald-500 hover:bg-emerald-950/40 text-emerald-400 hover:text-white transition-all text-xs font-bold shadow-xs"
+                  className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-800 hover:border-slate-700 text-slate-400 hover:text-white transition-colors text-xs font-medium"
                 >
-                  <Lock className="w-3.5 h-3.5 text-emerald-400" />
-                  <span>Admin Control Portal</span>
-                  <ExternalLink className="w-3 h-3 text-slate-500 ml-1" />
+                  <Lock className="w-3 h-3 text-slate-400" />
+                  <span>Admin Portal</span>
                 </Link>
               </li>
             </ul>
@@ -142,22 +133,22 @@ export default function Footer({ initialData }) {
 
           {/* Head Office Address */}
           <div className="space-y-3">
-            <h4 className="text-sm font-bold uppercase tracking-wider text-white border-b border-slate-800 pb-2">
+            <h4 className="text-xs font-semibold uppercase tracking-wider text-slate-200 border-b border-slate-800 pb-2">
               Head Office (Kaushambi)
             </h4>
-            <div className="space-y-2.5 text-xs text-slate-300">
+            <div className="space-y-2.5 text-xs text-slate-400">
               <div className="flex items-start gap-2">
-                <MapPin className="w-4 h-4 text-rose-400 shrink-0 mt-0.5" />
+                <MapPin className="w-4 h-4 text-slate-400 shrink-0 mt-0.5" />
                 <span>{headOffice.address}</span>
               </div>
-              <div className="text-[11px] bg-slate-900 p-2.5 rounded-xl border border-slate-800 text-slate-300">
-                <strong className="text-amber-400 block mb-0.5">Prime Landmark:</strong>
+              <div className="text-[11px] bg-slate-900 p-2.5 rounded-lg border border-slate-800 text-slate-400">
+                <strong className="text-slate-300 block mb-0.5 font-medium">Prime Landmark:</strong>
                 {headOffice.landmark}
               </div>
               <div className="flex items-center gap-2 pt-1">
-                <Phone className="w-4 h-4 text-emerald-400 shrink-0" />
-                <a href={`tel:${headOffice.phone}`} className="hover:text-emerald-400 transition-colors font-semibold">
-                  {headOffice.phoneDisplay} (Inquiry / WhatsApp)
+                <Phone className="w-4 h-4 text-slate-400 shrink-0" />
+                <a href={`tel:${headOffice.phone}`} className="hover:text-white transition-colors">
+                  {headOffice.phoneDisplay}
                 </a>
               </div>
             </div>
@@ -165,25 +156,25 @@ export default function Footer({ initialData }) {
 
           {/* Manufacturing & Leadership */}
           <div className="space-y-3">
-            <h4 className="text-sm font-bold uppercase tracking-wider text-white border-b border-slate-800 pb-2">
+            <h4 className="text-xs font-semibold uppercase tracking-wider text-slate-200 border-b border-slate-800 pb-2">
               Manufacturing & Contacts
             </h4>
-            <div className="space-y-2.5 text-xs text-slate-300">
+            <div className="space-y-2.5 text-xs text-slate-400">
               <div className="flex items-start gap-2">
-                <MapPin className="w-4 h-4 text-blue-400 shrink-0 mt-0.5" />
+                <MapPin className="w-4 h-4 text-slate-400 shrink-0 mt-0.5" />
                 <div>
-                  <strong className="text-white block">Manufacturing Facility (Zirakpur):</strong>
+                  <strong className="text-slate-300 block font-medium">Facility (Zirakpur):</strong>
                   <span>{manufacturing.address}</span>
                 </div>
               </div>
-              <div className="border-t border-slate-800/80 pt-2 space-y-1.5 text-[11px]">
+              <div className="border-t border-slate-800/80 pt-2 space-y-1 text-[11px]">
                 <div className="flex items-center justify-between">
-                  <span className="text-slate-400">Director: <strong className="text-white">{director.name}</strong></span>
-                  <a href={`tel:${director.phone}`} className="text-blue-400 hover:underline">{director.phoneDisplay}</a>
+                  <span className="text-slate-400">Director: <span className="text-slate-200">{director.name}</span></span>
+                  <a href={`tel:${director.phone}`} className="text-slate-400 hover:text-white">{director.phoneDisplay}</a>
                 </div>
                 <div className="flex items-center justify-between">
-                  <span className="text-slate-400">General Manager: <strong className="text-white">{manager.name}</strong></span>
-                  <a href={`tel:${manager.phone}`} className="text-blue-400 hover:underline">{manager.phoneDisplay}</a>
+                  <span className="text-slate-400">GM: <span className="text-slate-200">{manager.name}</span></span>
+                  <a href={`tel:${manager.phone}`} className="text-slate-400 hover:text-white">{manager.phoneDisplay}</a>
                 </div>
               </div>
             </div>
@@ -191,16 +182,16 @@ export default function Footer({ initialData }) {
         </div>
 
         {/* Regulatory Disclaimer */}
-        <div className="mt-10 pt-6 border-t border-slate-900 text-[11px] text-slate-500 leading-relaxed">
+        <div className="mt-10 pt-6 border-t border-slate-900 text-[11px] text-slate-500 leading-relaxed font-normal">
           <p>
-            * Regulatory Notice: Formulations listed herein (Dranac-Forte TC, Lactaloss-DSF, D-P) are pharmaceutical products manufactured under Drug License and Schedule M guidelines. They are intended for prescription by registered medical practitioners and distribution through authorized stockists and licensed pharmacies.
+            * Regulatory Notice: Formulations listed herein are pharmaceutical products manufactured under Drug License and Schedule M guidelines. They are intended for prescription by registered medical practitioners and distribution through authorized stockists and licensed pharmacies.
           </p>
         </div>
 
-        {/* Bottom Bar with Developer Credit & Regulatory Info */}
-        <div className="mt-6 pt-6 border-t border-slate-800/80 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+        {/* Bottom Bar with Developer Credit */}
+        <div className="mt-6 pt-6 border-t border-slate-800/80 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-slate-500">
           <p>
-            © {new Date().getFullYear()} <strong className="text-slate-200">DRA PHARMACEUTICAL</strong> (A Division Starzac Formulation). All rights reserved.
+            © {new Date().getFullYear()} <span className="text-slate-300 font-medium">DRA PHARMACEUTICAL</span> (A Division Starzac Formulation). All rights reserved.
           </p>
 
           <div className="flex items-center gap-1.5 text-slate-400 text-xs">
@@ -209,19 +200,15 @@ export default function Footer({ initialData }) {
               href="https://nexgencode.in/"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-emerald-400 hover:text-emerald-300 font-bold underline decoration-emerald-500/50 hover:decoration-emerald-400 transition-colors inline-flex items-center gap-1"
+              className="text-slate-300 hover:text-white font-medium underline decoration-slate-600 transition-colors inline-flex items-center gap-1"
             >
               <span>NexGenCode</span>
               <ExternalLink className="w-3 h-3" />
             </a>
           </div>
 
-          <div className="flex items-center gap-3 text-[11px] flex-wrap justify-center text-slate-400">
-            <span>Super Stockist: <strong className="text-slate-200">{superStockist.name}</strong></span>
-            <span>•</span>
-            <span>Kaushambi (U.P.)</span>
-            <span>•</span>
-            <span>Zirakpur (Punjab)</span>
+          <div className="flex items-center gap-3 text-[11px] text-slate-500">
+            <span>Super Stockist: {superStockist.name}</span>
           </div>
         </div>
       </div>

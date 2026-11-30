@@ -87,14 +87,14 @@ export default function InquiryModal({ isOpen, onClose, whatsappNumber = '885857
       {/* Modal Dialog Card */}
       <div className="relative w-full max-w-xl bg-white rounded-3xl shadow-2xl border border-emerald-100 p-6 sm:p-8 z-10 animate-in fade-in zoom-in-95 duration-200 overflow-hidden my-auto">
         {/* Accent Top Gradient Line */}
-        <div className="absolute top-0 left-0 right-0 h-2 bg-gradient-to-r from-emerald-600 via-teal-500 to-rose-600" />
+        <div className="absolute top-0 left-0 right-0 h-1 bg-slate-900" />
 
         {/* Modal Header */}
         <div className="flex items-start justify-between pb-4 border-b border-slate-100 mt-1">
           <div className="flex items-center gap-3">
-            <div className="w-12 h-12 rounded-2xl bg-emerald-50 border border-emerald-200/80 flex items-center justify-center p-2 shadow-xs shrink-0">
+            <div className="w-11 h-11 rounded-xl bg-white border border-slate-200 flex items-center justify-center p-1 shadow-2xs shrink-0">
               <Image
-                src="/icon.svg"
+                src="https://res.cloudinary.com/jgefnsxm/image/upload/v1796051237/dra-pharma/brand/dp-logo.jpg"
                 alt="DRA Logo"
                 width={36}
                 height={36}
@@ -102,14 +102,11 @@ export default function InquiryModal({ isOpen, onClose, whatsappNumber = '885857
               />
             </div>
             <div>
-              <div className="flex items-center gap-2">
-                <span className="text-[11px] font-bold uppercase tracking-wider text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-md border border-emerald-200/60">
-                  Quick Inquiry
-                </span>
-                <span className="text-[11px] font-semibold text-rose-600">WHO-GMP</span>
-              </div>
-              <h3 className="text-xl sm:text-2xl font-black text-slate-900 mt-0.5 tracking-tight">
-                Product & Franchise Inquiry
+              <span className="text-[10px] font-semibold uppercase tracking-wider text-slate-500 block">
+                Direct Communication
+              </span>
+              <h3 className="text-lg sm:text-xl font-bold text-slate-900 tracking-tight">
+                Product & Stockist Inquiry
               </h3>
             </div>
           </div>
@@ -255,10 +252,10 @@ export default function InquiryModal({ isOpen, onClose, whatsappNumber = '885857
               <button
                 type="submit"
                 disabled={loading}
-                className="w-full flex items-center justify-center gap-2 bg-gradient-to-r from-emerald-600 via-teal-700 to-emerald-800 hover:from-emerald-700 hover:to-teal-800 text-white font-bold text-sm py-3.5 rounded-xl shadow-md shadow-emerald-700/20 transition-all hover:shadow-lg disabled:opacity-50"
+                className="w-full flex items-center justify-center gap-2 bg-slate-900 hover:bg-slate-800 text-white font-medium text-xs py-3 rounded-lg transition-colors shadow-2xs disabled:opacity-50"
               >
-                <Send className="w-4 h-4" />
-                <span>{loading ? 'Submitting Inquiry...' : 'Submit Official Inquiry'}</span>
+                <Send className="w-3.5 h-3.5" />
+                <span>{loading ? 'Submitting Inquiry...' : 'Submit Inquiry'}</span>
               </button>
 
               <div className="pt-1 flex items-center justify-between text-xs text-slate-500">

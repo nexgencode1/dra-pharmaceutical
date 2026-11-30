@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { Pill, Sparkles, ShieldCheck, HeartHandshake } from 'lucide-react';
+import { Pill, ShieldCheck } from 'lucide-react';
 import ProductsFilter from '../../components/ProductsFilter';
 import { getDatabase } from '../../lib/db';
 
@@ -9,17 +9,17 @@ export const revalidate = 0;
 export const metadata = {
   title: 'Pharmaceutical Products & Medicine Catalog | DRA PHARMACEUTICAL',
   description:
-    'Explore WHO-GMP certified medicine catalog by DRA PHARMACEUTICAL including Dranac-Forte TC, Lactaloss-DSF, and D-P. High quality tablets, syrups, and formulations.',
+    'Explore WHO-GMP certified medicine catalog by DRA PHARMACEUTICAL. High quality tablets, syrups, protein supplements, and formulations.',
   keywords:
-    'DRA Pharmaceutical products, Dranac-Forte TC, Lactaloss-DSF, D-P tablets, Trypsin Chymotrypsin, Lactulose syrup, Diclofenac Paracetamol, WHO GMP medicines',
+    'DRA Pharmaceutical products, DP PRO DHA, Dranac-Forte TC, Lactaloss-DSF, D-P tablets, WHO GMP medicines',
   alternates: {
     canonical: '/products',
   },
   openGraph: {
     title: 'Pharmaceutical Products & Medicines | DRA PHARMACEUTICAL',
     description:
-      'Certified pharmaceutical product catalog including Dranac-Forte TC, Lactaloss-DSF, and D-P.',
-    images: [{ url: '/images/dra-logo.svg', alt: 'DRA Pharmaceutical Products' }],
+      'Certified pharmaceutical product catalog manufactured by DRA PHARMACEUTICAL.',
+    images: [{ url: 'https://res.cloudinary.com/jgefnsxm/image/upload/v1796051237/dra-pharma/brand/dp-logo.jpg', alt: 'DRA Pharmaceutical Products' }],
   },
 };
 
@@ -44,40 +44,32 @@ export default function ProductsPage() {
   };
 
   return (
-    <div className="w-full bg-slate-50 py-12 sm:py-16">
+    <div className="w-full bg-[#FAF9F6] py-14 sm:py-18">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListSchema) }}
       />
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
-        {/* Header Banner */}
-        <div className="text-center max-w-3xl mx-auto space-y-4">
-          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-100 text-emerald-950 text-xs font-bold uppercase tracking-wider">
-            <Pill className="w-3.5 h-3.5 text-emerald-700" />
-            <span>Product Catalog</span>
-          </div>
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-900 tracking-tight">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+        {/* Header Banner (Clean Anti-Slop Style) */}
+        <div className="text-center max-w-2xl mx-auto space-y-3">
+          <span className="text-xs font-semibold text-slate-500 uppercase tracking-widest block">
+            Formulation Catalog
+          </span>
+          <h1 className="text-3xl sm:text-4xl font-bold text-slate-900 tracking-tight">
             Our Pharmaceutical Products
           </h1>
-          <p className="text-base text-slate-600 font-light">
+          <p className="text-sm text-slate-600 leading-relaxed font-normal">
             Every product is manufactured with high-grade active pharmaceutical ingredients (APIs),
             ensuring consistent bioavailability, rapid onset, and clinical efficacy.
           </p>
 
-          <div className="inline-flex items-center gap-3 pt-2 text-xs font-semibold text-slate-500">
-            <span className="flex items-center gap-1">
-              <ShieldCheck className="w-4 h-4 text-emerald-600" />
+          <div className="inline-flex items-center gap-3 pt-2 text-xs font-medium text-slate-500">
+            <span className="flex items-center gap-1.5">
+              <ShieldCheck className="w-4 h-4 text-slate-700" />
               WHO-GMP Standard
             </span>
             <span>•</span>
-            <span className="flex items-center gap-1">
-              <HeartHandshake className="w-4 h-4 text-rose-600" />
-              Thank You DOCTOR
-            </span>
-            <span>•</span>
-            <span className="text-emerald-900 font-bold">
-              Stockist: {superStockist.name || 'Sandra Pharma'}
-            </span>
+            <span>Super Stockist: {superStockist.name || 'Sandra Pharma'}</span>
           </div>
         </div>
 

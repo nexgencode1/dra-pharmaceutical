@@ -147,55 +147,63 @@ export default function ProductDetailPage({ params }) {
           <span className="text-slate-900 font-bold truncate">{product.name}</span>
         </nav>
 
-        {/* Medicine Hero Banner */}
-        <div className="bg-white rounded-3xl p-6 sm:p-10 border border-slate-200/90 shadow-sm relative overflow-hidden">
-          <div className="flex flex-col md:flex-row md:items-center justify-between gap-6 pb-6 border-b border-slate-100">
-            <div className="space-y-2">
+        {/* Medicine Hero Banner (Clean Anti-Slop Layout with Studio Photo Showcase) */}
+        <div className="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200/90 shadow-2xs relative overflow-hidden">
+          <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+            {/* Left: Authentic Product Image */}
+            <div className="md:col-span-5 lg:col-span-4 flex justify-center">
+              <div className="relative w-full h-72 sm:h-80 bg-[#FAF9F6] rounded-xl border border-slate-100 flex items-center justify-center p-6 overflow-hidden">
+                <Image
+                  src={product.image || '/images/dp-logo.jpg'}
+                  alt={product.name}
+                  fill
+                  className="object-contain p-4"
+                  priority
+                  sizes="(max-width: 768px) 100vw, 350px"
+                />
+              </div>
+            </div>
+
+            {/* Right: Key Specifications & Identity */}
+            <div className="md:col-span-7 lg:col-span-8 space-y-4">
               <div className="flex flex-wrap items-center gap-2">
-                <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wide bg-emerald-50 text-emerald-800 border border-emerald-200">
-                  <Pill className="w-3.5 h-3.5" />
-                  {product.dosageForm || 'Tablets'}
-                </span>
-                <span className="text-xs font-bold text-rose-600 bg-rose-50 px-3 py-1 rounded-full border border-rose-200">
-                  Prescription Drug (Rx Only)
-                </span>
-                <span className="text-xs font-bold text-slate-500 bg-slate-100 px-3 py-1 rounded-full">
+                <span className="text-xs font-semibold uppercase tracking-wider text-slate-600 bg-slate-100 px-3 py-1 rounded-md">
                   {product.category}
+                </span>
+                <span className="text-xs font-medium text-slate-500 bg-slate-50 px-2.5 py-1 rounded-md border border-slate-200/60">
+                  {product.dosageForm || 'Formulation'}
                 </span>
               </div>
 
-              <h1 className="text-2xl sm:text-3xl lg:text-4xl font-black text-slate-900 tracking-tight">
+              <h1 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-slate-900 tracking-tight leading-snug">
                 {product.name}
               </h1>
 
-              <p className="text-xs sm:text-sm font-semibold text-rose-600 uppercase tracking-wide">
+              <p className="text-xs font-medium text-slate-500 uppercase tracking-wider">
                 DRA PHARMACEUTICAL • (A Division Starzac Formulation)
               </p>
-            </div>
 
-            {/* Quick Stockist Pill */}
-            <div className="bg-amber-50 border border-amber-200/80 rounded-2xl p-4 shrink-0 text-left sm:text-right">
-              <span className="text-[10px] font-bold uppercase tracking-wider text-amber-800 block">
-                Super Stockist
-              </span>
-              <p className="text-sm font-bold text-slate-900">{superStockist.name || 'Sandra Pharma'}</p>
-              <p className="text-[11px] text-slate-500 mt-0.5">Authorised Regional Supply</p>
-            </div>
-          </div>
+              {/* Composition Box */}
+              <div className="p-4 rounded-xl bg-slate-900 text-white space-y-1">
+                <span className="text-[10px] font-semibold text-slate-400 uppercase tracking-widest block">
+                  Active Salt Composition
+                </span>
+                <p className="text-sm sm:text-base font-semibold text-white tracking-wide">
+                  {product.composition}
+                </p>
+              </div>
 
-          {/* Active Composition Box (Prominent) */}
-          <div className="mt-6 p-5 rounded-2xl bg-slate-900 text-white flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-            <div>
-              <span className="text-[10px] font-bold text-emerald-300 uppercase tracking-widest block mb-1">
-                Standardized Active Salt Composition
-              </span>
-              <p className="text-sm sm:text-base font-bold text-white tracking-wide">
-                {product.composition}
-              </p>
-            </div>
-            <div className="flex items-center gap-2 text-xs text-emerald-400 font-semibold bg-white/10 px-3 py-1.5 rounded-lg shrink-0">
-              <ShieldCheck className="w-4 h-4" />
-              <span>Assay Verified (WHO-GMP)</span>
+              {/* Presentation & Packaging */}
+              <div className="grid grid-cols-2 gap-4 pt-1">
+                <div className="p-3 rounded-lg bg-slate-50 border border-slate-200/70">
+                  <span className="text-[11px] text-slate-500 block">Packaging</span>
+                  <strong className="text-xs sm:text-sm font-semibold text-slate-900">{product.packaging}</strong>
+                </div>
+                <div className="p-3 rounded-lg bg-slate-50 border border-slate-200/70">
+                  <span className="text-[11px] text-slate-500 block">Super Stockist</span>
+                  <strong className="text-xs sm:text-sm font-semibold text-slate-900">{superStockist.name || 'Sandra Pharma'}</strong>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -363,31 +371,31 @@ export default function ProductDetailPage({ params }) {
               {otherProducts.map((p) => (
                 <div
                   key={p.slug}
-                  className="bg-white rounded-3xl border border-emerald-100 shadow-sm hover:shadow-xl transition-all flex flex-col justify-between overflow-hidden group hover:-translate-y-1"
+                  className="bg-white rounded-2xl border border-slate-200/90 shadow-2xs hover:shadow-md hover:border-slate-300 transition-all flex flex-col justify-between overflow-hidden group"
                 >
-                  <div className="relative w-full h-44 bg-gradient-to-b from-slate-900 to-slate-950 flex items-center justify-center p-3 border-b border-emerald-100/60 overflow-hidden">
+                  <div className="relative w-full h-48 bg-[#FAF9F6] flex items-center justify-center p-4 border-b border-slate-100 overflow-hidden">
                     <Image
-                      src={p.image || '/images/dra-logo.svg'}
+                      src={p.image || '/images/dp-logo.jpg'}
                       alt={p.name}
                       fill
-                      className="object-contain p-2 group-hover:scale-105 transition-transform duration-300"
+                      className="object-contain p-2 group-hover:scale-102 transition-transform duration-300"
                     />
                     <div className="absolute top-2.5 left-2.5">
-                      <span className="text-[10px] font-bold text-white bg-emerald-600/90 px-2.5 py-0.5 rounded-full">
+                      <span className="text-[10px] font-medium text-slate-600 bg-white/95 px-2 py-0.5 rounded border border-slate-200/80">
                         {p.category}
                       </span>
                     </div>
                   </div>
                   <div className="p-5 flex-1 flex flex-col justify-between space-y-3">
                     <div>
-                      <h4 className="text-base font-bold text-slate-900 group-hover:text-emerald-700 transition-colors">{p.name}</h4>
+                      <h4 className="text-base font-bold text-slate-900 group-hover:text-slate-950 transition-colors">{p.name}</h4>
                       <p className="text-xs text-slate-500 mt-1 line-clamp-2">{p.composition}</p>
                     </div>
                     <div className="pt-3 border-t border-slate-100 flex items-center justify-between">
-                      <span className="text-xs text-slate-400 font-medium">{p.packaging}</span>
+                      <span className="text-xs text-slate-500 font-medium">{p.packaging}</span>
                       <Link
                         href={`/product/${p.slug}`}
-                        className="text-xs font-bold text-emerald-800 hover:text-emerald-950 inline-flex items-center gap-1"
+                        className="text-xs font-semibold text-slate-900 hover:text-slate-700 inline-flex items-center gap-1"
                       >
                         <span>Details</span>
                         <ArrowRight className="w-3.5 h-3.5" />

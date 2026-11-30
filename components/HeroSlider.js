@@ -3,7 +3,7 @@
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
-import { ChevronLeft, ChevronRight, ShieldCheck, ArrowRight, Sparkles } from 'lucide-react';
+import { ChevronLeft, ChevronRight, ArrowRight } from 'lucide-react';
 
 export default function HeroSlider({ slides }) {
   const [current, setCurrent] = useState(0);
@@ -11,39 +11,36 @@ export default function HeroSlider({ slides }) {
   const defaultSlides = [
     {
       id: 'slide-1',
-      badge: 'Certified WHO-GMP Formulation Facility',
-      title: 'Precision Pharmaceuticals for Superior Clinical Care',
-      subtitle: 'Committed to advancing patient recovery through scientifically formulated pharmaceutical products at our Zirakpur facility.',
-      primaryBtnText: 'Explore Products',
-      primaryBtnLink: '#featured-formulations',
+      badge: 'Certified WHO-GMP Facility',
+      title: 'Precision Pharmaceuticals for Superior Clinical Outcomes',
+      subtitle: 'Committed to advancing patient recovery through scientifically formulated pharmaceutical products manufactured at our Zirakpur facility.',
+      primaryBtnText: 'Explore Formulations',
+      primaryBtnLink: '#featured-products',
       secondaryBtnText: 'Contact Head Office',
       secondaryBtnLink: '/contact',
       image: '/images/manufacturing/cleanroom-facility.svg',
-      overlay: 'from-slate-950/90 via-slate-900/80 to-blue-950/70',
     },
     {
       id: 'slide-2',
       badge: 'Analytical QC Chemistry Laboratory',
       title: 'Targeted Therapies for Pain & Gastrointestinal Care',
-      subtitle: 'Proven therapeutic efficacy across orthopedics, general surgery, dental care, and chronic hepatic management with 100% HPLC batch assay testing.',
-      primaryBtnText: 'Explore Medicines',
+      subtitle: 'Proven therapeutic efficacy across orthopedics, general surgery, and chronic hepatic management with strict pharmacopeial batch assay testing.',
+      primaryBtnText: 'View Product Catalog',
       primaryBtnLink: '/products',
       secondaryBtnText: 'Super Stockist Sandra Pharma',
       secondaryBtnLink: '/about',
       image: '/images/manufacturing/quality-lab.svg',
-      overlay: 'from-blue-950/95 via-slate-950/85 to-slate-900/80',
     },
     {
       id: 'slide-3',
       badge: 'Climate-Controlled Supply Network',
-      title: 'Seamless Supply from Zirakpur to Kaushambi & Beyond',
-      subtitle: 'Reliable stock availability backed by our strategic supply network, cold-chain integrity, and dedicated customer support.',
-      primaryBtnText: 'Franchise Inquiries',
+      title: 'Seamless Distribution from Zirakpur to Healthcare Hubs',
+      subtitle: 'Reliable medicine availability backed by Sandra Pharma distribution, cold-chain integrity, and dedicated doctor-distributor assistance.',
+      primaryBtnText: 'Partner With Us',
       primaryBtnLink: '/contact',
       secondaryBtnText: 'About Leadership',
       secondaryBtnLink: '/about',
       image: '/images/manufacturing/warehouse-logistics.svg',
-      overlay: 'from-slate-950/90 via-indigo-950/80 to-slate-900/80',
     },
   ];
 
@@ -65,7 +62,7 @@ export default function HeroSlider({ slides }) {
   };
 
   return (
-    <div className="relative w-full h-[540px] sm:h-[580px] lg:h-[620px] bg-slate-950 overflow-hidden text-white select-none">
+    <div className="relative w-full h-[520px] sm:h-[560px] lg:h-[600px] bg-slate-950 overflow-hidden text-white select-none">
       {/* Background Slides */}
       {activeSlides.map((slide, index) => (
         <div
@@ -74,52 +71,50 @@ export default function HeroSlider({ slides }) {
             index === current ? 'opacity-100 z-10' : 'opacity-0 z-0 pointer-events-none'
           }`}
         >
-          {/* Real Manufacturing Background Image with High Visual Clarity */}
+          {/* Background Manufacturing Image */}
           <div className="absolute inset-0">
             <Image
               src={slide.image || '/images/manufacturing/cleanroom-facility.svg'}
               alt={slide.title || 'Pharmaceutical Manufacturing Unit'}
               fill
-              className="object-cover object-center scale-100"
+              className="object-cover object-center"
               priority={index === 0}
             />
-            {/* Elegant Gradient Mask: Left side solid dark for high contrast text readability, right side transparent so real manufacturing machines and cleanroom are clearly visible! */}
-            <div className="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-950/85 to-transparent md:to-slate-950/20" />
-            <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-slate-950/40" />
+            {/* Minimal Dark Mask for clean readability */}
+            <div className="absolute inset-0 bg-slate-950/80 md:bg-gradient-to-r md:from-slate-950 md:via-slate-950/85 md:to-slate-950/40" />
           </div>
 
-          {/* Slide Content (Clean and focused, not overcrowded with text) */}
+          {/* Slide Content */}
           <div className="relative max-w-7xl mx-auto h-full px-4 sm:px-6 lg:px-8 flex flex-col justify-center">
-            <div className="max-w-3xl space-y-5">
-              {/* Pill Badge */}
-              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-xs font-semibold text-emerald-300">
-                <Sparkles className="w-3.5 h-3.5 text-amber-400" />
+            <div className="max-w-2xl space-y-5">
+              {/* Clean Subtle Pill Badge */}
+              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 backdrop-blur-xs border border-white/15 text-xs font-medium text-slate-200">
                 <span>{slide.badge || 'DRA PHARMACEUTICAL'}</span>
               </div>
 
               {/* Title */}
-              <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-tight text-white drop-shadow-sm font-sans">
+              <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight leading-tight text-white font-sans">
                 {slide.title}
               </h1>
 
               {/* Subtitle */}
-              <p className="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl font-normal">
+              <p className="text-sm sm:text-base text-slate-300 leading-relaxed font-normal">
                 {slide.subtitle}
               </p>
 
               {/* Action Buttons */}
-              <div className="pt-2 flex flex-wrap items-center gap-4">
+              <div className="pt-2 flex flex-wrap items-center gap-3">
                 <Link
                   href={slide.primaryBtnLink || '/products'}
-                  className="inline-flex items-center gap-2 bg-gradient-to-r from-emerald-600 to-teal-700 hover:from-emerald-700 hover:to-teal-800 text-white font-semibold text-sm sm:text-base px-6 py-3 rounded-xl shadow-lg shadow-emerald-700/30 transition-all hover:-translate-y-0.5"
+                  className="inline-flex items-center gap-2 bg-white hover:bg-slate-100 text-slate-900 font-medium text-xs sm:text-sm px-5 py-2.5 rounded-lg transition-colors shadow-xs"
                 >
                   <span>{slide.primaryBtnText || 'Explore Products'}</span>
-                  <ArrowRight className="w-4 h-4" />
+                  <ArrowRight className="w-4 h-4 text-slate-700" />
                 </Link>
 
                 <Link
                   href={slide.secondaryBtnLink || '/contact'}
-                  className="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 text-white border border-white/20 font-semibold text-sm sm:text-base px-6 py-3 rounded-xl backdrop-blur-md transition-all"
+                  className="inline-flex items-center gap-2 bg-transparent hover:bg-white/10 text-white border border-white/25 font-medium text-xs sm:text-sm px-5 py-2.5 rounded-lg transition-colors"
                 >
                   <span>{slide.secondaryBtnText || 'Contact Us'}</span>
                 </Link>
@@ -132,18 +127,18 @@ export default function HeroSlider({ slides }) {
       {/* Navigation Arrows */}
       <button
         onClick={prevSlide}
-        className="absolute left-4 top-1/2 -translate-y-1/2 z-20 w-11 h-11 rounded-full bg-white/10 hover:bg-white/20 backdrop-blur-md border border-white/20 text-white flex items-center justify-center transition-all hover:scale-105 active:scale-95"
+        className="absolute left-4 top-1/2 -translate-y-1/2 z-20 w-10 h-10 rounded-full bg-slate-900/60 hover:bg-slate-900/90 border border-white/10 text-white flex items-center justify-center transition-colors"
         aria-label="Previous Slide"
       >
-        <ChevronLeft className="w-6 h-6" />
+        <ChevronLeft className="w-5 h-5" />
       </button>
 
       <button
         onClick={nextSlide}
-        className="absolute right-4 top-1/2 -translate-y-1/2 z-20 w-11 h-11 rounded-full bg-white/10 hover:bg-white/20 backdrop-blur-md border border-white/20 text-white flex items-center justify-center transition-all hover:scale-105 active:scale-95"
+        className="absolute right-4 top-1/2 -translate-y-1/2 z-20 w-10 h-10 rounded-full bg-slate-900/60 hover:bg-slate-900/90 border border-white/10 text-white flex items-center justify-center transition-colors"
         aria-label="Next Slide"
       >
-        <ChevronRight className="w-6 h-6" />
+        <ChevronRight className="w-5 h-5" />
       </button>
 
       {/* Bottom Slider Dots */}
@@ -153,7 +148,7 @@ export default function HeroSlider({ slides }) {
             key={idx}
             onClick={() => setCurrent(idx)}
             className={`transition-all duration-300 rounded-full ${
-              idx === current ? 'w-8 h-2.5 bg-emerald-400' : 'w-2.5 h-2.5 bg-white/40 hover:bg-white/70'
+              idx === current ? 'w-6 h-2 bg-white' : 'w-2 h-2 bg-white/40 hover:bg-white/70'
             }`}
             aria-label={`Go to slide ${idx + 1}`}
           />

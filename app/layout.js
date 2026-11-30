@@ -69,7 +69,7 @@ export async function generateMetadata() {
       siteName: 'DRA PHARMACEUTICAL',
       images: [
         {
-          url: seo.ogImage || '/images/dra-logo.svg',
+          url: seo.ogImage || '/images/dp-logo.jpg',
           width: 1200,
           height: 630,
           alt: 'DRA PHARMACEUTICAL Logo & Corporate Identity',
@@ -84,12 +84,12 @@ export async function generateMetadata() {
       description:
         seo.metaDescription ||
         'WHO-GMP Compliant Pharmaceutical Formulations: Dranac-Forte TC, Lactaloss-DSF, D-P.',
-      images: [seo.ogImage || '/images/dra-logo.svg'],
+      images: [seo.ogImage || '/images/dp-logo.jpg'],
     },
     icons: {
-      icon: '/icon.svg',
-      shortcut: '/icon.svg',
-      apple: '/icon.svg',
+      icon: '/images/dp-logo.jpg',
+      shortcut: '/images/dp-logo.jpg',
+      apple: '/images/dp-logo.jpg',
     },
   };
 }
@@ -117,8 +117,8 @@ export default function RootLayout({ children }) {
         alternateName: ['A Division Starzac Formulation', 'DRA Pharma', 'DP'],
         slogan: company.slogan || 'Thank You DOCTOR',
         url: baseUrl,
-        logo: `${baseUrl}/images/dra-logo.svg`,
-        image: `${baseUrl}/images/dra-logo.svg`,
+        logo: `${baseUrl}/images/dp-logo.jpg`,
+        image: `${baseUrl}/images/dp-logo.jpg`,
         description:
           seo.metaDescription ||
           'Manufacturer of certified pharmaceutical formulations adhering to WHO-GMP standards.',

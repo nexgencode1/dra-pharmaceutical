@@ -5,7 +5,7 @@
     "tagline": "Pioneering Quality Formulations & Patient Well-being",
     "subTagline": "WHO-GMP Compliant Manufacturing & Trusted Healthcare Products",
     "slogan": "Thank You DOCTOR",
-    "logo": "/images/dra-logo.svg"
+    "logo": "https://res.cloudinary.com/jgefnsxm/image/upload/v1796051237/dra-pharma/brand/dp-logo.jpg"
   },
   "headOffice": {
     "title": "Head Office & Corporate Inquiries",
@@ -119,55 +119,52 @@
       "id": "prod-1",
       "slug": "dranac-forte-tc-tablets",
       "name": "Dranac-Forte TC Tablets",
-      "genericName": "Trypsin Chymotrypsin, Paracetamol & Aceclofenac Tablets",
+      "genericName": "Trypsin Chymotrypsin 50,000 AU, Paracetamol 325 mg & Aceclofenac 100 mg Tablets",
       "composition": "Trypsin Chymotrypsin 50,000 Armour Units (AU) + Paracetamol 325 mg + Aceclofenac 100 mg",
       "category": "Pain Management & Anti-Inflammatory",
       "dosageForm": "Film Coated Tablet",
       "packaging": "10 x 10 Alu-Alu Blister Strip",
       "prescriptionRequired": true,
       "featured": true,
-      "image": "/images/products/dranac-forte-tc.svg",
+      "image": "https://res.cloudinary.com/jgefnsxm/image/upload/v1796051241/dra-pharma/brochure/dra-rx-pad.jpg",
       "shortDesc": "Triple-action therapeutic formulation combining proteolytic enzymes with selective COX-2 inhibitor and analgesic for rapid resolution of severe pain and edema.",
       "indications": [
         "Post-operative surgical pain and wound edema",
         "Dental surgery and severe odontogenic inflammation",
         "Orthopedic trauma, bone fractures & soft tissue sports injuries",
-        "Rheumatoid arthritis, osteoarthritis & acute lumbago",
-        "Deep muscular spasm and inflammatory swelling"
+        "Rheumatoid arthritis, osteoarthritis & acute lumbago"
       ],
-      "mechanism": "Trypsin-Chymotrypsin breaks down fibrin barriers around inflamed tissues, facilitating micro-capillary circulation and faster antibiotic/analgesic penetration. Aceclofenac selectively inhibits COX-2 enzymes to arrest inflammatory prostaglandins, while Paracetamol rapidly elevates pain thresholds centrally.",
-      "dosageGuidance": "As directed by the registered medical practitioner. Usually 1 tablet twice daily after meals. Swallow whole with water.",
-      "storageInstructions": "Store in a cool, dry place protected from light and moisture. Temperature not exceeding 25°C.",
-      "seoTitle": "Dranac-Forte TC Tablets - Trypsin Chymotrypsin, Aceclofenac & Paracetamol | DRA Pharmaceutical",
-      "seoDescription": "Buy Dranac-Forte TC Tablets by DRA Pharmaceutical. Potent triple-action pain relief combining Trypsin Chymotrypsin 50000 AU, Aceclofenac 100mg & Paracetamol 325mg.",
-      "seoKeywords": "Dranac Forte TC, Trypsin Chymotrypsin Paracetamol Aceclofenac, pain relief tablets, anti-inflammatory enzyme, DRA Pharmaceutical, Kaushambi pharma"
+      "mechanism": "Trypsin-Chymotrypsin breaks down fibrin barriers around inflamed tissues, facilitating micro-capillary circulation and faster antibiotic/analgesic penetration.",
+      "dosageGuidance": "1 tablet twice daily after meals, or as prescribed by medical practitioner.",
+      "storageInstructions": "Store below 25°C protected from light and moisture.",
+      "seoTitle": "Dranac-Forte TC Tablets - Trypsin Chymotrypsin, Paracetamol & Aceclofenac | DRA Pharmaceutical",
+      "seoDescription": "Dranac-Forte TC Tablets by DRA Pharmaceutical. Triple-action enzyme analgesic formula for post-operative and trauma pain.",
+      "seoKeywords": "Dranac Forte TC, Trypsin Chymotrypsin Paracetamol, Aceclofenac, DRA Pharmaceutical"
     },
     {
       "id": "prod-2",
       "slug": "lactaloss-dsf-syrup",
       "name": "Lactaloss-DSF Syrup",
-      "genericName": "Lactulose 10gm / 15ml Syrup (Sugar-Free Oral Solution)",
+      "genericName": "Lactulose 10gm / 15ml Sugar-Free Oral Solution",
       "composition": "Each 15 ml contains: Lactulose USP 10 gm in a flavoured sugar-free syrup base",
       "category": "Gastroenterology & Hepatic Care",
-      "dosageForm": "Sugar-Free Oral Solution / Syrup",
-      "packaging": "100 ml / 200 ml PET Bottle with Calibrated Measuring Cup",
+      "dosageForm": "Sugar-Free Oral Solution",
+      "packaging": "100 ml / 200 ml PET Bottle with Measuring Cup",
       "prescriptionRequired": true,
       "featured": true,
-      "image": "/images/products/lactaloss-dsf.svg",
+      "image": "https://res.cloudinary.com/jgefnsxm/image/upload/v1796051240/dra-pharma/brochure/dra-brochure.jpg",
       "shortDesc": "High-purity sugar-free osmotic laxative and prebiotic oral solution safe for diabetic patients, elderly care, and hepatic health.",
       "indications": [
         "Chronic, obstinate and habitual constipation",
         "Prevention and treatment of Portal Systemic Encephalopathy (PSE)",
-        "Gentle bowel regulation in diabetic and cardiac patients",
-        "Post-operative bowel restoration and hemorrhoidal care",
-        "Pediatric and geriatric stool softening"
+        "Gentle bowel regulation in diabetic and cardiac patients"
       ],
-      "mechanism": "Lactulose passes unabsorbed into the colon where colonic bacteria hydrolyze it into low-molecular-weight organic acids (lactic, formic, acetic). This increases osmotic pressure, draws water into the colon lumen to soften stools naturally, and traps toxic ammonia as ammonium ions (NH4+) to prevent systemic absorption.",
-      "dosageGuidance": "Constipation: Adults 15ml to 30ml daily; Hepatic Encephalopathy: 30ml to 45ml 3-4 times daily or as prescribed by the physician.",
-      "storageInstructions": "Store below 25°C. Do not freeze. Keep container tightly closed after use.",
-      "seoTitle": "Lactaloss-DSF Syrup - Sugar-Free Lactulose 10gm Oral Solution | DRA Pharmaceutical",
-      "seoDescription": "Lactaloss-DSF Syrup by DRA Pharmaceutical. Gentle, diabetic-safe, non-habit-forming sugar-free Lactulose 10gm solution for chronic constipation & hepatic care.",
-      "seoKeywords": "Lactaloss DSF syrup, Lactulose 10g syrup, sugar free laxative, constipation medicine, DRA Pharmaceutical, hepatic encephalopathy syrup"
+      "mechanism": "Lactulose passes unabsorbed into the colon where colonic bacteria convert it to organic acids, lowering pH and drawing water to soften stools safely.",
+      "dosageGuidance": "Adults: 15ml to 30ml daily; Hepatic care: 30ml to 45ml 3 times daily as prescribed.",
+      "storageInstructions": "Store below 25°C. Do not freeze.",
+      "seoTitle": "Lactaloss-DSF Syrup - Sugar-Free Lactulose 10gm Solution | DRA Pharmaceutical",
+      "seoDescription": "Lactaloss-DSF Syrup by DRA Pharmaceutical. Gentle osmotic laxative safe for diabetics and liver care.",
+      "seoKeywords": "Lactaloss DSF, Lactulose syrup, sugar free laxative, DRA Pharmaceutical"
     },
     {
       "id": "prod-3",
@@ -180,21 +177,856 @@
       "packaging": "10 x 10 Blister Pack",
       "prescriptionRequired": true,
       "featured": true,
-      "image": "/images/products/d-p-tablets.svg",
+      "image": "https://res.cloudinary.com/jgefnsxm/image/upload/v1796051241/dra-pharma/brochure/dra-rx-pad.jpg",
       "shortDesc": "Gold-standard anti-inflammatory, analgesic, and antipyretic dual formulation for rapid relief from acute fever and painful musculoskeletal conditions.",
       "indications": [
         "Acute musculoskeletal pain, sprains and muscle strain",
-        "Arthritis, ankylosing spondylitis & cervical spondylosis",
-        "High-grade fever accompanied by bodily pain",
-        "Post-trauma pain and inflammatory dental conditions",
-        "ENT painful inflammations and migraine episodes"
+        "High-grade fever accompanied by body pain",
+        "Arthritis, joint stiffness, and dental pain"
       ],
-      "mechanism": "Dual-action synergism: Diclofenac acts peripherally by inhibiting cyclooxygenase (COX-1 and COX-2) to suppress inflammatory prostaglandins, while Paracetamol works within the central nervous system to elevate pain threshold and cool the hypothalamus thermoregulatory centre.",
-      "dosageGuidance": "1 tablet twice or thrice daily with or immediately after food, or as directed by the registered physician.",
-      "storageInstructions": "Store protected from moisture and direct sunlight at a temperature not exceeding 30°C.",
+      "mechanism": "Diclofenac inhibits COX-1 & COX-2 peripherally, while Paracetamol cools the hypothalamus and raises central pain thresholds.",
+      "dosageGuidance": "1 tablet two to three times daily with meals, or as prescribed.",
+      "storageInstructions": "Store protected from moisture at temperature not exceeding 30°C.",
       "seoTitle": "D-P Tablets - Diclofenac Sodium 50mg & Paracetamol 325mg | DRA Pharmaceutical",
-      "seoDescription": "D-P Tablets manufactured by DRA Pharmaceutical. Fast-acting dual analgesic formula for arthritis, headache, fever, toothache and muscular aches.",
-      "seoKeywords": "D-P tablets, Diclofenac Paracetamol tablets, painkiller tablets, fever and body ache, DRA Pharmaceutical, Starzac formulation"
+      "seoDescription": "D-P Tablets by DRA Pharmaceutical. Trusted dual analgesic formula for fever and acute musculoskeletal pain.",
+      "seoKeywords": "D-P tablets, Diclofenac Paracetamol, fever painkiller, DRA Pharmaceutical"
+    },
+    {
+      "id": "prod-4",
+      "slug": "dp-mox-cv-625-lb-tablets",
+      "name": "DP Mox CV 625 LB Tablets",
+      "genericName": "Advanced Protein & DHA Nutrition Powder",
+      "composition": "Amoxycillin Trihydrate IP 500 mg + Potassium Clavulanate Diluted IP 125 mg + Lactic Acid Bacillus 60 Million Spores",
+      "category": "Tablets",
+      "dosageForm": "Nutrition Powder",
+      "packaging": "10 x 1 x 10 Alu-Alu Strip",
+      "prescriptionRequired": false,
+      "featured": true,
+      "image": "https://res.cloudinary.com/jgefnsxm/image/upload/v1796051251/dra-pharma/products/dp-pro-dha.jpg",
+      "shortDesc": "Premium quality advanced protein powder enriched with DHA, essential vitamins, and minerals to support strong muscles, immune defense, and cognitive energy.",
+      "indications": [
+        "Upper & lower respiratory tract infections",
+        "Otitis media",
+        "Skin and soft tissue infections",
+        "Urinary tract infections"
+      ],
+      "mechanism": "Delivers essential branched-chain amino acids and microfiltered whey proteins for lean mass development, coupled with DHA for neuronal membrane fluidity.",
+      "dosageGuidance": "Add 2 heaped spoons (approx 25g) to 200ml lukewarm milk or water twice daily.",
+      "storageInstructions": "Store in a cool, dry place. Keep container tightly closed.",
+      "seoTitle": "DP PRO DHA Protein Powder - Kesar Badam Flavour | DRA Pharmaceutical",
+      "seoDescription": "DP PRO DHA Protein Powder by DRA Pharmaceutical. Complete nutritional supplement with DHA, vitamins, and minerals.",
+      "seoKeywords": [
+        "Amoxycillin Clavulanate 625 with Lactobacillus",
+        "DP Mox CV 625 LB",
+        "Antibiotic tablets"
+      ],
+      "description": "Broad-spectrum beta-lactamase resistant antibiotic combination fortified with probiotic Lactic Acid Bacillus to prevent antibiotic-associated diarrhea.",
+      "dosage": "1 tablet twice daily after meals for 5 to 7 days or as prescribed by the doctor.",
+      "contraindications": "History of penicillin or clavulanate-associated jaundice/hepatic dysfunction.",
+      "sideEffects": [
+        "Mild loose motions",
+        "Nausea",
+        "Vaginal candidiasis"
+      ]
+    },
+    {
+      "id": "prod-5",
+      "slug": "dravit-syrup",
+      "name": "DRAVIT Syrup",
+      "genericName": "Multivitamin, Multiminerals, Antioxidants, DHA & Probiotics Syrup",
+      "composition": "Multivitamin, Multiminerals, Antioxidants, DHA With Co-Enzyme & Probiotic Syrup (Sugar Free)",
+      "category": "Multivitamin & Antioxidants",
+      "dosageForm": "Sugar-Free Syrup",
+      "packaging": "300 ml Amber PET Bottle",
+      "prescriptionRequired": false,
+      "featured": true,
+      "image": "https://res.cloudinary.com/jgefnsxm/image/upload/v1796051259/dra-pharma/products/dravit-syrup.jpg",
+      "shortDesc": "Comprehensive multivitamin and multimineral therapeutic syrup enriched with DHA, Co-Enzyme Q10, and pre/probiotics for cellular vitality and immunity.",
+      "indications": [
+        "General debility, weakness, and loss of stamina",
+        "Nutritional deficiencies during recovery or post-fever convalescence",
+        "Boosts gut microflora balance with pre & probiotics",
+        "Safe for diabetic individuals due to sugar-free base"
+      ],
+      "mechanism": "Supplies bio-available B-complex vitamins, antioxidant trace elements, Co-Enzyme Q10 for mitochondrial ATP production.",
+      "dosageGuidance": "Adults: 1 teaspoon (5ml) two to three times daily after food.",
+      "storageInstructions": "Store below 25°C protected from light. Shake well before use.",
+      "seoTitle": "DRAVIT Syrup - Multivitamin, DHA & Probiotic Sugar-Free Syrup | DRA Pharmaceutical",
+      "seoDescription": "DRAVIT Syrup by DRA Pharmaceutical. Sugar-free multivitamin tonic fortified with DHA, Co-Enzyme Q10, and pre/probiotics.",
+      "seoKeywords": "DRAVIT syrup, multivitamin syrup, DHA probiotic syrup, DRA Pharmaceutical"
+    },
+    {
+      "id": "prod-6",
+      "slug": "dp-mompro-dha-gla",
+      "name": "DP MOM PRO-DHA GLA",
+      "genericName": "Complete Nutrition For Pregnant & Lactating Mothers",
+      "composition": "Complete Nutrition for Pregnant Mom's, Mom's Nutrition Support with DHA & GLA, Sugar-Free (Vanilla Flavour)",
+      "category": "Maternal Health & Nutrition",
+      "dosageForm": "Protein Powder",
+      "packaging": "200 gm Sealed Jar (Vanilla Flavour)",
+      "prescriptionRequired": false,
+      "featured": true,
+      "image": "https://res.cloudinary.com/jgefnsxm/image/upload/v1796051248/dra-pharma/products/dp-mompro-dha.jpg",
+      "shortDesc": "Specialized prenatal and postnatal nutrition powder fortified with high-grade protein, DHA, and GLA for maternal strength and optimal fetal development.",
+      "indications": [
+        "Nutritional support during pregnancy & lactation",
+        "Assists healthy fetal brain, spinal cord, and eye development",
+        "Helps meet heightened maternal protein & iron requirements",
+        "Zero added sugar, ideal for gestational glucose management"
+      ],
+      "mechanism": "Enriched with Gamma-Linolenic Acid (GLA) and DHA to regulate maternal prostaglandin balance and placental blood flow.",
+      "dosageGuidance": "2-3 tablespoons in a glass of warm milk once or twice daily.",
+      "storageInstructions": "Store in a cool, dry place. Close lid tightly after every use.",
+      "seoTitle": "DP MOM PRO-DHA GLA - Pregnancy & Lactation Protein Powder | DRA Pharmaceutical",
+      "seoDescription": "DP MOM PRO-DHA GLA Protein Powder by DRA Pharmaceutical. Complete nutritional supplement for pregnancy & nursing mothers.",
+      "seoKeywords": "DP MOM PRO DHA, pregnancy protein powder, maternal nutrition, DRA Pharmaceutical"
+    },
+    {
+      "id": "prod-7",
+      "slug": "dp-prot-forte-syrup",
+      "name": "DP PROT-FORTE Syrup",
+      "genericName": "Protein, Iron, Calcium, Multivitamin & Multimineral Tonic",
+      "composition": "Protein, Iron, Calcium, Multivitamin & Multimineral Syrup (Sugar Free, Apple Flavour, 1 Tablespoonful ≈ Nutritional value of an Apple)",
+      "category": "General Vitality & Restorative",
+      "dosageForm": "Sugar-Free Syrup",
+      "packaging": "300 ml Amber Bottle (Apple Flavour)",
+      "prescriptionRequired": false,
+      "featured": false,
+      "image": "https://res.cloudinary.com/jgefnsxm/image/upload/v1796051253/dra-pharma/products/dp-prot-forte.jpg",
+      "shortDesc": "High-potency restorative tonic delivering essential bio-available iron, calcium, and amino acids to combat generalized fatigue and nutritional deficits.",
+      "indications": [
+        "Chronic exhaustion and lack of physical vigor",
+        "Nutritional anemia and low calcium/iron levels",
+        "Post-illness restorative supplementation"
+      ],
+      "mechanism": "Supplements elemental iron and calcium synergistic with amino acids and B-complex vitamins for efficient erythropoiesis.",
+      "dosageGuidance": "1 tablespoonful (15 ml) twice daily after meals.",
+      "storageInstructions": "Store in a cool, dry and dark place. Protect from direct sunlight.",
+      "seoTitle": "DP PROT-FORTE Syrup - Protein, Iron & Multimineral Tonic | DRA Pharmaceutical",
+      "seoDescription": "DP PROT-FORTE Syrup by DRA Pharmaceutical. Sugar-free apple-flavoured multimineral tonic with protein, iron, and calcium.",
+      "seoKeywords": "DP PROT-FORTE, iron tonic, protein syrup, apple flavour multivitamin, DRA Pharmaceutical"
+    },
+    {
+      "id": "prod-8",
+      "slug": "shan-ok-sachet",
+      "name": "Shan OK Sachet",
+      "genericName": "Multivitamin, Co-Enzyme Q10, Amino Acids & L-Arginine Sachet",
+      "composition": "Multivitamin, Co-Enzyme Q10, Amino Acids with L-Arginine, Caffeine, Ginseng Extract & Zinc (Sugar Free)",
+      "category": "Nutraceutical Energy & Vitality",
+      "dosageForm": "Effervescent Drink Sachet",
+      "packaging": "Box of 10 Sachets (5 gm each)",
+      "prescriptionRequired": false,
+      "featured": true,
+      "image": "https://res.cloudinary.com/jgefnsxm/image/upload/v1796051272/dra-pharma/products/shan-ok.jpg",
+      "shortDesc": "Instant clinical energy booster delivering Co-Enzyme Q10, Ginseng, L-Arginine, and essential amino acids for physical endurance and stamina.",
+      "indications": [
+        "Physical exhaustion, sports fatigue & lethargy",
+        "Cardiovascular vitality and endothelial micro-circulation",
+        "Cellular oxygenation and stamina enhancement"
+      ],
+      "mechanism": "L-Arginine acts as nitric oxide (NO) precursor improving vasodilation; Co-Enzyme Q10 and Ginseng enhance mitochondrial bioenergetics.",
+      "dosageGuidance": "Dissolve 1 sachet in a glass of drinking water (approx 200 ml) and consume once daily in the morning.",
+      "storageInstructions": "Store below 25°C in a dry environment protected from humidity.",
+      "seoTitle": "Shan OK Sachet - CoQ10, L-Arginine & Ginseng Energy Sachet | DRA Pharmaceutical",
+      "seoDescription": "Shan OK Sachet by DRA Pharmaceutical. Potent energy, strength & stamina formulation with Co-Enzyme Q10, L-Arginine, and Ginseng.",
+      "seoKeywords": "Shan OK, CoQ10 sachet, L-Arginine energy drink, Ginseng sachet, DRA Pharmaceutical"
+    },
+    {
+      "id": "prod-9",
+      "slug": "addired-xt-iron-tonic",
+      "name": "ADDIRED XT Iron Tonic",
+      "genericName": "Herbal Iron Tonic Enriched with 16 Powerful Herbs",
+      "composition": "Gentle Iron Care Enriched with 16 Powerful Herbs (Papaya, Ashwagandha, Moringa, Amla, Shatavari, Punarnava, Kismis, Palak, Giloy, etc., Pomegranate Flavour, Sugar Free)",
+      "category": "Ayurvedic Hematinic & Iron Care",
+      "dosageForm": "Ayurvedic Syrup",
+      "packaging": "200 ml Bottle (Pomegranate Flavour)",
+      "prescriptionRequired": false,
+      "featured": false,
+      "image": "https://res.cloudinary.com/jgefnsxm/image/upload/v1796051244/dra-pharma/products/addired-xt.jpg",
+      "shortDesc": "Gentle herbal iron formulation to optimize hemoglobin levels, boost vitality, and support women's health without causing constipation.",
+      "indications": [
+        "Iron deficiency anemia and low RBC count",
+        "Fatigue, dizziness, and pallor in women and adolescent girls",
+        "Supports lactation and post-partum blood restoration"
+      ],
+      "mechanism": "Natural plant-based iron and Vitamin C sources enhance non-heme iron absorption without causing gastric heaviness or bowel irregularity.",
+      "dosageGuidance": "10 ml twice daily after meals, or as directed by the physician.",
+      "storageInstructions": "Keep in a cool & dry place. Shake well before use.",
+      "seoTitle": "ADDIRED XT Iron Tonic - Ayurvedic Hematinic Syrup | DRA Pharmaceutical",
+      "seoDescription": "ADDIRED XT Iron Tonic by DRA Pharmaceutical. 16 powerful herbs in sugar-free pomegranate flavour to boost hemoglobin naturally.",
+      "seoKeywords": "ADDIRED XT, ayurvedic iron tonic, hemoglobin booster, herbal hematinic, DRA Pharmaceutical"
+    },
+    {
+      "id": "prod-10",
+      "slug": "dra-hungry-syrup",
+      "name": "DRA HUNGRY Syrup",
+      "genericName": "Appetite Stimulant & Growth Promoting Herbal Syrup",
+      "composition": "An Ideal Appetite Stimulant & Growth Promoting Syrup (Jeera, Saunth, Dhania, Kali Mirch, Sendha Namak, Amaltas, Amchur, Anardana, Pippal, Sugar Free)",
+      "category": "Pediatric & Growth Stimulant",
+      "dosageForm": "Ayurvedic Syrup",
+      "packaging": "200 ml Bottle",
+      "prescriptionRequired": false,
+      "featured": false,
+      "image": "https://res.cloudinary.com/jgefnsxm/image/upload/v1796051254/dra-pharma/products/dra-hungry.jpg",
+      "shortDesc": "Natural herbal appetite stimulant promoting digestion, nutrient assimilation, and healthy physiological growth in growing children and adults.",
+      "indications": [
+        "Loss of appetite (anorexia) in children and convalescent patients",
+        "Impaired nutrient absorption and sluggish digestion",
+        "Underweight conditions due to poor dietary intake"
+      ],
+      "mechanism": "Carminative and dipana herbs trigger gastric enzyme secretion and regularize digestive transit.",
+      "dosageGuidance": "Children: 5 ml twice daily 30 minutes before food. Adults: 10 ml twice daily.",
+      "storageInstructions": "Store in a cool, dark and dry place. Shake well before use.",
+      "seoTitle": "DRA HUNGRY Syrup - Appetite Stimulant & Digestive Tonic | DRA Pharmaceutical",
+      "seoDescription": "DRA HUNGRY Syrup by DRA Pharmaceutical. Gentle herbal appetite stimulant and digestive tonic for children and adults.",
+      "seoKeywords": "DRA HUNGRY, appetite stimulant syrup, digestive syrup for kids, DRA Pharmaceutical"
+    },
+    {
+      "id": "prod-11",
+      "slug": "addizyme-s-syrup",
+      "name": "Addizyme-S Syrup",
+      "genericName": "Ayurvedic Digestive Enzyme & Carminative Syrup",
+      "composition": "Enhances Digestive Power (Silymarin, Makoi, Bhringraj, Sarpunkha, Kalmegh, Bhumiamla, Mulethi, Tulsi, Giloy, Amla, Kutki, Chitrak Mool, Sugar Free, Pineapple Flavour)",
+      "category": "Gastrointestinal & Digestive Enzyme",
+      "dosageForm": "Ayurvedic Syrup",
+      "packaging": "200 ml Bottle (Pineapple Flavour)",
+      "prescriptionRequired": false,
+      "featured": false,
+      "image": "https://res.cloudinary.com/jgefnsxm/image/upload/v1796051245/dra-pharma/products/addizyme-s.jpg",
+      "shortDesc": "Comprehensive digestive enzyme syrup indicated for indigestion, gastric fullness, flatulence, and sluggish liver function.",
+      "indications": [
+        "Dyspepsia, bloating, and postprandial fullness",
+        "Hyperacidity, gastrointestinal distress and belching",
+        "Protects liver enzymes and assists fat breakdown"
+      ],
+      "mechanism": "Enhances endogenic digestive enzymes while botanical herbs soothe gastric mucosa.",
+      "dosageGuidance": "Adults: 2-3 teaspoonfuls two to three times a day. Children: 1-2 teaspoonfuls.",
+      "storageInstructions": "Store in a cool, dry and dark place. Do not refrigerate.",
+      "seoTitle": "Addizyme-S Syrup - Herbal Digestive Enzyme Syrup | DRA Pharmaceutical",
+      "seoDescription": "Addizyme-S Syrup by DRA Pharmaceutical. Delicious pineapple-flavoured digestive enzyme tonic for gas and acidity.",
+      "seoKeywords": "Addizyme-S, digestive enzyme syrup, indigestion medicine, pineapple syrup, DRA Pharmaceutical"
+    },
+    {
+      "id": "prod-12",
+      "slug": "livzyme-ds-dra-syrup",
+      "name": "LIVZYME DS DRA Syrup",
+      "genericName": "Hepatoprotective & Digestive Enzyme Syrup with Silymarin",
+      "composition": "Liver + Enzyme Tonic with Extra Advantage of Silymarin (Andrographis Paniculata, Cassia Occidentalis, Cichorium Intybus, Eclipta Prostrata, Sugar Free)",
+      "category": "Hepatic & Digestive Health",
+      "dosageForm": "Ayurvedic Syrup",
+      "packaging": "100 ml Bottle",
+      "prescriptionRequired": false,
+      "featured": false,
+      "image": "https://res.cloudinary.com/jgefnsxm/image/upload/v1796051264/dra-pharma/products/livzyme-ds.jpg",
+      "shortDesc": "Potent hepatoprotective syrup safeguarding liver parenchyma, promoting bile secretion, and accelerating toxin clearance.",
+      "indications": [
+        "Sluggish liver and elevated liver enzymes (SGOT/SGPT)",
+        "Alcoholic and non-alcoholic fatty liver conditions",
+        "Jaundice recovery and digestive weakness"
+      ],
+      "mechanism": "Silymarin stabilizes hepatocyte cell membrane preventing lipid peroxidation and toxin infiltration.",
+      "dosageGuidance": "Adults: 2 teaspoonfuls three times a day before meals. Children: 1 teaspoonful.",
+      "storageInstructions": "Store below 25°C away from direct sunlight.",
+      "seoTitle": "LIVZYME DS DRA - Liver + Enzyme Hepatoprotective Syrup | DRA Pharmaceutical",
+      "seoDescription": "LIVZYME DS DRA Syrup by DRA Pharmaceutical. Dual-action liver and digestive enzyme tonic with Silymarin.",
+      "seoKeywords": "LIVZYME DS, liver enzyme syrup, Silymarin liver tonic, fatty liver care, DRA Pharmaceutical"
+    },
+    {
+      "id": "prod-13",
+      "slug": "sandraliv-ds-syrup",
+      "name": "Sandraliv-DS Syrup",
+      "genericName": "Hepatoprotective Appetizer Syrup with Silymarin",
+      "composition": "A Perfect Hepato protective Appetizer with Extra Advantage of Silymarin (Kalmegh, Kasmard, Kasni, Bhringraj, Bhumi Amla, Vidang, Punernava, Sugar Free)",
+      "category": "Hepatoprotective & Liver Tonic",
+      "dosageForm": "Ayurvedic Syrup",
+      "packaging": "200 ml Bottle",
+      "prescriptionRequired": false,
+      "featured": false,
+      "image": "https://res.cloudinary.com/jgefnsxm/image/upload/v1796051265/dra-pharma/products/sandraliv-ds.jpg",
+      "shortDesc": "Advanced therapeutic appetizer and liver tonic formulated for hepatic restoration, appetite loss, and sluggish liver metabolism.",
+      "indications": [
+        "Drug-induced liver toxicity & hepatomegaly",
+        "Chronic loss of appetite coupled with liver dysfunction",
+        "Viral hepatitis adjuvant care"
+      ],
+      "mechanism": "Promotes bile flow (choleretic), clears free radicals, and rejuvenates damaged hepatic architecture.",
+      "dosageGuidance": "2 teaspoonfuls two to three times daily, or as advised by medical practitioner.",
+      "storageInstructions": "Store in a cool dark place. Keep cap securely tightened.",
+      "seoTitle": "Sandraliv-DS Syrup - Hepato Protective Appetizer | DRA Pharmaceutical",
+      "seoDescription": "Sandraliv-DS Syrup by DRA Pharmaceutical. Sugar-free hepatoprotective appetizer with Silymarin.",
+      "seoKeywords": "Sandraliv DS, liver appetizer syrup, Silymarin tonic, Sandra Pharma, DRA Pharmaceutical"
+    },
+    {
+      "id": "prod-14",
+      "slug": "liver-6-in-1-syrup",
+      "name": "Liver 6 in 1 Syrup",
+      "genericName": "6-in-1 Comprehensive Liver & Digestive Restorative Tonic",
+      "composition": "Tonic with benefits of Enzyme, Antacid, Alkalizer, Lithotriptic, Laxative & Hepatoprotective (Bhumiamla, Bhringraj, Pitpapda, Punarnava, Kasni, Kutki, Makoy, Sugar Free)",
+      "category": "Comprehensive Hepatic & Digestive",
+      "dosageForm": "Ayurvedic Syrup",
+      "packaging": "200 ml Bottle",
+      "prescriptionRequired": false,
+      "featured": false,
+      "image": "https://res.cloudinary.com/jgefnsxm/image/upload/v1796051261/dra-pharma/products/liver-6-in-1.jpg",
+      "shortDesc": "Multi-action 6-in-1 syrup addressing acute/chronic liver disorders, hyperacidity, jaundice, and digestive irregularities.",
+      "indications": [
+        "6-in-1 benefit: Enzyme + Antacid + Alkalizer + Lithotriptic + Laxative + Liver Tonic",
+        "Chronic jaundice, fatty liver, and biliary stasis",
+        "Hyperacidity, gastro-esophageal reflux and burning micturition"
+      ],
+      "mechanism": "Synergistic botanical extract blend cleanses hepatic sinusoids, neutralizes gastric acid, and facilitates systemic metabolic detox.",
+      "dosageGuidance": "10 ml to 15 ml thrice a day after meals, or as directed by physician.",
+      "storageInstructions": "Store in a cool, dry place away from heat and sunlight.",
+      "seoTitle": "Liver 6 in 1 Syrup - Multi-Action Hepatic Tonic | DRA Pharmaceutical",
+      "seoDescription": "Liver 6 in 1 Syrup by DRA Pharmaceutical. Comprehensive 6-in-1 enzyme, antacid, and hepatoprotective syrup.",
+      "seoKeywords": "Liver 6 in 1, multi action liver syrup, hepatoprotective alkalizer, DRA Pharmaceutical"
+    },
+    {
+      "id": "prod-15",
+      "slug": "drared-xt-syrup",
+      "name": "Drared-XT Syrup",
+      "genericName": "Ferrous Bisglycinate, Folic Acid & Cyanocobalamin Suspension",
+      "composition": "Ferrous Bisglycinate, Cyanocobalamin, Folic Acid, Multivitamin & Multiminerals Syrup (Non-Constipating, Easily Absorbed, Mango Flavour)",
+      "category": "Hematinics & Red Blood Cell Care",
+      "dosageForm": "Oral Suspension",
+      "packaging": "200 ml Bottle (Mango Flavour)",
+      "prescriptionRequired": true,
+      "featured": false,
+      "image": "https://res.cloudinary.com/jgefnsxm/image/upload/v1796051257/dra-pharma/products/drared-xt.jpg",
+      "shortDesc": "Advanced iron supplement with Ferrous Bisglycinate chelate and methylcobalamin for rapid hemoglobin synthesis without GI upset.",
+      "indications": [
+        "Iron deficiency anemia of diverse etiology",
+        "Nutritional anemia in pregnant women and post-surgical patients",
+        "Fatigue associated with low serum ferritin"
+      ],
+      "mechanism": "Ferrous Bisglycinate is an organic chelate absorbed intact in the jejunum, preventing gastric irritation and ensuring maximum bioavailability.",
+      "dosageGuidance": "10 ml once or twice daily after food, or as directed by the doctor.",
+      "storageInstructions": "Store below 25°C. Protect from moisture and direct light.",
+      "seoTitle": "Drared-XT Syrup - Ferrous Bisglycinate & Folic Acid | DRA Pharmaceutical",
+      "seoDescription": "Drared-XT Syrup by DRA Pharmaceutical. Highly bioavailable, non-constipating iron syrup with B12 and folic acid in mango flavour.",
+      "seoKeywords": "Drared XT, Ferrous Bisglycinate syrup, non constipating iron, anemia treatment, DRA Pharmaceutical"
+    },
+    {
+      "id": "prod-16",
+      "slug": "sandraliv-sl-syrup",
+      "name": "Sandraliv-SL Syrup",
+      "genericName": "Silymarin 80%, L-Ornithine L-Aspartate & Folic Acid Syrup",
+      "composition": "Silymarin 80% 140 mg, L-Ornithine L-Aspartate 125 mg, Cyanocobalamin (Vitamin B12) & Folic Acid Syrup (Zero Sugar)",
+      "category": "Advanced Liver Care Formula",
+      "dosageForm": "Therapeutic Syrup",
+      "packaging": "200 ml Bottle (Zero Sugar)",
+      "prescriptionRequired": true,
+      "featured": true,
+      "image": "https://res.cloudinary.com/jgefnsxm/image/upload/v1796051268/dra-pharma/products/sandraliv-sl.jpg",
+      "shortDesc": "Clinical dual-action hepatoprotective combining high-purity Silymarin with LOLA to detoxify ammonia and regenerate hepatocytes.",
+      "indications": [
+        "Acute and chronic hepatitis, toxic liver damage",
+        "Early-stage cirrhosis and fatty infiltration of liver",
+        "Elevated blood ammonia and hepatic encephalopathy management"
+      ],
+      "mechanism": "L-Ornithine stimulates urea cycle; L-Aspartate drives glutamine synthesis to neutralize ammonia; Silymarin blocks toxic uptake and stimulates protein synthesis.",
+      "dosageGuidance": "5 ml to 10 ml two to three times daily, or as advised by gastroenterologist.",
+      "storageInstructions": "Store below 23°C in a dry place. Protect from direct sunlight.",
+      "seoTitle": "Sandraliv-SL Syrup - Silymarin & L-Ornithine L-Aspartate | DRA Pharmaceutical",
+      "seoDescription": "Sandraliv-SL Syrup by DRA Pharmaceutical. Sugar-free Silymarin 140mg & LOLA 125mg for advanced liver regeneration.",
+      "seoKeywords": "Sandraliv SL, Silymarin LOLA syrup, fatty liver medicine, Sandra Pharma, DRA Pharmaceutical"
+    },
+    {
+      "id": "prod-17",
+      "slug": "d-sara-6-tablets",
+      "name": "D Sara-6 Tablets",
+      "genericName": "Deflazacort Tablets 6 mg",
+      "composition": "Each uncoated tablet contains: Deflazacort 6 mg",
+      "category": "Anti-Inflammatory & Immunosuppressant",
+      "dosageForm": "Tablets",
+      "packaging": "10 x 10 Tablets Blister Strip",
+      "prescriptionRequired": true,
+      "featured": false,
+      "image": "https://res.cloudinary.com/jgefnsxm/image/upload/v1796051246/dra-pharma/products/d-sara-6.jpg",
+      "shortDesc": "Glucocorticoid with potent anti-inflammatory and immunosuppressive properties with reduced bone and glucose metabolic adverse effects.",
+      "indications": [
+        "Severe inflammatory conditions (rheumatoid arthritis, asthma, allergies)",
+        "Autoimmune diseases and dermatological flare-ups",
+        "Nephrotic syndrome and immunosuppressive regimens"
+      ],
+      "mechanism": "Deflazacort is an oxazoline derivative of prednisolone that suppresses inflammatory cytokine transcription.",
+      "dosageGuidance": "As directed by the registered medical practitioner. Take with or after food.",
+      "storageInstructions": "Store protected from moisture and light at temperature not exceeding 25°C.",
+      "seoTitle": "D Sara-6 Tablets - Deflazacort 6mg | DRA Pharmaceutical",
+      "seoDescription": "D Sara-6 Tablets by DRA Pharmaceutical. Effective anti-inflammatory and immunosuppressive Deflazacort 6mg tablets.",
+      "seoKeywords": "D Sara 6, Deflazacort 6mg tablets, anti-inflammatory steroid, DRA Pharmaceutical"
+    },
+    {
+      "id": "prod-18",
+      "slug": "dralyco-forte-syrup",
+      "name": "DRALYCO-FORTE Syrup",
+      "genericName": "Ginseng, Ginkgo Biloba, Lycopene & Botanical Antioxidant Syrup",
+      "composition": "Ginseng, Ginkgo Biloba, Green Tea Extract, Grape Seed Extract, Garlic Powder, Guggul, Ginger Root, Lycopene, Multivitamin & Multiminerals (Sugar Free)",
+      "category": "Cardiovascular & Antioxidant Support",
+      "dosageForm": "Sugar-Free Syrup",
+      "packaging": "300 ml Amber PET Bottle",
+      "prescriptionRequired": false,
+      "featured": true,
+      "image": "https://res.cloudinary.com/jgefnsxm/image/upload/v1796051256/dra-pharma/products/dralyco-forte.jpg",
+      "shortDesc": "Potent phyto-nutritional formula offering comprehensive cardiovascular support, antioxidant protection, and stamina enhancement.",
+      "indications": [
+        "Cardiovascular protection and arterial elasticity maintenance",
+        "Cognitive clarity and cerebral circulation support (Ginkgo Biloba)",
+        "Fights oxidative stress and free radical damage",
+        "Zero sugar, suitable for diabetic and cardiac patients"
+      ],
+      "mechanism": "Lycopene and Green Tea catechins scavenge reactive oxygen species; Ginkgo flavone glycosides enhance cerebral micro-circulation.",
+      "dosageGuidance": "Adults: 20-30ml twice or thrice daily after meals, or as directed by the physician.",
+      "storageInstructions": "Store below 25°C. Protect from direct sunlight. Shake well before use.",
+      "seoTitle": "DRALYCO-FORTE Syrup - Ginseng, Ginkgo Biloba & Lycopene | DRA Pharmaceutical",
+      "seoDescription": "DRALYCO-FORTE Syrup by DRA Pharmaceutical. Sugar-free antioxidant tonic with Ginseng, Ginkgo Biloba, Grape Seed and Lycopene.",
+      "seoKeywords": "DRALYCO FORTE, Ginkgo Biloba syrup, Ginseng tonic, Lycopene antioxidant, DRA Pharmaceutical"
+    },
+    {
+      "name": "Dranac-P Tablets",
+      "slug": "dranac-p-tablets",
+      "category": "Tablets",
+      "composition": "Aceclofenac 100 mg + Paracetamol 325 mg",
+      "packaging": "10 x 10 Blister Pack",
+      "description": "Dual-action analgesic and anti-inflammatory formulation for fast relief from acute pain, osteoarthritis, rheumatoid arthritis, and fever.",
+      "dosage": "1 tablet twice daily after meals or as directed by the physician.",
+      "indications": [
+        "Osteoarthritis",
+        "Rheumatoid Arthritis",
+        "Ankylosing Spondylitis",
+        "Dental Pain",
+        "Post-Traumatic Pain"
+      ],
+      "contraindications": "Active peptic ulcer, severe hepatic impairment, or known hypersensitivity to NSAIDs.",
+      "sideEffects": [
+        "Mild nausea",
+        "Gastric irritation",
+        "Dizziness"
+      ],
+      "seoKeywords": [
+        "Aceclofenac Paracetamol Tablets",
+        "Dranac P",
+        "DRA Pharmaceutical pain killer"
+      ],
+      "image": "https://res.cloudinary.com/jgefnsxm/image/upload/v1796051237/dra-pharma/brand/dp-logo.jpg",
+      "featured": false,
+      "id": "prod-1796052694682-924"
+    },
+    {
+      "name": "Dranac-SP Tablets",
+      "slug": "dranac-sp-tablets",
+      "category": "Tablets",
+      "composition": "Aceclofenac 100 mg + Paracetamol 325 mg + Serratiopeptidase 15 mg",
+      "packaging": "10 x 10 Alu-Alu Blister Pack",
+      "description": "Triple-combination formulation providing anti-inflammatory, analgesic, and proteolytic enzyme action to resolve tissue edema and pain rapidly.",
+      "dosage": "1 tablet twice daily or as directed by the prescribing doctor.",
+      "indications": [
+        "Post-operative edema",
+        "Orthopedic trauma",
+        "Severe musculoskeletal pain",
+        "ENT inflammation"
+      ],
+      "contraindications": "Coagulation disorders, severe renal failure, and active gastric ulcers.",
+      "sideEffects": [
+        "Mild gastrointestinal upset",
+        "Skin rash (rare)"
+      ],
+      "seoKeywords": [
+        "Aceclofenac Paracetamol Serratiopeptidase",
+        "Dranac SP",
+        "Anti-inflammatory enzyme"
+      ],
+      "image": "https://res.cloudinary.com/jgefnsxm/image/upload/v1796051237/dra-pharma/brand/dp-logo.jpg",
+      "featured": true,
+      "id": "prod-1796052694682-504"
+    },
+    {
+      "name": "Drotdra-M Tablets",
+      "slug": "drotdra-m-tablets",
+      "category": "Tablets",
+      "composition": "Mefenamic Acid 250 mg + Drotaverine HCl 80 mg",
+      "packaging": "10 x 10 Blister Pack",
+      "description": "Potent antispasmodic and analgesic formulation specifically designed for smooth muscle spasms, dysmenorrhea, and visceral pain.",
+      "dosage": "1 tablet 2 to 3 times daily as required, preferably with food.",
+      "indications": [
+        "Spasmodic dysmenorrhea",
+        "Ureteric / Renal colic",
+        "Biliary spasm",
+        "Gastrointestinal spasm"
+      ],
+      "contraindications": "Hypersensitivity to Drotaverine or Mefenamic Acid, severe liver or kidney insufficiency.",
+      "sideEffects": [
+        "Dry mouth",
+        "Nausea",
+        "Vertigo"
+      ],
+      "seoKeywords": [
+        "Mefenamic Acid Drotaverine Tablets",
+        "Drotdra M",
+        "Antispasmodic tablets"
+      ],
+      "image": "https://res.cloudinary.com/jgefnsxm/image/upload/v1796051237/dra-pharma/brand/dp-logo.jpg",
+      "featured": false,
+      "id": "prod-1796052694682-621"
+    },
+    {
+      "name": "Dragyno-M Syrup",
+      "slug": "dragyno-m-syrup",
+      "category": "Syrups",
+      "composition": "Female Functional Disorders Anti-infective & Restorative Herbal Syrup",
+      "packaging": "200 ml PET Bottle with Box",
+      "description": "Comprehensive restorative tonic for female reproductive health, hormonal balance, regular menstrual cycle, and uterine tone.",
+      "dosage": "10-15 ml twice daily after meals or as advised by the gynecologist.",
+      "indications": [
+        "Irregular menstruation",
+        "Dysfunctional uterine bleeding",
+        "Leucorrhea",
+        "General debility in women"
+      ],
+      "contraindications": "Pregnancy unless explicitly prescribed by an obstetrician.",
+      "sideEffects": [
+        "None reported when taken at recommended dosage."
+      ],
+      "seoKeywords": [
+        "Female restorative syrup",
+        "Dragyno M",
+        "Uterine tonic Dra Pharma"
+      ],
+      "image": "https://res.cloudinary.com/jgefnsxm/image/upload/v1796051237/dra-pharma/brand/dp-logo.jpg",
+      "featured": false,
+      "id": "prod-1796052694682-900"
+    },
+    {
+      "name": "Micop-M Tablets",
+      "slug": "micop-m-tablets",
+      "category": "Tablets",
+      "composition": "Levocetirizine HCl 5 mg + Montelukast Sodium 10 mg",
+      "packaging": "10 x 10 Alu-Alu Pack",
+      "description": "Dual anti-allergic and leukotriene receptor antagonist combination for allergic rhinitis, chronic urticaria, and bronchial asthma relief.",
+      "dosage": "1 tablet once daily in the evening or at bedtime.",
+      "indications": [
+        "Seasonal Allergic Rhinitis",
+        "Perennial Allergic Rhinitis",
+        "Chronic Urticaria",
+        "Asthma prophylaxis"
+      ],
+      "contraindications": "Severe renal impairment (CrCl < 10 ml/min).",
+      "sideEffects": [
+        "Drowsiness",
+        "Dry mouth",
+        "Headache"
+      ],
+      "seoKeywords": [
+        "Levocetirizine Montelukast Tablets",
+        "Micop M",
+        "Anti-allergy medication"
+      ],
+      "image": "https://res.cloudinary.com/jgefnsxm/image/upload/v1796051237/dra-pharma/brand/dp-logo.jpg",
+      "featured": false,
+      "id": "prod-1796052694682-953"
+    },
+    {
+      "name": "Zyme-Dra Syrup",
+      "slug": "zyme-dra-syrup",
+      "category": "Syrups",
+      "composition": "Digestive Enzyme with Vitamin B-Complex Fortified Syrup",
+      "packaging": "200 ml Bottle with Measuring Cap",
+      "description": "Multi-enzyme digestive tonic enhanced with B-complex vitamins for dyspepsia, indigestion, bloating, and nutrient malabsorption.",
+      "dosage": "5 to 10 ml immediately after major meals.",
+      "indications": [
+        "Indigestion",
+        "Anorexia",
+        "Post-prandial fullness",
+        "Fermentative dyspepsia"
+      ],
+      "contraindications": "Acute pancreatitis or known hypersensitivity to fungal enzymes.",
+      "sideEffects": [
+        "Abdominal cramping if taken excessively"
+      ],
+      "seoKeywords": [
+        "Digestive enzyme syrup",
+        "Zyme Dra",
+        "B complex digestive aid"
+      ],
+      "image": "https://res.cloudinary.com/jgefnsxm/image/upload/v1796051237/dra-pharma/brand/dp-logo.jpg",
+      "featured": false,
+      "id": "prod-1796052694682-821"
+    },
+    {
+      "name": "Forplat Ayurvedic Platelets Syrup",
+      "slug": "forplat-syrup",
+      "category": "Herbal",
+      "composition": "Carica Papaya Leaf Extract, Giloy (Tinospora Cordifolia), Kiwi & Tulsi Extract Syrup",
+      "packaging": "100 ml / 200 ml Bottle",
+      "description": "Ayurvedic platelet booster syrup enriched with standardized Carica Papaya leaf and Giloy extract for viral fever and thrombocytopenia management.",
+      "dosage": "10 to 15 ml two to three times daily or as recommended by the physician.",
+      "indications": [
+        "Low platelet count (Thrombocytopenia)",
+        "Viral and Dengue fevers",
+        "Immunity support"
+      ],
+      "contraindications": "Severe bleeding diathesis requiring emergency blood transfusion.",
+      "sideEffects": [
+        "Mild herbal aftertaste"
+      ],
+      "seoKeywords": [
+        "Papaya leaf platelet syrup",
+        "Forplat",
+        "Dengue platelet enhancer"
+      ],
+      "image": "https://res.cloudinary.com/jgefnsxm/image/upload/v1796051237/dra-pharma/brand/dp-logo.jpg",
+      "featured": true,
+      "id": "prod-1796052694682-12"
+    },
+    {
+      "name": "Sanrab-DSR Capsules",
+      "slug": "sanrab-dsr-capsules",
+      "category": "Capsules",
+      "composition": "Rabeprazole Sodium IP 20 mg + Domperidone IP (Sustained Release) 30 mg",
+      "packaging": "10 x 10 Alu-Alu Strip",
+      "description": "Proton pump inhibitor with prokinetic agent for hyperacidity, gastroesophageal reflux disease (GERD), and erosive esophagitis.",
+      "dosage": "1 capsule daily in the morning 30 minutes before breakfast.",
+      "indications": [
+        "GERD",
+        "Acid peptic disease",
+        "Reflux esophagitis",
+        "Non-ulcer dyspepsia"
+      ],
+      "contraindications": "Prolactinoma, gastrointestinal hemorrhage or mechanical obstruction.",
+      "sideEffects": [
+        "Headache",
+        "Mild diarrhea",
+        "Dry mouth"
+      ],
+      "seoKeywords": [
+        "Rabeprazole Domperidone DSR",
+        "Sanrab DSR",
+        "Antacid GERD capsule"
+      ],
+      "image": "https://res.cloudinary.com/jgefnsxm/image/upload/v1796051237/dra-pharma/brand/dp-logo.jpg",
+      "featured": true,
+      "id": "prod-1796052694682-630"
+    },
+    {
+      "name": "Panrab-LS Capsules",
+      "slug": "panrab-ls-capsules",
+      "category": "Capsules",
+      "composition": "Pantoprazole Sodium Gastro-resistant 40 mg + Levosulpiride (SR) 75 mg",
+      "packaging": "10 x 10 Alu-Alu Pack",
+      "description": "Advanced prokinetic-PPI formulation for refractory GERD, diabetic gastroparesis, and severe non-ulcer dyspepsia.",
+      "dosage": "1 capsule once daily before the morning meal.",
+      "indications": [
+        "Refractory GERD",
+        "Diabetic gastroparesis",
+        "Functional dyspepsia",
+        "Irritable bowel syndrome with acid reflux"
+      ],
+      "contraindications": "Pheochromocytoma, epilepsy, hyperprolactinemia.",
+      "sideEffects": [
+        "Drowsiness",
+        "Amenorrhea / Galactorrhea in rare cases"
+      ],
+      "seoKeywords": [
+        "Pantoprazole Levosulpiride",
+        "Panrab LS",
+        "GERD gastroparesis capsule"
+      ],
+      "image": "https://res.cloudinary.com/jgefnsxm/image/upload/v1796051237/dra-pharma/brand/dp-logo.jpg",
+      "featured": false,
+      "id": "prod-1796052694682-864"
+    },
+    {
+      "name": "Panrab-DSR Capsules",
+      "slug": "panrab-dsr-capsules",
+      "category": "Capsules",
+      "composition": "Pantoprazole Sodium Gastro-resistant 40 mg + Domperidone (SR) 30 mg",
+      "packaging": "10 x 10 Alu-Alu Strip",
+      "description": "Time-tested dual gastro-protection combining Pantoprazole 40mg with sustained-release Domperidone 30mg for 24-hour acid control.",
+      "dosage": "1 capsule once daily on an empty stomach in the morning.",
+      "indications": [
+        "Gastric & Duodenal ulcers",
+        "Zollinger-Ellison syndrome",
+        "NSAID-induced dyspepsia",
+        "GERD"
+      ],
+      "contraindications": "Cardiac conduction abnormalities, concurrent use with QT-prolonging drugs.",
+      "sideEffects": [
+        "Mild headache",
+        "Dizziness",
+        "Constipation / diarrhea"
+      ],
+      "seoKeywords": [
+        "Pantoprazole Domperidone DSR",
+        "Panrab DSR",
+        "Acid reflux medicine"
+      ],
+      "image": "https://res.cloudinary.com/jgefnsxm/image/upload/v1796051237/dra-pharma/brand/dp-logo.jpg",
+      "featured": true,
+      "id": "prod-1796052694682-403"
+    },
+    {
+      "name": "Dravit-L Capsules / Syrup",
+      "slug": "dravit-l-capsules-syrup",
+      "category": "Syrups",
+      "composition": "Lycopene 6%, Multivitamin, Multiminerals & Antioxidant Formulation",
+      "packaging": "200 ml Bottle / 10 x 10 Capsule Blister",
+      "description": "High-potency antioxidant formulation with 6% Lycopene, zinc, selenium, and vital micronutrients for cellular protection and cardiovascular health.",
+      "dosage": "1 capsule daily or 10 ml syrup daily after food.",
+      "indications": [
+        "Oxidative stress",
+        "Cardiovascular vitality",
+        "Male infertility & sperm motility",
+        "Immunity booster"
+      ],
+      "contraindications": "Hypervitaminosis A or D.",
+      "sideEffects": [
+        "None noted with recommended dosage."
+      ],
+      "seoKeywords": [
+        "Lycopene multivitamin",
+        "Dravit L",
+        "Antioxidant syrup Dra Pharma"
+      ],
+      "image": "https://res.cloudinary.com/jgefnsxm/image/upload/v1796051237/dra-pharma/brand/dp-logo.jpg",
+      "featured": false,
+      "id": "prod-1796052694682-739"
+    },
+    {
+      "name": "Addilyco-LM Syrup",
+      "slug": "addilyco-lm-syrup",
+      "category": "Syrups",
+      "composition": "Lycopene, Cyanocobalamin (Vitamin B12), Multivitamin & Multiminerals Syrup",
+      "packaging": "200 ml Bottle with Outer Carton",
+      "description": "Concentrated lycopene syrup enriched with active Cyanocobalamin and essential trace minerals to boost hemoglobin synthesis and neural vitality.",
+      "dosage": "10 ml twice daily with or after food.",
+      "indications": [
+        "Convalescence",
+        "Chronic fatigue",
+        "Neuro-muscular weakness",
+        "Post-illness recovery"
+      ],
+      "contraindications": "Hypersensitivity to cobalt or cobalamin.",
+      "sideEffects": [
+        "Mild gastrointestinal intolerance"
+      ],
+      "seoKeywords": [
+        "Lycopene B12 Syrup",
+        "Addilyco LM",
+        "DRA Pharmaceutical multivitamin"
+      ],
+      "image": "https://res.cloudinary.com/jgefnsxm/image/upload/v1796051237/dra-pharma/brand/dp-logo.jpg",
+      "featured": false,
+      "id": "prod-1796052694682-773"
+    },
+    {
+      "name": "DP-liver-4G Tonic",
+      "slug": "dp-liver-4g-tonic",
+      "category": "Herbal",
+      "composition": "A Natural Care For Liver Digestive System - Standardized 4G Herbal Extract Blend",
+      "packaging": "200 ml Amber PET Bottle",
+      "description": "Fourth-generation herbal hepatoprotective tonic formulated with 4G bioactive phyto-extracts for fatty liver, sluggish digestion, and hepatic detoxification.",
+      "dosage": "10 ml twice daily 30 minutes before meals.",
+      "indications": [
+        "Fatty liver syndrome (Grade I & II)",
+        "Sluggish liver",
+        "Loss of appetite",
+        "Toxin-induced liver stress"
+      ],
+      "contraindications": "Complete biliary tract obstruction.",
+      "sideEffects": [
+        "None reported; 100% natural herbal formulation."
+      ],
+      "seoKeywords": [
+        "Herbal liver tonic",
+        "DP liver 4G",
+        "Ayurvedic liver care"
+      ],
+      "image": "https://res.cloudinary.com/jgefnsxm/image/upload/v1796051237/dra-pharma/brand/dp-logo.jpg",
+      "featured": false,
+      "id": "prod-1796052694682-99"
+    },
+    {
+      "name": "Nutridra-Q10 Tablets",
+      "slug": "nutridra-q10-tablets",
+      "category": "Tablets",
+      "composition": "Coenzyme Q10 with L-Carnitine, Selenium & Folic Acid",
+      "packaging": "10 x 10 Alu-Alu Strip",
+      "description": "Mitochondrial energizer combining pharmaceutical grade CoQ10 and L-Carnitine for myocardial energy production, muscle recovery, and anti-aging cell vitality.",
+      "dosage": "1 tablet once daily after breakfast or principal meal.",
+      "indications": [
+        "Congestive heart failure support",
+        "Statin-induced myopathy",
+        "Male & female reproductive health",
+        "Chronic fatigue syndrome"
+      ],
+      "contraindications": "Concurrent therapy with high-dose blood thinners without INR monitoring.",
+      "sideEffects": [
+        "Mild nausea",
+        "Insomnia if taken late at night"
+      ],
+      "seoKeywords": [
+        "Coenzyme Q10 L-Carnitine Tablets",
+        "Nutridra Q10",
+        "Cardio energy booster"
+      ],
+      "image": "https://res.cloudinary.com/jgefnsxm/image/upload/v1796051237/dra-pharma/brand/dp-logo.jpg",
+      "featured": true,
+      "id": "prod-1796052694682-38"
+    },
+    {
+      "name": "Nutridra-K27 Tablets",
+      "slug": "nutridra-k27-tablets",
+      "category": "Tablets",
+      "composition": "Calcitriol, Calcium Carbonate with Vitamin D3, Vitamin B12, Fatty Acids & Vitamin K2-7",
+      "packaging": "10 x 10 Blister Strip",
+      "description": "Next-generation bone mineralizer with Vitamin K2-7 to channel calcium directly into bones while preventing arterial calcification.",
+      "dosage": "1 tablet daily after food or as directed by an orthopedic specialist.",
+      "indications": [
+        "Osteoporosis & Osteopenia",
+        "Post-menopausal bone loss",
+        "Fracture healing",
+        "Hypocalcemia"
+      ],
+      "contraindications": "Hypercalcemia, hypervitaminosis D, severe renal calculi.",
+      "sideEffects": [
+        "Mild constipation",
+        "Abdominal distension"
+      ],
+      "seoKeywords": [
+        "Calcium Vitamin K27 Calcitriol",
+        "Nutridra K27",
+        "Bone density tablets"
+      ],
+      "image": "https://res.cloudinary.com/jgefnsxm/image/upload/v1796051237/dra-pharma/brand/dp-logo.jpg",
+      "featured": false,
+      "id": "prod-1796052694682-455"
+    },
+    {
+      "name": "Nutridra-Gold 12G Tablets",
+      "slug": "nutridra-gold-12g-tablets",
+      "category": "Tablets",
+      "composition": "Complete Multivitamin with 12 Essential Vitamins, Minerals, Green Tea & Ginseng Antioxidants",
+      "packaging": "10 x 1 x 10 Premium Mono Carton",
+      "description": "Comprehensive 12-factor premium nutritional formulation delivering daily recommended allowances of vital micronutrients for peak stamina and immune resilience.",
+      "dosage": "1 tablet once daily with milk or water after breakfast.",
+      "indications": [
+        "General weakness & lethargy",
+        "Immune deficiency",
+        "Metabolic stress",
+        "Geriatric nutritional support"
+      ],
+      "contraindications": "Hypersensitivity to any excipient.",
+      "sideEffects": [
+        "None noted with dietary intake."
+      ],
+      "seoKeywords": [
+        "12G Multivitamin Tablets",
+        "Nutridra Gold 12G",
+        "Daily health supplement"
+      ],
+      "image": "https://res.cloudinary.com/jgefnsxm/image/upload/v1796051237/dra-pharma/brand/dp-logo.jpg",
+      "featured": true,
+      "id": "prod-1796052694682-237"
     }
   ],
   "faqs": [
@@ -242,7 +1074,7 @@
     "metaDescription": "DRA PHARMACEUTICAL - Certified pharmaceutical formulation company manufacturing Dranac-Forte TC, Lactaloss-DSF, and D-P. Head Office in Kaushambi & Manufacturing in Zirakpur.",
     "metaKeywords": "DRA Pharmaceutical, Starzac Formulation, Dranac-Forte TC, Lactaloss-DSF, D-P tablets, Sandra Pharma stockist, Kaushambi pharma, Zirakpur pharma, WHO GMP pharmaceutical manufacturer",
     "canonicalUrl": "https://drapharmaceutical.com",
-    "ogImage": "/images/dra-logo.svg",
+    "ogImage": "https://res.cloudinary.com/jgefnsxm/image/upload/v1796051237/dra-pharma/brand/dp-logo.jpg",
     "themeColor": "#091e3a",
     "googleVerification": "",
     "bingVerification": "",

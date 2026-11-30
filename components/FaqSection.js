@@ -39,13 +39,12 @@ export default function FaqSection({ faqs, whatsappNumber }) {
   return (
     <section className="py-16 sm:py-20 bg-white border-t border-slate-200">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Header */}
+        {/* Header (Anti-Slop Clean Style) */}
         <div className="text-center mb-12">
-          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-100 text-blue-800 text-xs font-bold uppercase tracking-wider mb-3">
-            <HelpCircle className="w-3.5 h-3.5 text-blue-600" />
-            <span>Got Questions?</span>
-          </div>
-          <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
+          <span className="text-xs font-semibold text-slate-500 uppercase tracking-widest block mb-2">
+            Support & Verification
+          </span>
+          <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight">
             Frequently Asked Questions
           </h2>
           <p className="mt-2 text-sm text-slate-600">
@@ -62,7 +61,7 @@ export default function FaqSection({ faqs, whatsappNumber }) {
                 key={faq.id || idx}
                 className={`border rounded-xl transition-all duration-200 overflow-hidden ${
                   isOpen
-                    ? 'border-blue-300 bg-blue-50/20 shadow-sm'
+                    ? 'border-slate-300 bg-slate-50/60 shadow-2xs'
                     : 'border-slate-200 bg-white hover:border-slate-300'
                 }`}
               >

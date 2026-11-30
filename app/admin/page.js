@@ -374,7 +374,7 @@ export default function AdminPage() {
           <div className="text-center space-y-3">
             <div className="relative w-16 h-16 mx-auto rounded-2xl overflow-hidden shadow-md bg-white flex items-center justify-center border border-slate-200">
               <Image
-                src="/icon.svg"
+                src="/images/dp-logo.jpg"
                 alt="DP Logo"
                 width={56}
                 height={56}
@@ -504,7 +504,7 @@ export default function AdminPage() {
             <div className="flex items-center gap-3">
               <div className="w-10 h-10 rounded-xl overflow-hidden bg-white flex items-center justify-center p-1 shrink-0 border border-slate-700 shadow-sm">
                 <Image
-                  src="/icon.svg"
+                  src="/images/dp-logo.jpg"
                   alt="DP Logo"
                   width={34}
                   height={34}
@@ -2143,7 +2143,7 @@ export default function AdminPage() {
                       <span className="text-[10px] font-bold text-slate-400 uppercase">Live Logo:</span>
                       <div className="w-10 h-10 relative flex items-center justify-center">
                         <Image
-                          src={settingsForm.company?.logo || '/images/dra-logo.svg'}
+                          src={settingsForm.company?.logo || '/images/dp-logo.jpg'}
                           alt="Brand Logo Preview"
                           width={40}
                           height={40}
@@ -2155,10 +2155,10 @@ export default function AdminPage() {
 
                   <div className="flex flex-wrap gap-2 pt-1">
                     {[
-                      { name: '✨ Vector SVG Logo (Matched)', path: '/images/dra-logo.svg' },
+                      { name: '🌟 Official DP Emblem (/images/dp-logo.jpg)', path: '/images/dp-logo.jpg' },
                       { name: '🛡️ Circular DP Seal (/icon.svg)', path: '/icon.svg' },
+                      { name: '✨ Vector SVG Logo', path: '/images/dra-logo.svg' },
                       { name: '⚪ White Vector (/dra-logo-white.svg)', path: '/images/dra-logo-white.svg' },
-                      { name: '📷 Classic Photo (/dp-logo.jpg)', path: '/images/dp-logo.jpg' },
                     ].map((preset) => (
                       <button
                         key={preset.path}

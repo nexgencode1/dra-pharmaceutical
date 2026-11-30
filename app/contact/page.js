@@ -29,7 +29,7 @@ export const metadata = {
     title: 'Contact Us | DRA PHARMACEUTICAL - Official Inquiries & Locations',
     description:
       'Official contact information for Head Office Kaushambi, U.P. and Manufacturing Facility Zirakpur, Punjab. Super Stockist Sandra Pharma.',
-    images: [{ url: '/images/dra-logo.svg', alt: 'DRA Pharmaceutical Contacts' }],
+    images: [{ url: '/images/dp-logo.jpg', alt: 'DRA Pharmaceutical Contacts' }],
   },
 };
 
@@ -104,11 +104,10 @@ export default function ContactPage() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
         {/* Page Title & Intro */}
         <div className="text-center max-w-3xl mx-auto space-y-3">
-          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-100 text-emerald-900 text-xs font-bold uppercase tracking-wider">
-            <Sparkles className="w-3.5 h-3.5 text-emerald-700" />
-            <span>Get in Touch with DRA PHARMACEUTICAL</span>
-          </div>
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-900 tracking-tight">
+          <span className="text-xs font-semibold text-slate-500 uppercase tracking-widest block">
+            Direct Communication & Support
+          </span>
+          <h1 className="text-3xl sm:text-4xl font-bold text-slate-900 tracking-tight">
             Contact Us
           </h1>
           <p className="text-sm sm:text-base text-slate-600 font-light">

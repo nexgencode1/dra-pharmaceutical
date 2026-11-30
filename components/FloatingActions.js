@@ -34,10 +34,10 @@ export default function FloatingActions({ initialData }) {
     <div className="fixed bottom-6 right-6 z-50 flex flex-col items-end gap-3 pointer-events-auto">
       {/* Quick Call Modal/Menu Popup */}
       {showCallMenu && (
-        <div className="bg-white rounded-2xl shadow-2xl border border-emerald-100 p-4 mb-2 w-72 sm:w-80 animate-in fade-in slide-in-from-bottom-4 duration-200 text-slate-800">
+        <div className="bg-white rounded-2xl shadow-xl border border-slate-200/90 p-4 mb-2 w-72 sm:w-80 text-slate-800">
           <div className="flex items-center justify-between border-b border-slate-100 pb-2 mb-3">
-            <span className="text-xs font-bold uppercase tracking-wider text-emerald-900 flex items-center gap-1.5">
-              <Phone className="w-3.5 h-3.5 text-emerald-600" />
+            <span className="text-xs font-semibold uppercase tracking-wider text-slate-700 flex items-center gap-1.5">
+              <Phone className="w-3.5 h-3.5 text-slate-500" />
               Direct Contacts
             </span>
             <button
@@ -49,22 +49,22 @@ export default function FloatingActions({ initialData }) {
             </button>
           </div>
 
-          <div className="space-y-2.5">
+          <div className="space-y-2">
             {/* Head Office Call */}
             <a
               href={`tel:${headPhone}`}
-              className="flex items-center justify-between p-2.5 rounded-xl bg-emerald-50/70 hover:bg-emerald-100 transition-colors group"
+              className="flex items-center justify-between p-2.5 rounded-xl bg-slate-50 hover:bg-slate-100 transition-colors group"
             >
               <div className="flex items-center gap-2.5">
-                <div className="w-8 h-8 rounded-full bg-emerald-700 text-white flex items-center justify-center">
+                <div className="w-8 h-8 rounded-lg bg-slate-900 text-white flex items-center justify-center">
                   <Building className="w-4 h-4" />
                 </div>
                 <div className="text-left">
                   <p className="text-xs font-bold text-slate-900">Head Office</p>
-                  <p className="text-[11px] text-slate-500">Kaushambi (Inquiry)</p>
+                  <p className="text-[11px] text-slate-500">Kaushambi</p>
                 </div>
               </div>
-              <span className="text-xs font-bold text-emerald-800">{headDisplay}</span>
+              <span className="text-xs font-semibold text-slate-800">{headDisplay}</span>
             </a>
 
             {/* Director Call */}
