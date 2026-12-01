@@ -92,13 +92,13 @@ export default function InquiryModal({ isOpen, onClose, whatsappNumber = '885857
         {/* Modal Header */}
         <div className="flex items-start justify-between pb-4 border-b border-slate-100 mt-1">
           <div className="flex items-center gap-3">
-            <div className="w-11 h-11 rounded-xl bg-white border border-slate-200 flex items-center justify-center p-1 shadow-2xs shrink-0">
+            <div className="w-12 h-12 rounded-xl bg-white border border-slate-200 flex items-center justify-center p-1 overflow-hidden shadow-2xs shrink-0">
               <Image
                 src="https://res.cloudinary.com/jgefnsxm/image/upload/v1796051237/dra-pharma/brand/dp-logo.jpg"
                 alt="DRA Logo"
-                width={36}
-                height={36}
-                className="object-contain"
+                width={48}
+                height={48}
+                className="w-full h-full object-cover"
               />
             </div>
             <div>

@@ -76,13 +76,13 @@ export default function Footer({ initialData }) {
           {/* Brand Info with Large 500x500 Logo Showcase */}
           <div className="lg:col-span-4 space-y-4">
             <Link href="/" className="block group">
-              <div className="w-48 h-48 sm:w-60 sm:h-60 rounded-3xl overflow-hidden border border-slate-700 bg-white flex items-center justify-center p-3 shadow-2xl group-hover:border-slate-500 transition-all mb-4">
+              <div className="w-44 h-44 sm:w-52 sm:h-52 rounded-3xl overflow-hidden border border-slate-700 bg-white flex items-center justify-center p-3 shadow-2xl group-hover:border-slate-500 transition-all mb-4">
                 <Image
                   src={logoSrc}
                   alt="DRA Pharmaceutical DP Logo"
                   width={500}
                   height={500}
-                  className="w-full h-full object-contain scale-115"
+                  className="w-full h-full object-cover"
                   priority
                 />
               </div>
